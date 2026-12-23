@@ -1,2 +1,3 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+4d807bba6664c51d0db49542672d7c4e562136bd  rom/Gate Keepers (Japan) (Disc 1).bin
+f5d98d6362d66060f997a2d38038d73783145830  rom/Gate Keepers (Japan) (Disc 2).bin

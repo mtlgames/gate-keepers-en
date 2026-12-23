@@ -1,13 +1,13 @@
-# Glossary - <Game title>
+# Glossary - Gate Keepers
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: <kept, hyphenated (Johannes-san) | dropped>. Name order: <JP | Western>.
-- Romanisation source: <official art / anime / Hepburn>.
-- Credits: <stay kanji | English>.
+- Honorifics: kept, hyphenated (-san, -kun). Name order: Western, given name first (浮矢 瞬 is given name 瞬, family name 浮矢).
+- Romanisation source: official English names where they exist, else an earlier fan patch, else Hepburn without macrons.
+- Credits: English.
 - Register / flavour: <e.g. keep light JP flavour>. Sound effects: <*Slam!*>.
-- Abbreviations: <default: full names and terms everywhere, prefer engine changes over shortening>.
+- Abbreviations: full names and terms everywhere; prefer engine changes over shortening.
 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.

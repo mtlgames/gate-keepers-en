@@ -1,0 +1,23 @@
+# Cold boot to the title menu (NEW GAME / LOAD / OPTION / ADJUST), either disc.
+# Start skips the logos and the disclaimer; the press at 1800 skips the opening movie, the one at 2000 PUSH START.
+200 -
+6 start
+194 -
+6 start
+194 -
+6 start
+194 -
+6 start
+194 -
+6 start
+194 -
+6 start
+194 -
+6 start
+194 -
+6 start
+194 -
+6 start
+194 -
+6 start
+594 -
