@@ -6,6 +6,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 build.py`        -> build/gatekeepers_en_disc1.cue, build/gatekeepers_en_disc2.cue (checks the dumps against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (dump hashes + tests + lint; the pre-commit hook runs this; needs `pip install pytest numpy pillow`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/gatekeepers_en_disc1.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (and disc 2; the originals: `python -X utf8 tools/doctor_check.py`)
+- Any scene, text or save from a cold boot (`--build` = our build; how: top of each file; never ask the user for a save):
+  - Scenes: `python -X utf8 tools/debug/scenes.py` (all, with states and shots in `work/states/`); one: `emu.py CUE --out DIR --script tools/debug/warp.lua --var "SCENE='story_05'" --var STOP=1 --frames 9000`
+  - Text: `python -X utf8 tools/debug/viewer.py show 1010161 2010014 800101D4` (story, battle, program string), `all`; saves: `tools/debug/save.py`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (from phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`, then the skill's `scripts/fetch_emu.py` for each of `pcsx psx-bios mkpsxiso armips xdelta3`
@@ -21,7 +24,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - The user's decisions, with the options and reasons: `docs/decisions.md`. Read it before asking the user anything; add each new ruling there the same session.
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Copy the attached save into `work/states/`, reproduce in the emulator, fix, commit with `Fixes #N`, and update `docs/status.md`.
 - Never run `gh release create` or change the repo's visibility: the unattended run ends at a verified release zip.
-- NEW GAME on disc 2 stops the emulator with an exception (pc 800A7CF0) at the "DISC" message: reach disc 2 scenes by save or warp.
+- NEW GAME on disc 2 stops the emulator with an exception (pc 800A7CF0) at the "DISC" message: reach disc 2 scenes by save or warp (`docs/re/engine.md`).
 
 ## Status
 `docs/status.md`: done, next, open bugs. `docs/status.json`: each phase's check and whether it passed (rules inside); flip `passes` only after its check exits 0. Update both at the end of every session.

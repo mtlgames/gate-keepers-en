@@ -49,7 +49,7 @@ local HELP = "6 select;60 -;"
 
 for n = 1, 58 do SCENES[string.format("story_%02d", n)] = { story = n, hold = 120 } end  -- hold: the first line types itself out
 for n = 0, 29 do SCENES[string.format("battle_%02d", n)] = { battle = n } end
-for n = 1, 29 do SCENES[string.format("card_%02d", n)] = { battle = n, state = 8, hold = 200 } end
+for n = 1, 28 do SCENES[string.format("card_%02d", n)] = { battle = n, state = 8, hold = 200 } end
 SCENES.battle_00.state, SCENES.battle_00.hold = 0x1E, 300  -- a four-minute movie, then talk without a fight
 SCENES.battle_29.after = FILE                                -- no fight: it goes on to the save screen
 for n = 1, 12 do SCENES[string.format("message_%02d", n)] = { title = 0, msg = n } end
@@ -85,7 +85,9 @@ for n = 0, 8 do  -- album: nine lists, each with its first and last picture
   local list = OPT .. DOWN .. OK .. "160 -;" .. DOWN:rep(n) .. OK .. "200 -;"
   SCENES["album_" .. n] = { title = 3, keys = list }
   SCENES["album_" .. n .. "_first"] = { title = 3, keys = list .. OK .. "200 -;" }
-  SCENES["album_" .. n .. "_last"] = { title = 3, keys = list .. "6 up;60 -;" .. OK .. "200 -;" }
+  local bottom = list .. DOWN:rep(16)  -- the list stops at its end: おまけ1, then おまけ2, the character's profile page
+  SCENES["album_" .. n .. "_extra"] = { title = 3, keys = bottom .. "6 up;40 -;" .. OK .. "200 -;" }
+  SCENES["album_" .. n .. "_last"] = { title = 3, keys = bottom .. OK .. "200 -;" }
 end
 for n = 0, 7 do  -- songs play from disc 2
   SCENES["song_" .. n] = { title = 3, keys = OPT .. DOWN .. DOWN .. OK .. "160 -;" .. DOWN:rep(n) .. OK .. "900 -;" }
@@ -107,7 +109,7 @@ SCENES.battle_phase_end = { battle = 1, keys = "6 start;80 -;6 up;40 -;6 circle;
 SCENES.battle_enemy_phase = { battle = 1, keys = "6 start;80 -;6 up;40 -;6 circle;100 -;6 left;40 -;6 circle;90 -;" }
 SCENES.battle_items = { battle = 14, unit = "13=8D", keys = OK .. DOWN .. DOWN .. OK .. "40 -;" }
 SCENES.battle_items_help = { battle = 14, unit = "13=8D", keys = OK .. DOWN .. DOWN .. OK .. "40 -;" .. HELP }
-SCENES.battle_technique = { battle = 1, unit = "29=1", level = 60, keys = GATE_LIST .. "6 up;60 -;6 circle;80 -;6 circle;200 -;" }
+SCENES.battle_technique = { battle = 1, unit = "28=40 29=1", level = 60, keys = GATE_LIST .. "6 up;60 -;6 circle;80 -;6 circle;200 -;" }
 SCENES.battle_robo_help = { battle = 14, gates = true, keys = GATE_LIST .. "6 up;60 -;" .. HELP }
 SCENES.battle_robo_partner = { battle = 14, gates = true, keys = GATE_LIST .. "6 up;60 -;6 circle;100 -;" }
 SCENES.battle_robo = { battle = 14, gates = true, keys = GATE_LIST .. "6 up;60 -;6 circle;100 -;6 circle;100 -;6 circle;700 -;" }
@@ -120,7 +122,7 @@ SCENES.battle_lost = { battle = 1, lose = true, state = 61, hold = 40 }
 SCENES.battle_27_won = { battle = 27, win = true, after = STORY, hold = 900 }
 -- Techniques, their help and the status pages of the 9 members (0-8) and the Gate Robos (9, B-10; A is empty)
 for _, id in ipairs { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16 } do
-  local unit = string.format("29=1 10=%X", id)
+  local unit = string.format("28=40 29=1 10=%X", id)  -- 28: gate energy, differs per battle; at 0 ゲート技 is greyed out
   for row = 0, id == 12 and 2 or id == 13 and 3 or 5 do
     SCENES[string.format("gate_%02d_%d", id, row + 1)] = { battle = 1, level = 60, unit = unit, keys = GATE_LIST .. DOWN:rep(row) .. HELP }
   end
@@ -135,6 +137,17 @@ SCENES.battle_robo_status_2 = { battle = 14, gates = true, keys = SCENES.battle_
 -- The ending: script 29 from its narration on, one partner flag each (0x145-0x14C), and none; then the staff roll
 for n = 0, 7 do
   SCENES["epilogue_" .. n] = { story = 29, at = 0xAB8, flags = string.format("%X", 0x145 + n), hold = 2400, mash = true }
+end
+-- Movies: number = { story, offset of its 9D command }. 0 is option_movie_play, 1 opens battle_00, 18-24 (and 17) are
+-- the partner endings, white for their first 15 seconds. Without STOP the movie plays to its end.
+for id, at in pairs {
+  [2] = { 1, 0x83A }, [3] = { 3, 0x3562 }, [4] = { 5, 0x4156 }, [5] = { 6, 0x42F1 }, [6] = { 12, 0x71 }, [7] = { 12, 0xF67 },
+  [8] = { 17, 0x5B71 }, [9] = { 20, 0x1165 }, [10] = { 22, 0x5534 }, [11] = { 25, 0x16E6 }, [12] = { 25, 0x1EA2 },
+  [13] = { 25, 0x20DB }, [14] = { 28, 0x8 }, [15] = { 28, 0x399 }, [16] = { 29, 0x665 }, [17] = { 29, 0xA9A },
+  [18] = { 29, 0xA90 }, [19] = { 29, 0xA9F }, [20] = { 29, 0xAA4 }, [21] = { 29, 0xAA9 }, [22] = { 29, 0xA95 },
+  [23] = { 29, 0xAAE }, [24] = { 29, 0xAB3 },
+} do
+  SCENES[string.format("movie_%02d", id)] = { story = at[1], at = at[2], hold = id > 16 and 1800 or 900 }
 end
 SCENES.epilogue_alone = { story = 29, at = 0xAB8, hold = 1500, mash = true }
 SCENES.staff_roll = { story = 29, at = 0xC8B, hold = 1500, mash = true }
@@ -154,7 +167,7 @@ local bstate, bheld = -1, 0         -- battle state, frames in it
 local warped, stage = not scene, 0  -- stage 2: keys queued
 local up_at, reached, ids, shown    -- frame the scene came up; SCENE_OK state; the viewer's strings
 local quiet = 0                     -- frames the player has had control
-local moved = false                 -- the script's PC was set to scene.at
+local moved, left = false, false    -- the script's PC was set to scene.at; the script went on from there
 local saving = false                -- the keys that write the save are queued
 
 local still_pc, still_since = -1, 0
@@ -358,7 +371,7 @@ local function battle(n)
   if talking() then p16(ACTION_PRM, scene.at and math.max(scene.at, 0) or 0) end  -- one line instead of the whole talk
   quiet = u8(UNIT_WINDOW) == 2 and u8(TALK_WINDOW) == 0 and quiet + 1 or 0          -- the player has control
   if quiet == 30 then
-    for i = 0, scene.gates and 2 or -1 do p8(UNIT + i * UNIT_SIZE + 0x29, 1) end
+    for i = 0, scene.gates and 2 or -1 do p16(UNIT + i * UNIT_SIZE + 0x28, 0x140) end
     for o, v in (scene.unit or ""):gmatch("(%x+)=(%x+)") do p8(UNIT + tonumber(o, 16), tonumber(v, 16)) end
   end
 end
@@ -408,8 +421,14 @@ L.on_frame(function(n)
     if mode == STORY and scene.at and not moved and not VIEW and story_pc() then
       moved = true
       p32(SW + 0x12C, u32(SW + 0x128) + scene.at)
+    end
+    if moved and not left then  -- the open box needs a press; none after it, that would skip a movie
+      if mode == STORY and u32(SW + 0x12C) == u32(SW + 0x128) + scene.at then
+        if n % 20 == 0 then L.press("circle", 4) end
+        return
+      end
+      left = true
       if not scene.after then up_at = n end
-      return
     end
     if scene.card and stage == 0 and mode == FILE and step == 1 and not saving then
       saving = true
@@ -419,7 +438,7 @@ L.on_frame(function(n)
       p8(CTX + 0x111C0, 1); p8(MODE, FILE); stage = 1
       return
     end
-    if not up_at and is_up(mode, step) then
+    if not up_at and (not scene.at or left or scene.battle) and is_up(mode, step) then
       up_at = n
       if scene.keys then keys(scene.keys) end
       if KEYS_AFTER then keys(KEYS_AFTER) end
@@ -440,6 +459,7 @@ L.on_frame(function(n)
       local t = {}
       for i = 4, 23 do t[#t + 1] = string.format("%02X", u8(w + i)) end
       L.log(string.format("STATE mode %d work %08X +4: %s", mode, w, table.concat(t, " ")))
+      if DUMP then L.dump_ram("ram.bin") end
       if (SCENE_FLAG or STOP) and not VIEW then L.stop() end
     end
   end

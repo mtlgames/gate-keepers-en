@@ -24,7 +24,9 @@ from skill import SKILL  # noqa: E402
 CTX = 0x801E0EC0
 MODE, BATTLE, STORY = CTX + 0x1013C, CTX + 0x15076, CTX + 0x15078
 MESSAGE = 0x801DF760 + 0xF  # mode 6's work area
-FRAMES = 12000              # a cap: a scene ends as soon as it is reached
+HELP_BOX, MENU_DEPTH = 0x801744F0 + 0x606B4, 0x801744F0 + 0x5A8F4  # battle work area: 2 = open; command menus open
+OPCODE = 0x801D6FE8 + 0x9BD4  # story work area: the script command running
+FRAMES = 12000             # a cap: a scene ends as soon as it is reached
 
 
 def rows(disc):
@@ -40,12 +42,13 @@ def rows(disc):
             add(STORY, n, f"story_{n:02d}")
     for n in range(30):
         if (n in second) == (disc == 2):
-            if n:
+            if 0 < n < 29:  # battle 29's card is blank in the original
                 add(BATTLE, n, f"card_{n:02d}")
             if n == 29:
                 add(MODE, 7, "battle_29")
             else:
                 add(BATTLE, n, f"battle_{n:02d}", frames=20000 if n == 0 else FRAMES)
+    add(OPCODE, 0x9D, *(f"movie_{n:02d}" for n in (range(14, 25) if disc == 2 else range(2, 14))))
     add(MODE, 1, "title", "title_adjust")
     add(MODE, 5, "option_menu", "option_movies", "option_movie_play", "option_album", "option_songs", "option_chronicle",
         "option_chronicle_play")
@@ -61,15 +64,17 @@ def rows(disc):
     add(STORY, 2, "save_next", "load_done")
     for n in range(1, 13):
         add(MESSAGE, n, f"message_{n:02d}")
-    add(MODE, 5, *(f"album_{n}{s}" for n in range(9) for s in ("", "_first", "_last")))
+    add(MODE, 5, *(f"album_{n}{s}" for n in range(9) for s in ("", "_first", "_extra", "_last")))
     add(BATTLE, 1, *("battle_" + s for s in (
-        "unit_menu", "unit_menu_help", "action_menu", "action_help", "gate_open", "gate_open_help", "turn_menu",
-        "turn_help", "objective", "members", "phase_end", "enemy_phase", "technique", "start", "won", "lost")))
-    add(BATTLE, 14, *("battle_" + s for s in (
-        "items", "items_help", "sortie", "robo_help", "robo_partner", "robo", "robo_status", "robo_status_2",
-        "robo_return")))
+        "turn_menu", "objective", "members", "phase_end", "enemy_phase", "technique", "start", "won", "lost")))
+    add(BATTLE, 14, *("battle_" + s for s in ("sortie", "robo_partner", "robo", "robo_status", "robo_status_2")))
+    add(MENU_DEPTH, 1, "battle_unit_menu")
+    add(MENU_DEPTH, 2, "battle_action_menu", "battle_items")
+    add(MENU_DEPTH, 3, "battle_gate_open")
+    add(HELP_BOX, 2, *("battle_" + s for s in (
+        "unit_menu_help", "action_help", "gate_open_help", "turn_help", "items_help", "robo_help", "robo_return")))
     for i in (*range(10), *range(11, 17)):  # 0-8 the members, 9 and up their Gate Robos; two of those know fewer
-        add(BATTLE, 1, *(f"gate_{i:02d}_{r}" for r in range(1, {12: 4, 13: 5}.get(i, 7))))
+        add(HELP_BOX, 2, *(f"gate_{i:02d}_{r}" for r in range(1, {12: 4, 13: 5}.get(i, 7))))
         if i < 9:
             add(BATTLE, 1, f"status_{i:02d}", f"status_{i:02d}_2")
     return out
@@ -111,6 +116,7 @@ def main():
     ap.add_argument("--build", action="store_true")
     ap.add_argument("--resume", action="store_true")
     ap.add_argument("--write", action="store_true")
+    ap.add_argument("--viewer", action="store_true", help="then every text through the string viewer (phase 2's check)")
     ap.add_argument("--jobs", type=int, default=12)
     ap.add_argument("--out")
     a = ap.parse_args()
@@ -123,7 +129,10 @@ def main():
     for disc, (p, log) in enumerate(runs, 1):
         bad |= p.wait()
         tail = [ln for ln in open(log, encoding="utf-8", errors="replace") if not ln.startswith("[")]
-        print(f"disc {disc}: " + "".join(tail).strip())
+        print(f"disc {disc}: " + "".join(tail).strip(), flush=True)
+    if a.viewer:
+        bad |= subprocess.call([sys.executable, "-X", "utf8", os.path.join(HERE, "viewer.py"), "all",
+                                "--jobs", str(a.jobs)] + (["--build"] if a.build else []))
     return 1 if bad else 0
 
 

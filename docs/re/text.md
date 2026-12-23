@@ -10,7 +10,7 @@
 - **verified** (read) The developers' own source as plain text: Shift-JIS with CR LF, tabs and comments. The game reads numbers and quoted strings from it.
 - To translate: every string in double quotes. Lines look like `number speaker, expression, "text"`; unit names, attack names, retreat (撤退) and mission (作戦) lines are quoted too. New line inside a string: `__` (two underscores). After `trg prm action prm` comes the trigger table (numbers).
 - No addresses, so strings can grow; the file's sector count is the limit until its index entry changes.
-- **guess** The parser copies strings to fixed buffers. Find their sizes before phase 6.
+- **verified** (RAM) Talk lines are copied to blocks of 0x7E bytes: two bytes of face and speaker, then at most 124 bytes with the `||` (engine.md). Sizes for unit and attack names: not read yet, find them before phase 6.
 
 ## Text in the program (SLPS_022.46)
 - Two ranges: **0x80010000-0x800168A0**, and short strings in 8-byte slots at **0x800CD4C8-0x800CD8D0** (gate names 疾風 生命 迫撃 鉄壁 幻惑 電光 百獣 氷雪 爆熱, 司令, 秘書, 移動, 行動, 通信, 待機, 会話, 体力, なし, 長, 員, 歩行, 浮遊). A sweep of the rest of the program found no other text.
