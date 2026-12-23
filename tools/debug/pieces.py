@@ -59,12 +59,49 @@ class Machine:
         return out
 
 
+def picture(exe, routines, build, out):
+    """Every message drawn from the sheet, three beside each other, with the window's inner edges (66-246) marked."""
+    import gfx
+    import numpy as np
+    from PIL import Image
+    sheet = (gfx.draw(["file_screen"])[0, 12, 0] if build else gfx.Pic(0, 12)).px
+    tiles = []
+    for r in routines:
+        m = Machine(exe)
+        m.call(SETUP)
+        a = np.full((62, 320), 7, np.uint8)
+        drawn = m.pieces(r)
+        if len({k for k, *_ in drawn}) != len(drawn):
+            sys.exit(f"{r:08X} links a piece twice: {drawn}")
+        a[:, (66, 246)] = 9
+        for k, x, y, u, v, w in drawn:
+            y -= 64 if y < 150 else 160
+            if w and v + 12 <= 256:
+                part = sheet[v:v + 12, u:u + w] == 1
+                a[y:y + 12, x:x + part.shape[1]][part] = 1
+        tiles.append(a)
+    tiles += [np.full((62, 320), 7, np.uint8)] * (-len(tiles) % 3)
+    rows = [np.concatenate(tiles[k:k + 3], 1) for k in range(0, len(tiles), 3)]
+    im = np.concatenate([np.concatenate((r, np.zeros((2, 960), np.uint8))) for r in rows])
+    colours = np.zeros((16, 3), np.uint8)
+    colours[1], colours[7], colours[9] = (30, 30, 60), (180, 180, 205), (220, 60, 60)
+    Image.fromarray(colours[im]).save(out)
+    print(out)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("routines", nargs="*", type=lambda x: int(x, 16))
-    ap.add_argument("--program")
+    ap.add_argument("--build", action="store_true", help="with the changes of gfx/file_screen.py")
+    ap.add_argument("--picture", help="PNG of all messages as they stand on the screen")
     a = ap.parse_args()
-    exe = Path(a.program).read_bytes() if a.program else arc.load()[0]
+    exe = arc.load()[0]
+    if a.build:
+        import gfx
+        exe = bytearray(exe)
+        gfx.groups()["file_screen"].patch(exe)
+    if a.picture:
+        return picture(exe, a.routines or ROUTINES, a.build, a.picture)
     for r in a.routines or ROUTINES:
         m = Machine(exe)
         m.call(SETUP)

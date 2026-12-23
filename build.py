@@ -2,7 +2,7 @@
 
 The dumps are checked against rom.sha1, unpacked once (tools/disc.py), and packed again with the program and MAIN.TIM
 taken from make(). Both discs hold the same program and archive, so one pair serves both. tools/insert.py puts the
-English in. --marker builds build/marker_disc<N> instead: every text shows its id and fills its box.
+English in, tools/gfx.py the redrawn graphics. --marker builds build/marker_disc<N> instead: every text shows its id and fills its box.
 """
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import arc
 import check_rom
 import disc
+import gfx
 import insert
 
 
@@ -35,7 +36,13 @@ def main(args):
     program, new, problems = insert.edits(marker)
     if problems:
         return "\n".join([*problems[:40], f"{len(problems)} texts don't fit; nothing built"])
-    game = make(new, program)
+    if not marker:
+        program = bytearray(program)
+        pictures = gfx.edits(program)
+        if both := set(pictures) & set(new):
+            return f"text and graphics both change {sorted(both)}"
+        new |= pictures
+    game = make(new, bytes(program))
     name = "marker" if marker else "gatekeepers_en"
     with ThreadPoolExecutor(2) as ex:
         for image in ex.map(lambda n: write(n, *game, ROOT / f"build/{name}_disc{n}.bin"), discs):

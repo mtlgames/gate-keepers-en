@@ -171,6 +171,20 @@ class Pic:
         self.px[y:y + a.shape[0], x:x + a.shape[1]] = np.array(pick)[near]
 
 
+class Canvas(Pic):
+    """An empty picture with the same drawing methods, for lettering that the sheet holds in pieces."""
+
+    def __init__(self, w, h, index=0):
+        self.key, self.w, self.h = "canvas", w, h
+        self.px = np.full((h, w), index, np.uint8)
+        self.jp = self.px.copy()
+
+    def paste(self, box, pic, x, y):
+        """A box of the canvas into a sheet at x, y."""
+        bx, by, w, h = box
+        pic.px[y:y + h, x:x + w] = self.px[by:by + h, bx:bx + w]
+
+
 def pixel(text):
     """The game's own English letters (fonts/gk_letters.txt) as a True/False picture, 11 rows."""
     out, pen = np.zeros((11, 2000), bool), 0

@@ -9,6 +9,8 @@ import subprocess
 import tempfile
 from pathlib import Path
 
+import numpy as np
+
 import arc
 import entext
 
@@ -18,7 +20,12 @@ ARMIPS = ROOT / "tools" / "armips" / "armips.exe"
 CELLS, FIXED = 1932, 15 * 84  # glyph cells; those in font rows 0-14 keep characters, rows 15-22 are drawn at run time
 PIXELS = 20                   # start of the pixels in the font TIM behind the palette block
 NO_CHARACTER = 0xFFFF
-PAYLOAD_AT = 0x800EF548       # asm/text.asm: behind the engine's buffers; the moved strings come first
+MAP_LABELS = 0x8001326C       # the map plate of a battle: 高度, 進入不可, 移動不可 as glyph numbers, four cells each
+LABELS = (("Height", 2), ("No entry", 4), ("Blocked", 4))
+HEIGHT = ("#..#......#.......#....#", "#..#..............#....#", "#..#..##..#..###.###..##", "####.#..#.#.#..#.#..#..#",
+          "#..#.####.#.#..#.#..#..#", "#..#.#....#.#..#.#..#..#", "#..#.#..#.#.#..#.#..#..#", "#..#..##..#..###.#..#..#",
+          "...............#........", "...............#........", ".............##.........")
+PAYLOAD_AT = 0x800EF548      # asm/text.asm: behind the engine's buffers; the moved strings come first
 
 
 def _files():
@@ -58,8 +65,53 @@ def font_sheet():
                 a, b = x + col, u + col
                 if source[(y + row) * 128 + a // 2] >> (a % 2 * 4 + p) & 1:
                     tim[start + (v + row) * 128 + b // 2] |= 1 << (b % 2 * 4 + q)
+    for k, picture in zip(label_cells(order), _label_pictures()):
+        p, x, y = _cell(k)
+        for row, col in zip(*picture.nonzero()):
+            b = x + int(col)
+            tim[start + (y + int(row)) * 128 + b // 2] |= 1 << (b % 2 * 4 + p)
     table = b"".join(c or struct.pack("<H", NO_CHARACTER) for c in order)
     return bytes(tim), table + struct.pack("<H", NO_CHARACTER) * (CELLS - FIXED)
+
+
+def _label_pictures():
+    """The ten cells of LABELS, 11 rows by 12 columns each."""
+    out = []
+    for text, cells in LABELS:
+        strip = np.zeros((11, cells * 12), bool)
+        if text == "Height":  # 29 pixels in the game's letters, and the number begins after 24
+            m = np.array([[c == "#" for c in row] for row in HEIGHT])
+        else:
+            m = np.zeros((11, 2000), bool)
+            pen = 0
+            for c in entext.codes(text):
+                advance, rows = entext.font()[c]
+                m[:, pen:pen + 8] |= np.array([[bool(bits >> x & 1) for x in range(8)] for bits in rows])
+                pen += advance
+            m = m[:, :pen]
+        strip[:, :m.shape[1]] = m
+        out += [strip[:, 12 * k:12 * k + 12] for k in range(cells)]
+    return out
+
+
+def label_cells(order=None):
+    """The glyph cells the pictures of LABELS go to: the last ones no character needs."""
+    if order is None:
+        table = font_sheet()[1]
+        order = [None if table[2 * k:2 * k + 2] == struct.pack("<H", NO_CHARACTER) else 1 for k in range(FIXED)]
+    return [k for k, c in enumerate(order) if c is None][-sum(n for _, n in LABELS):]
+
+
+def put_labels(program):
+    """The map plate's table: three labels of four glyph numbers (plane, column, row)."""
+    numbers = [n % 4 << 10 | n // 4 % 21 << 5 | n // 84 for n in label_cells()]
+    height, entry, blocked = numbers[:2], numbers[2:6], numbers[6:]
+    old = struct.unpack_from("<12H", program, arc.off(MAP_LABELS))
+    if old != (0x40, 0x440, 0, 0, 0x20, 0x420, 0x820, 0xC20, 0x800, 0xC00, 0x820, 0xC20):
+        raise RuntimeError("the map plate's table isn't the original")
+    out = bytearray(program)
+    struct.pack_into("<12H", out, arc.off(MAP_LABELS), *height, 0, 0, *entry, *blocked)  # cell 0 is blank
+    return bytes(out)
 
 
 def install(exe, long_texts, moved, player):
@@ -82,4 +134,5 @@ def install(exe, long_texts, moved, player):
     if len(program) != len(exe):
         raise RuntimeError("the program changed size")
     sheet, table = font_sheet()
+    program = put_labels(program)
     return program, {(0, 1): sheet, (0, 2): payload + table}
