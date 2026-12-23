@@ -49,10 +49,10 @@ TITLES = {
         (247, 305, 4, 4, CREDITS, (22, 24, 208, 192), [
             ("head", 30, 30, "Planning"),
             ("name", 30, 46, "GONZO Game Production Dept."),
-            ("head", 118, 139, "Producers"),
-            ("name", 118, 155, "Akinobu Kuroda (ESP)"),
-            ("name", 118, 173, "Satoko Takanashi (GONZO)"),
-            ("name", 118, 191, "Shinji Nakajima (GONZO)")]),
+            ("head", 118, 136, "Producers"),
+            ("name", 118, 152, "Akinobu Kuroda (ESP)"),
+            ("name", 118, 170, "Satoko Takanashi (GONZO)"),
+            ("name", 118, 188, "Shinji Nakajima (GONZO)")]),  # a subtitle starts below (subs.covered)
         (491, 545, 1, 0, CREDITS, (108, 180, 124, 32), [
             ("small", 116, 183, "©1998  GONZO"),
             ("small", 116, 197, "©1999  KADOKAWA/ESP")]),

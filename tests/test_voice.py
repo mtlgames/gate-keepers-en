@@ -35,6 +35,13 @@ def test_a_forgotten_source_line_or_overlap_is_reported():
     assert f"{first['id']}: no English" in subs.incomplete(blank)
 
 
+def test_a_line_over_a_title_of_the_movie_is_reported():
+    entries = subs.load()["entries"]
+    assert subs.covered(entries) == []
+    early = [{**e, "start": 134.44} if e["id"] == "MO01-14" else e for e in entries]
+    assert subs.covered(early) == ["MO01-14: frames 2017-2022 have 'What the...?' in the same rows"]
+
+
 def test_wrap_balances_two_lines_and_refuses_more():
     text = "Remember how they buried that time capsule when the Expo closed?"
     for how in subs.MOVIE, subs.ENDING:
@@ -65,6 +72,9 @@ def test_an_archive_without_a_line_or_without_the_index_is_reported(whole):
     broken = bytearray(built + index)
     broken[at + len(ours[k]) // 2] ^= 0x55
     assert len(subs.not_built(bytes(broken))) == 1
+    late = bytearray(built + index)
+    late[at + 10] ^= 1  # the frame in which the first line leaves the screen
+    assert len(subs.not_built(bytes(late))) == 1
 
 
 def test_the_original_movie_counts_as_not_built(monkeypatch):

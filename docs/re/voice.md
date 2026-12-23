@@ -21,7 +21,7 @@ Lines to subtitle: `voice/lines.json` (rules and check: `tools/subs.py`). Audio:
 - Movies are 24-bit colour, decoded in strips of 16 pixels: `movie_strip` (8006A698) writes the letters into each strip before it goes to VRAM. `movie_run` (8006A1FC) loads the file and `movie_read` (8006AA78) keeps the number of the frame read last at 800CD4F4.
 - Endings (story 29): `voice_call` (80067E6C) loads the file for clips B9-C0, `voice_position` (80068094) counts sectors, `voice_draw` (8006258C) adds sprites; the texture is at VRAM 640,448, its colours at 640,480. Story 4 uses the same clip numbers for other speech, so the story number is checked.
 - 800CD4E8 = the loaded file (0 = none), 800CD4EC line wanted, 800CD4F0 line shown, 800CD4F4 time.
-- Checks: `tools/subs.py --built` (index, words and times in both discs), `tools/debug/subcheck.py` (plays all 31 sources from a cold boot, about a minute, and compares every line's pixels with its picture).
+- Checks: `tools/subs.py` (also: no line in the rows and frames of a title in the movie's picture), `--built` (index, words and times in both discs), `tools/debug/subcheck.py` (plays all 31 sources from a cold boot, about a minute, and compares every line's pixels with its picture).
 
 ## Text in the picture of a movie
 - `tools/strmovie.py` puts the frames of `tools/movietext.py` back: only 8x8 blocks with a changed pixel are coded again, the rest keeps its bits, and every frame its sectors. The format is in the file's head; **verified (test, `tests/test_movies.py`)** by coding original frames again, bit for bit, EDC and ECC included. `strmovie.py check` decodes the finished movies with ffmpeg: nothing outside the text differs.

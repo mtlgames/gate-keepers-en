@@ -185,6 +185,23 @@ def expected():
     return movies | {f"A9-{n:03X}" for _, _, n in voice.silent()}
 
 
+def covered(entries):
+    """Lines drawn in the same rows and frames as a title that is part of the movie's picture (tools/movietext.py)."""
+    import movietext
+    out = []
+    for source, titles in movietext.TITLES.items():
+        mine, how = [e for e in entries if e["source"] == source and e.get("en")], style(source)
+        for k, e in enumerate(mine):
+            first, last = span(e, span(mine[k + 1])[0] if k + 1 < len(mine) else None)
+            for t in titles:
+                if first > t[1] or last < t[0]:
+                    continue
+                ours = {how.top + int(r) for r in np.flatnonzero(picture(e["en"], how).any(1))}
+                if ours & set(np.flatnonzero(movietext.lettering(t[6])[1].any(1)).tolist()):
+                    out.append(f"{e['id']}: frames {max(first, t[0])}-{min(last, t[1])} have {t[6][-1][3]!r} in the same rows")
+    return out
+
+
 def incomplete(doc):
     out, sources, entries = [], doc["sources"], doc["entries"]
     want = expected()
@@ -208,7 +225,7 @@ def incomplete(doc):
         why = problem(e, e["en"]) if e.get("en") else "no English"
         if why:
             out.append(f"{e['id']}: {why}")
-    return out
+    return out if out else covered(entries)  # a line that doesn't fit has no picture
 
 
 def stream(image, name):
@@ -269,9 +286,9 @@ def not_built(main):
         if not mine:
             continue
         at, count = arc.lba(index[4 * k:4 * k + 3]) - arc.MAIN_LBA, index[4 * k + 3]
-        lines = unpack(main[at * 2048:(at + count) * 2048])
+        lines, want = unpack(main[at * 2048:(at + count) * 2048]), unpack(ours[k])
         for n, e in enumerate(mine):
-            if n >= len(lines) or lines[n][0] != span(e)[0] or not np.array_equal(lines[n][2], picture(e["en"], style(source))):
+            if n >= len(lines) or lines[n][:2] != want[n][:2] or not np.array_equal(lines[n][2], want[n][2]):
                 out.append(f"{e['id']}: not in the build")
     return out
 

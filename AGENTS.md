@@ -13,7 +13,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Release:  `python -X utf8 tools/release.py --version X.Y` (from phase 9; never publish without the user)
 - Pictures: `python -X utf8 tools/gfx.py` (draws every group of `gfx/`, checks the survey; `show 0/8` = original beside English); movies: `tools/movietext.py`, back into the STR: `tools/strmovie.py [check]`; see them in the game: `python -X utf8 tools/debug/look.py SCENE... [--disc 2]`
 - Speech:   `python -X utf8 tools/subs.py show MO17` (the subtitles of `voice/lines.json`; without arguments: the check); in the game: `tools/debug/subcheck.py [MO17]`, staff roll: `tools/debug/rollcheck.py`; how: `docs/re/voice.md`
-- Phase 7:  `python -X utf8 tools/check_insert.py` (the built discs: texts, boxes, pictures, speech, titles; `docs/ranges.tsv` = all the build may change)
+- Phase 7:  `python -X utf8 tools/check_insert.py` (texts, boxes, pictures, speech, titles in the source, and `tools/built.py`: both discs in `build/` are exactly what the source gives, so build first; `docs/ranges.tsv` = all the build may change)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`, then the skill's `scripts/fetch_emu.py` for each of `pcsx psx-bios mkpsxiso armips xdelta3`
 

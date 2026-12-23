@@ -33,15 +33,12 @@ def write(n, exe, data, image, movies=()):
     return disc.pack(n, {disc.PROGRAM[n]: exe, "MAIN.TIM": data, **films}, image)
 
 
-def main(args):
-    discs = [int(a) for a in args if a in ("1", "2")] or [1, 2]
-    marker = "--marker" in args
-    if len(args) != len([a for a in args if a in ("1", "2", "--marker")]):
-        return "usage: build.py [1] [2] [--marker]"
-    check_rom.check()
+def source(marker=False):
+    """(program, MAIN.TIM, paths of the changed movies) made from the source as it is now; tools/built.py compares the
+    discs in build/ with it. ValueError if something doesn't fit."""
     program, new, problems = insert.edits(marker)
     if problems:
-        return "\n".join([*problems[:40], f"{len(problems)} texts don't fit; nothing built"])
+        raise ValueError("\n".join([*problems[:40], f"{len(problems)} texts don't fit; nothing built"]))
     movies = []
     if not marker:
         with ThreadPoolExecutor(2) as ex:
@@ -52,9 +49,21 @@ def main(args):
         program = bytearray(program)
         pictures = gfx.edits(program)
         if both := set(pictures) & set(new):
-            return f"text and graphics both change {sorted(both)}"
+            raise ValueError(f"text and graphics both change {sorted(both)}")
         new |= pictures
-    game = make(new, bytes(program))
+    return *make(new, bytes(program)), movies
+
+
+def main(args):
+    discs = [int(a) for a in args if a in ("1", "2")] or [1, 2]
+    marker = "--marker" in args
+    if len(args) != len([a for a in args if a in ("1", "2", "--marker")]):
+        return "usage: build.py [1] [2] [--marker]"
+    check_rom.check()
+    try:
+        *game, movies = source(marker)
+    except ValueError as x:
+        return str(x)
     name = "marker" if marker else "gatekeepers_en"
     with ThreadPoolExecutor(2) as ex:
         for image in ex.map(lambda n: write(n, *game, ROOT / f"build/{name}_disc{n}.bin", movies), discs):

@@ -3,6 +3,7 @@ story verdicts are about the script as it is now. Exit 1 if any part fails.
 
     python -X utf8 tools/check_insert.py
 
+lint, story, boxes and pictures read the source; `built` proves that the discs are made from that source, byte by byte.
 The parts run side by side; each prints its last lines.
 """
 import filecmp
@@ -65,6 +66,11 @@ def titles():
     return int(bool(bad)), "\n".join([*bad, f"movie titles: {len(bad)} not in the build" if bad else "movie titles: ok"])
 
 
+def built():
+    """The discs hold exactly what the source gives now: the parts above that read only the source count for them too."""
+    return run("tools/built.py")
+
+
 def polish():
     left = [x for x in (ROOT / "docs/polish.md").read_text(encoding="utf-8").splitlines() if x.startswith("- [ ]")]
     return int(bool(left)), "\n".join(left) or "polish: all ticked"
@@ -76,7 +82,7 @@ def ranges():
 
 
 def main():
-    parts = [lint, story, boxes, pictures, speech, titles, ranges, polish]
+    parts = [lint, story, boxes, pictures, speech, titles, built, ranges, polish]
     failed = []
     with ThreadPoolExecutor(len(parts)) as pool:
         for part, (code, out) in zip(parts, pool.map(lambda f: f(), parts)):
