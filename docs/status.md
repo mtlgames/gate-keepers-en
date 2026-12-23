@@ -2,8 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started. Phases 0 (setup), 1 (recon) and 2 (debug tool) are done.
-- **Next:** phase 3: unpack both discs, rebuild them with no edits, and prove by a test that the images are byte-identical (`docs/re/archive.md` for the disc and `MAIN.TIM` layout; `tools/mkpsxiso/` holds dumpsxiso and mkpsxiso). `work/disc1|2/tree` already holds dumpsxiso's output.
+- **Phase:** 4. Extract, not started. Phases 0 (setup), 1 (recon), 2 (debug tool) and 3 (identity build) are done.
+- **Next:** phase 4: write every text to `script/` (story, battle, program strings, other text files: `docs/re/text.md`, `docs/re/script.md`), with a test that encoding the decoded text gives the original bytes and that the text ranges are fully covered. The ids of `viewer.py ids` are the ones to use.
+- **Build path** (`build.py`; `docs/re/archive.md`, Rebuild): `edits()` returns the changed archive files as {(group, index): payload}; `arc.pack` puts them in `MAIN.TIM` and moves a file that grew to the 259 filler sectors; `disc.pack` runs mkpsxiso. `lzss.join` packs groups 23-26. Changes to the program itself have no step yet: they go into `make()`, after `arc.pack`.
 - **Debug tool** (`tools/debug/`, how to use: AGENTS.md and the top of each file; how it works: `docs/re/engine.md`):
   - `scenes.py`: every scene of both discs from a cold boot with a state and a shot, then the edited saves loaded from the title. `--viewer` adds every text. `--build` runs it on our build: the check to repeat after engine, font and graphics changes.
   - `warp.lua`: one scene by name (story, battle, chapter card, every menu and help box, technique lists, status pages, save and load screens, album, songs, movies, endings, staff roll).

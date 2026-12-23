@@ -14,6 +14,11 @@ Tools: `tools/arc.py` (index, unpack), `tools/lzss.py`, `tools/disall.py` (disas
 - Tables lie at 0x800C1968-0x800C26F0. A file is at most 255 sectors (one count byte).
 - **verified** (code) The buffer is allocated as sectors * 2048 (`80019C80` malloc, `80019C60` free), so a longer file needs only its entry changed, and heap room. `8001B198` resets the loader; byte ctx+0x1013E is 2 when the load is done.
 - Files keep their sector: moving one means writing a new BCD time. If `MAIN.TIM` keeps its size, no other file on the disc moves.
+- **verified (test)** Every file is its data, one FF, then zeros to the end of its last sector. 42 of the 795 different files have more than one entry (groups 10 and 11 among them): change one, change all.
+
+## Rebuild
+- **verified (test, `tests/test_identity.py`)** `build.py` with every archive file taken out and put back gives both dumps byte for byte. Path: `arc.pack` (files into `MAIN.TIM`, new index entries for longer ones) > `disc.pack` (mkpsxiso with `MAIN.TIM` and the program replaced; refuses a file that changes size).
+- `disc.pack(n, {name: bytes})` also takes movies (`MO01.STR`, 2336 bytes a sector), for subtitles.
 
 | Group | Files | Content |
 |---|---|---|
@@ -30,12 +35,13 @@ Tools: `tools/arc.py` (index, unpack), `tools/lzss.py`, `tools/disall.py` (disas
 | 40, 41 | 70, 70 | Battle effects: images, data |
 
 ## LZSS (groups 23-26)
-- **verified (test)** `8009C210(src, dst)`. Header: u32 packed size (with the 8 header bytes), u32 unpacked size. 4 KB window filled with zeros, writing from 0xFEE. Flag bits low first, 1 = literal. Pair: low 8 bits of the position, then high 4 bits of the position and length - 3. All 87 files unpack to the declared size.
-- Groups 23-25: one block at 0. Group 26: two u32 block sizes, then the two blocks at 8 and 8 + size.
+- **verified (test)** `8009C210(src, dst)`. Header: u32 packed size (with the 8 header bytes), u32 unpacked size. 4 KB window, filled with zeros, writing from 0xFEE. Flag bits low first, 1 = literal. Pair: low 8 bits of the position, then high 4 bits of the position and length - 3. All 87 files unpack to the declared size.
+- **verified (test)** The packer was Okumura's `lzss.c`: `lzss.pack` repeats its search tree and gives the original bytes for all 87.
+- Groups 23-25: one block at 0. Group 26: two u32 block sizes, then the two blocks at 8 and 8 + size; the first block is filled up to a whole word and its size counts the filling. `lzss.join` writes all of these.
 
 ## Free space
 - **verified** (search) The program has no free run: every zero run of 200 bytes or more (the longest is 0x800CB599, 4,203 bytes) is a buffer the code refers to.
-- **verified (test)** `MAIN.TIM` has sectors no index entry points to. **Sectors 9532-9790 (259 sectors, 530 KB) are filler**: one all-zero sector starting FF, then spaces with a few line breaks. No disc time in the program points there. Use this for files that grow; the first writes need a boot test.
+- **verified (test)** `MAIN.TIM` has sectors no index entry points to. **Sectors 9532-9790 (259 sectors, 530 KB) are filler**: one all-zero sector starting FF, then spaces with a few line breaks. No disc time in the program points there. `arc.pack` puts files that grow here. **verified** (boot test) with 11 files moved to 9532-9657 and their old sectors overwritten (font, character table, title messages, story and battle scripts, songs, two album pictures): title, two stories, a battle, its menu, the option menu and the album draw as on the original.
 - Sectors 0-37 and 10128-10158 hold unused pictures (the A.E.G.I.S. emblem, the licence card, a dashboard with ロード中です / セーブ終了 text). No disc time in the program points at them (**guess**: never shown; the emblem's sectors would be next to use).
 - Story scripts use 453,685 of 520,192 bytes in their sectors, battle scripts 431,670 of 462,848.
 - **verified** (start-up code) Memory: zeroed data 0x800CDB70-0x800EB0C8, heap from 0x800EB0C8 up to the stack (40 KB below 0x80200000), about 1 MB. New code and an English font can sit after 0x800EB0C8 if the heap start (the lui/addiu pair at 0x8009C38C) moves up by the same amount. **guess**: how much the heap can spare; measure its peak in phase 5.

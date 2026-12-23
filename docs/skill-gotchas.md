@@ -15,4 +15,8 @@ One line each: the skill file it belongs in, then the fact.
 - emulator-qa.md §String viewer: compare the viewer's ids with the extractor's per scene. It found the choice box needing its branch command, and a text one behind the game's own "last line".
 - emulator-qa.md §Save editor: a save without a checksum can still hold a copy of some fields as a key. Test one edit per record, not only a card whose edits change nothing.
 - platform-ps1.md: on PCSX-Redux `L.press` queues; keys queued from a condition that turns true twice play twice. Guard with a flag.
+- pipeline.md §Identity: an LZSS with a 4 KB window written from 0xFEE is usually Okumura's `lzss.c`. Greedy search is not enough: port its binary tree, and the ring bytes it still reads past the end of the data. All 87 files matched on the first run, at 2.5 s per MB in plain Python (compare the 18-byte keys as integers).
+- platform-ps1.md §Disc rebuild: `<file name="X" source="new/X">` in a copy of `layout.xml` replaces a file without touching the unpacked tree. mkpsxiso accepts a file of another size and moves every later one, so refuse that in the build when the game loads by disc time.
+- pipeline.md §Identity: test the relocation path in the game too: move files to the free area, overwrite their old sectors, and compare scenes with the original.
+- pipeline.md §Checks: run one pytest process per test file side by side; the pre-commit check here takes 11 s with two 600 MB rebuilds in it.
 - SKILL.md Step 0: `doctor.py` takes one `--smoke` command and needs the hook committed first; a two-disc repo wraps it (`tools/doctor_check.py`) and boots the second disc beside it.
