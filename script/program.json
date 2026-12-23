@@ -801,7 +801,7 @@
   "id": "800110D4",
   "kind": "weapon",
   "jp": "記念の木刀[nl]ワルサーＰＰＫ",
-  "en": "Trophy Bokken[nl]Walther PPK",
+  "en": "Wooden Sword[nl]Walther PPK",
   "ptr": [
    "800C1944"
   ],
@@ -861,7 +861,7 @@
   "id": "800119B8",
   "kind": "technique",
   "jp": "記念の木刀　　　　　",
-  "en": "Trophy Bokken",
+  "en": "Wooden Sword",
   "ptr": [],
   "code": []
  },
@@ -3175,7 +3175,7 @@
   "id": "800CD528",
   "kind": "weapon",
   "jp": "体力",
-  "en": "Strength",
+  "en": "Bare Hands",
   "ptr": [
    "800C194C"
   ],

@@ -641,7 +641,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10A2409",
@@ -676,7 +676,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10A252C",
@@ -837,7 +837,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10A2A92",
@@ -991,7 +991,7 @@
   "kind": "message",
   "speaker": "悪魔伯爵",
   "jp": "何だと、この小娘が！？",
-  "en": "What was that, you little wench!?"
+  "en": "What was that, you impudent little girl!?"
  },
  {
   "id": "10A2FAB",
@@ -1523,7 +1523,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "あ？　すいませんでした？",
-  "en": "Oh? I'm sorry?"
+  "en": "Ah...? Did I...? I'm sorry..."
  },
  {
   "id": "10A3EC4",
@@ -1537,7 +1537,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "10A3F3A",
@@ -1677,7 +1677,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10A45A6",
@@ -2293,7 +2293,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（…………）",
-  "en": ""
+  "en": "(...)"
  },
  {
   "id": "10A5A8A",
@@ -2356,7 +2356,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "？？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "10A5D2A",
@@ -2531,7 +2531,7 @@
   "kind": "message",
   "speaker": "メガネ",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10A637E",
@@ -2692,7 +2692,7 @@
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10A6870",
@@ -2790,7 +2790,7 @@
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10A6BB7",
@@ -2832,7 +2832,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（たしかに、明日のことは、[nl]明日になんなきゃ、[nl]誰にも、判んないもんな……）",
-  "en": "(She's right. Nobody knows about tomorrow till tomorrow comes...)"
+  "en": "(I guess it's true. Nobody knows about tomorrow till tomorrow comes...)"
  },
  {
   "id": "10A6D16",
@@ -2958,7 +2958,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "！？",
-  "en": ""
+  "en": "!?"
  },
  {
   "id": "10A71E7",

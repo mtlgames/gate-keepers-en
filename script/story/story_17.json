@@ -590,7 +590,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "11011FD",
@@ -722,7 +722,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1101612",
@@ -1321,7 +1321,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1102871",
@@ -1384,7 +1384,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "11029EF",
@@ -1426,7 +1426,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1102AFF",
@@ -1461,7 +1461,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "1102BE7",
@@ -1517,7 +1517,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "1102D98",
@@ -1573,7 +1573,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1102FD8",
@@ -2235,7 +2235,7 @@
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "11047ED",
@@ -2395,7 +2395,7 @@
   "id": "1104BC2",
   "kind": "choice",
   "jp": "もちろん面白い[opt]正直、ツライ",
-  "en": "Of course it's fun.[opt]Honestly, it's tough."
+  "en": "Of course it's fun[opt]Honestly, it's tough"
  },
  {
   "id": "1104BEB",
@@ -2444,7 +2444,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "1104CC5",
@@ -2535,7 +2535,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ほら、雪乃ちゃんと初めて出会った時。[nl]「今まで一人で生きてきた」[nl]って、たしか、そう言ってたよね？",
-  "en": "You know, when we first met, Yukino-chan, you said \"I have lived alone until now.\" Didn't you?"
+  "en": "You know, when we first met, Yukino-chan, you said \"Long, long have I lived alone.\" Didn't you?"
  },
  {
   "id": "1104F3D",
@@ -2633,7 +2633,7 @@
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "110524F",

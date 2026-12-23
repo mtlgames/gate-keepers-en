@@ -4,7 +4,7 @@
   "kind": "message",
   "speaker": "謎の少女",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1090058",
@@ -193,14 +193,14 @@
   "kind": "message",
   "speaker": "謎の少女",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "109056F",
   "kind": "message",
   "speaker": "謎の少女",
   "jp": "判った、あなたに付いて行ってみる。",
-  "en": "Understood. I will try going with you."
+  "en": "I understand. I will try going with you."
  },
  {
   "id": "1090597",
@@ -494,7 +494,7 @@
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "109110A",
@@ -737,7 +737,7 @@
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "私みたいに日焼けした子より、やっぱり、[nl]色白の、金髪の子の方が、[nl]お人形みたいで、カワイイですもんね。",
-  "en": "A fair-skinned blonde is like a doll. Of course she's cuter than a sunburned girl like me."
+  "en": "A fair-skinned blonde is like a doll. Of course she's cuter than a tanned girl like me."
  },
  {
   "id": "109187E",
@@ -1412,7 +1412,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1093248",
@@ -1426,7 +1426,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1093274",
@@ -1440,7 +1440,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10932F9",
@@ -1496,7 +1496,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10934CB",
@@ -1510,7 +1510,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "………………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10934F6",
@@ -1566,7 +1566,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "？？？？？？？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "109379C",
@@ -1699,7 +1699,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1093C0D",
@@ -1720,7 +1720,7 @@
   "kind": "message",
   "speaker": "ジュン",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1093C8E",
@@ -1810,7 +1810,7 @@
   "kind": "message",
   "speaker": "ジュン",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1093E7B",
@@ -1901,7 +1901,7 @@
   "kind": "message",
   "speaker": "ジュン",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "109417F",
@@ -1922,7 +1922,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10941C3",
@@ -2146,7 +2146,7 @@
   "kind": "message",
   "speaker": "フェイ",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10949D8",
@@ -2746,7 +2746,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "1095B8A",
@@ -2795,7 +2795,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（雪山から、いきなり都会の学校だし、[nl]何かと落ち着かないのかな。[nl]ま、しばらくそっとしておくか……）",
-  "en": "(From a snowy mountain straight to a city school... Maybe she can't settle down. I'll leave her be for a while...)"
+  "en": "(From a snowy mountain straight to a city school... Maybe she feels out of place. I'll leave her be for a while...)"
  },
  {
   "id": "1095CD1",

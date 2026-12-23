@@ -39,7 +39,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "お前は人間なのに、なぜ、[nl]ヤツらに協力なんかしたんだ？",
-  "en": "You're human! So why would you ever help the likes of them?"
+  "en": "You're human. So why would you ever help the likes of them?"
  },
  {
   "id": "11C0156",
@@ -165,7 +165,7 @@
   "kind": "message",
   "speaker": "影山零士",
   "jp": "ゲートは……希望なんかじゃない……。",
-  "en": "The Gates... aren't any kind of hope..."
+  "en": "The Gates... aren't hope at all..."
  },
  {
   "id": "11C05C2",
@@ -200,7 +200,7 @@
   "kind": "message",
   "speaker": "影山零士",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "11C0640",
@@ -214,7 +214,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "11C0677",
@@ -291,7 +291,7 @@
   "kind": "message",
   "speaker": "司令",
   "jp": "第三段階の時空のゲートは、門番が、[nl]時間の彼方へ飛ばされる代わりに、[nl]ただ一度、希望を手の中に取り戻せる。",
-  "en": "At the Third Stage, the Gate of Space-Time hurls its keeper beyond time. In return, just once, a lost hope can be regained."
+  "en": "At the Third Stage, the Gate of Space-Time hurls its keeper beyond time. But just once, it puts hope back in our hands."
  },
  {
   "id": "11C0943",
@@ -305,7 +305,7 @@
   "kind": "message",
   "speaker": "司令",
   "jp": "君だけの希望を、その手に掴みたまえ。",
-  "en": "Take hold of the hope that is yours alone."
+  "en": "Take hold of it with your own hands, the hope that is yours alone."
  },
  {
   "id": "11C0993",

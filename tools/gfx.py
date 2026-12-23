@@ -15,6 +15,7 @@ import functools
 import hashlib
 import importlib.util
 import os
+import random
 import sys
 from pathlib import Path
 
@@ -105,6 +106,13 @@ class Pic:
         piece = self.jp[sy:sy + sh, sx:sx + sw]
         self.px[y:y + h, x:x + w] = np.tile(piece, (-(-h // sh), -(-w // sw)))[:h, :w]
 
+    def rows(self, box, clean):
+        """Wipe a box on a background that is alike from top to bottom: each row becomes one of the original rows
+        `clean` (their numbers in the image) at the same columns."""
+        x, y, w, h = box
+        for k in range(h):
+            self.px[y + k, x:x + w] = self.jp[clean[k * 7 % len(clean)], x:x + w]
+
     def smear(self, box, ink):
         """Take writing off a background that changes from left to right: every pixel of the indices `ink` and its
         neighbours gets the pixel of the nearest clean row in the same column."""
@@ -173,6 +181,30 @@ def pixel(text):
                 out[y, pen + x] |= bool(bits >> x & 1)
         pen += advance
     return out[:, :max(pen - 1, 1)]
+
+
+def shelves(widths, rooms):
+    """Places for pieces of equal height: {name: width} into rooms [(x, y, width)] -> {name: (x, y)}. Rooms may be short
+    ends of rows. Tries many orders and raises when nothing fits."""
+    pick = random.Random(1)
+    for spread in range(4000):
+        left = [list(r) for r in rooms]
+        out = {}
+        for name in sorted(widths, key=lambda n: (-widths[n] + (pick.gauss(0, 25) if spread else 0), n)):
+            fit = [r for r in left if r[2] >= widths[name]]
+            if not fit:
+                break
+            r = min(fit, key=lambda r: r[2])
+            out[name] = r[0], r[1]
+            r[0], r[2] = r[0] + widths[name], r[2] - widths[name]
+        else:
+            return out
+    raise ValueError(f"{sum(widths.values())} pixels of pieces don't fit into {sum(r[2] for r in rooms)}")
+
+
+def poke(program, address, data):
+    """Bytes into the program (a bytearray) at a RAM address."""
+    program[arc.off(address):arc.off(address) + len(data)] = bytes(data)
 
 
 def bold(m):

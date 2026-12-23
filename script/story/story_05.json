@@ -213,7 +213,7 @@
   "kind": "message",
   "speaker": "メガネ",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "104080F",
@@ -646,7 +646,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1041839",
@@ -785,7 +785,7 @@
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1041C8A",
@@ -939,7 +939,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "………………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10421C3",
@@ -995,7 +995,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1042326",
@@ -1009,7 +1009,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "104234E",
@@ -1078,7 +1078,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "104255D",
@@ -1113,7 +1113,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1042662",
@@ -1211,7 +1211,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（…………）",
-  "en": ""
+  "en": "(...)"
  },
  {
   "id": "1042B9B",
@@ -1330,7 +1330,7 @@
   "kind": "message",
   "speaker": "ジュン",
   "jp": "まさか。軍において、上官の命令は絶対。[nl]認めたくなくても、あなたは一応、[nl]ゲートキーパーズ隊の隊長なんだから。",
-  "en": "Don't be absurd. We Gate Keepers are military, and orders are absolute. Like it or not, you are technically our captain."
+  "en": "Hardly. In the military, a superior's orders are absolute. Little as I like it, you are, nominally, the Gate Keepers' captain."
  },
  {
   "id": "1043049",
@@ -1392,7 +1392,7 @@
   "kind": "message",
   "speaker": "ジュン",
   "jp": "そんなこと急に言われても、判りません。[nl]命令だとか上官だとか、[nl]オレたち、軍隊に入った覚えもないし。",
-  "en": "You can't just spring that on me. Orders, superiors... I don't remember any of us joining the army."
+  "en": "You can't just spring that on me. I don't understand. Orders, superiors... I don't remember us joining any army."
  },
  {
   "id": "10432D0",
@@ -1427,7 +1427,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1043442",
@@ -1553,7 +1553,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1043944",

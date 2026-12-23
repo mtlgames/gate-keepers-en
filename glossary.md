@@ -68,6 +68,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 隊長以下３名 | the Captain's team of three | - | - | - |
 | 凰妃玲 | Feng Feiling | Feiling Feng | the Chinese order stays, as she says it herself | - |
 | 大熊猫 | big bear-cat | giant panda | Fei's word, which Shun doesn't know; パンダ is panda | - |
+| 大熊猫さん | Mr. Big Bear-Cat | - | Fei calls animals "Mr." (Mr. Panda, Mr. Dog); 動物さん in general is just "animals" | - |
 | 日焼け | tan / tanned | sunburn, sunburned | Kaoru, from training outdoors | - |
 | アームストロング船長 | Commander Armstrong | Captain Armstrong | - | - |
 | 契約者 | pact-holder | contractor | the prophecy about the Gates | - |

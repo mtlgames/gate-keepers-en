@@ -53,14 +53,14 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "でも休み時間……彼……図書室で……、[nl]私の好きな本を読んでいて……。[nl]それからは……私の方が勝手に……。",
-  "en": "But at recess... in the library... he was reading... a book I love... And after that... it was only me... on my own..."
+  "en": "But at break time... in the library... he was reading... a book I love... From then on... it was all... just on my side..."
  },
  {
   "id": "10D0281",
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10D0291",
@@ -81,7 +81,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10D035D",

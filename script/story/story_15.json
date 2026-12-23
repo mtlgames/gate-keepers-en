@@ -284,7 +284,7 @@
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10E098B",
@@ -1211,7 +1211,7 @@
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10E29AE",
@@ -1434,7 +1434,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（操ちゃんって、ああいう性格だし、[nl]クラスの中での評判、[nl]いまひとつ悪いみたいなんだよな……）",
-  "en": "(That's just how Misao-chan is, but it looks like she's not too popular with the rest of the class...)"
+  "en": "(With Misao-chan being the way she is, it looks like she's not too popular with the rest of the class...)"
  },
  {
   "id": "10E3030",
@@ -1670,7 +1670,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "な、なに言ってんだい、操ちゃん？[nl]オレたちが権力の犬だって？[nl]そいつは……違うんじゃないかな？",
-  "en": "Wh-What are you saying, Misao-chan? That we're lapdogs of power? I... don't think that's right, is it?"
+  "en": "Wh-What are you saying, Misao-chan? That we're lapdogs of power? That's... not right, is it?"
  },
  {
   "id": "10E3885",
@@ -1719,7 +1719,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そ、そんなバカなことないよ！？[nl]相手はインベーダーなんだ！[nl]オレたちの、倒すべき敵なんだ！？",
-  "en": "Th-That's just crazy!? They're Invaders! They're the enemy we've gotta beat!?"
+  "en": "Th-That's just crazy! They're Invaders! They're the enemy we've gotta beat!"
  },
  {
   "id": "10E3AC7",
@@ -2193,7 +2193,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "10E492E",
@@ -2256,14 +2256,14 @@
   "kind": "message",
   "speaker": "ジュン",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10E4B4B",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "私が何をしようと、勝手でしょ！？[nl]あなたが気にすることじゃないわ！[nl]悪いけど、親切の押し売りはやめて！",
-  "en": "What I do is my own affair! It is no concern of yours! I'm sorry, but don't force your kindness on me!"
+  "en": "What I do is my own affair! It is no concern of yours! Sorry, but stop forcing your kindness on me!"
  },
  {
   "id": "10E4BB5",
@@ -2304,7 +2304,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "待ってください、ジュンさん！[nl]何があったんですか！？[nl]オレにも、教えてくださいよ！？",
-  "en": "Please wait, June-san! What happened!? Let me in on it, too!"
+  "en": "Please wait, June-san! What happened!? Please, tell me, too!"
  },
  {
   "id": "10E4CAF",
@@ -2325,7 +2325,7 @@
   "kind": "message",
   "speaker": "ジュン",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10E4D57",
@@ -2416,7 +2416,7 @@
   "kind": "message",
   "speaker": "ジュン",
   "jp": "殺されたら、殺し返すしかないわ！[nl]私の大事な人を奪った奴らを！[nl]そう、あの憎い影山零士のヤツを！",
-  "en": "If they kill, we can only kill them back! They took someone dear to me! Yes, that hateful Reiji Kageyama!"
+  "en": "If they kill, we can only kill them back! The ones who took someone dear from me! Yes, that hateful Reiji Kageyama!"
  },
  {
   "id": "10E504B",
@@ -2583,7 +2583,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "10E55C4",
@@ -3142,7 +3142,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "10E6561",
@@ -3268,7 +3268,7 @@
   "kind": "message",
   "speaker": "フェイ",
   "jp": "きっとそれ、パンダさんのニセ物だよ！[nl]だからフェイがやっつける！[nl]動物さん、絶対に悪いことしないから！",
-  "en": "That must be fake Mr. Panda! So Fei will beat it up! Because Mr. Animals never, ever do bad things!"
+  "en": "That must be fake Mr. Panda! So Fei will beat it up! Because animals never, ever do bad things!"
  },
  {
   "id": "10E6A6B",

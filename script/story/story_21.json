@@ -116,7 +116,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そんなことも知らずに、オレ、[nl]良く休み時間とかに、[nl]麗子さんとかに話しかけたりして。",
-  "en": "And I didn't know any of that. I kept coming up and talking to you at recess and stuff, Reiko-san."
+  "en": "And I didn't know any of that. I kept coming up and talking to you between classes and stuff, Reiko-san."
  },
  {
   "id": "114050F",
@@ -429,7 +429,7 @@
   "kind": "message",
   "speaker": "司令",
   "jp": "本来なら、私が死ぬはずだったのに、[nl]その母機の乗組員、全員が死亡し、[nl]逆に、私ひとりだけが生き残った……。",
-  "en": "I was the one meant to die. Instead, the whole crew of the mother plane perished, and I alone survived..."
+  "en": "I was the one meant to die. Instead, the bomber's whole crew perished, and I alone survived..."
  },
  {
   "id": "1141090",
@@ -450,7 +450,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "114114E",
@@ -624,7 +624,7 @@
   "kind": "message",
   "speaker": "秘書",
   "jp": "ロボ戦艦に向けて、怪しい怪電波が、[nl]何分かおきに、[nl]発信されていることが判りました。",
-  "en": "They found that a suspicious signal is being beamed at the robot battleship every few minutes."
+  "en": "It seems a suspicious mystery signal is being beamed at the robot battleship every few minutes!"
  },
  {
   "id": "11417DE",
@@ -715,7 +715,7 @@
   "kind": "message",
   "speaker": "司令",
   "jp": "過去は、多くのことを教えてくれる。[nl]すなわち知恵と知識。だが、[nl]この二つは、未来のためにあるべき物だ。",
-  "en": "The past teaches us many things. In short, wisdom and knowledge. But both of these ought to serve the future."
+  "en": "The past teaches us many things. It gives us wisdom and knowledge. But both of these ought to serve the future."
  },
  {
   "id": "1141AF5",
@@ -729,7 +729,7 @@
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1141B47",

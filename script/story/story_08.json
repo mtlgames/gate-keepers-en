@@ -130,7 +130,7 @@
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "そうですか。私はどちらかと言うと、[nl]ジュンさんみたいな、[nl]勇ましい女性が好きですけど……。",
-  "en": "You think so? If I had to choose, I like gallant women better, like June-san..."
+  "en": "Is that so? If I had to choose, I'd say I prefer brave, dashing women, like June-san..."
  },
  {
   "id": "107068E",
@@ -151,7 +151,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "10706E3",
@@ -227,7 +227,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "？？？",
-  "en": ""
+  "en": "???"
  },
  {
   "id": "1070938",
@@ -798,14 +798,14 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1071A37",
   "kind": "message",
   "speaker": "防人操",
   "jp": "国家権力の横暴。思想の弾圧。[nl]時として、それは個人レベルから始まる。[nl]本人たちが、それと気付かないうちに。",
-  "en": "The tyranny of state power. The suppression of thought. Sometimes one person does it to another, and never even knows."
+  "en": "The tyranny of state power. The suppression of thought. Sometimes it starts with individuals, before they even notice."
  },
  {
   "id": "1071AA5",
@@ -833,7 +833,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ごめん、オレが悪かった、操ちゃん！[nl]もう、見せてくれなんて言わないから！[nl]だから泣きやんでくれよ、操ちゃん！",
-  "en": "I'm sorry, Misao-chan, it's my fault! I won't ask you to show me anymore! So please stop crying, Misao-chan!"
+  "en": "I'm sorry, Misao-chan, it's my fault! I won't pry anymore, I promise! So please stop crying, Misao-chan!"
  },
  {
   "id": "1071BBB",
@@ -847,7 +847,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1071BD5",
@@ -1222,7 +1222,7 @@
   "kind": "message",
   "speaker": "ジュン",
   "jp": "ふふッ、珍しくハッキリ言うのね。[nl]でも、あなたのことが、[nl]これで十分すぎるほど判ったわ。",
-  "en": "Hmph. How unusually blunt of you. But now I know more than enough about you."
+  "en": "Heh. How unusually blunt of you. But now I know more than enough about you."
  },
  {
   "id": "10728F8",
@@ -1578,7 +1578,7 @@
   "kind": "message",
   "speaker": "フェイ",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "1073595",
@@ -1613,7 +1613,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（？）",
-  "en": ""
+  "en": "(?)"
  },
  {
   "id": "1073691",
@@ -1627,7 +1627,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "…………。",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "10736BE",
