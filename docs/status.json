@@ -48,7 +48,7 @@
       "phase": 7,
       "name": "Insert, fit, check",
       "check": "python -X utf8 tools/check_insert.py",
-      "passes": false
+      "passes": true
     },
     {
       "phase": 8,

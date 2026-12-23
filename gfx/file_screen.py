@@ -68,7 +68,7 @@ def line(phrases, left=False):
 def cells():
     """{phrase: width with the blank column after it}. A phrase that begins another one is found there."""
     out = {t for *_, lines in TABLES for _, phrases in lines for t in phrases} | set(FIXED.values()) | {"There is no", "disc."}
-    out = {t: ink(t) + 1 for t in out if not any(o != t and o.startswith(t) for o in out)}
+    out = {t: ink(t) + 1 for t in sorted(out) if not any(o != t and o.startswith(t) for o in out)}
     for k, pad in PAD.items():
         out[FIXED[k]] += pad
     return out | {"Yes": 24, "No": 24}

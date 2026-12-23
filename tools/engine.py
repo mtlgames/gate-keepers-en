@@ -1,6 +1,6 @@
 """Put the English text engine into the game: asm/text.asm, the letters, and the font sheet with room for drawn cells.
 
-install(exe, long_texts, moved, player) -> (program, {(0, 1): font sheet, (0, 2): payload + character table}).
+install(exe, long_texts, moved, player, subtitles) -> (program, {(0, 1): font sheet, (0, 2): payload + character table}).
 Design: docs/re/font-engine.md.
 """
 import re
@@ -114,20 +114,21 @@ def put_labels(program):
     return bytes(out)
 
 
-def install(exe, long_texts, moved, player):
-    """`moved`: strings with a new place, for PAYLOAD_AT. `player`: entext.stored_name() of the default name."""
+def install(exe, long_texts, moved, player, subtitles):
+    """`moved`: strings with a new place, for PAYLOAD_AT. `player`: entext.stored_name() of the default name.
+    `subtitles`: the index of the subtitle files (arc.extra_index)."""
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         paths = {"PROGRAM": exe, "LETTERS_BIN": entext.letters_binary(), "PAIRS_BIN": entext.pairs_binary(),
                  "LONG_BIN": long_texts.binary() or bytes(4), "MOVED_BIN": moved or bytes(4),
-                 "NAME_BIN": player[0]}
+                 "NAME_BIN": player[0], "SUBS_BIN": subtitles}
         for name, d in paths.items():
             (tmp / name).write_bytes(d)
         args = [str(ARMIPS), str(ASM), "-erroronwarning", "-equ", "PAYLOAD_AT", hex(PAYLOAD_AT),
                 "-equ", "NAME_PAIRS", str(player[1])]
         for name in (*paths, "PROGRAM_OUT", "BIN_OUT"):
             args += ["-strequ", name, (tmp / name).as_posix()]
-        r = subprocess.run(args, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        r = subprocess.run(args, cwd=ASM.parent, capture_output=True, text=True, encoding="utf-8", errors="replace")
         if r.returncode:
             raise RuntimeError("armips: " + (r.stdout + r.stderr).strip())
         program, payload = (tmp / "PROGRAM_OUT").read_bytes(), (tmp / "BIN_OUT").read_bytes()

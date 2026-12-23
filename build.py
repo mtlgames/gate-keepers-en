@@ -2,7 +2,9 @@
 
 The dumps are checked against rom.sha1, unpacked once (tools/disc.py), and packed again with the program and MAIN.TIM
 taken from make(). Both discs hold the same program and archive, so one pair serves both. tools/insert.py puts the
-English in, tools/gfx.py the redrawn graphics. --marker builds build/marker_disc<N> instead: every text shows its id and fills its box.
+English in with the subtitles (tools/subs.py), tools/gfx.py the redrawn graphics, tools/strmovie.py the five movies with
+text in the picture (ffmpeg; about a minute the first time, then kept in work/movies/str). --marker builds
+build/marker_disc<N> instead: every text shows its id and fills its box.
 """
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -15,6 +17,7 @@ import check_rom
 import disc
 import gfx
 import insert
+import strmovie
 
 
 def make(new, exe=None):
@@ -23,8 +26,11 @@ def make(new, exe=None):
     return arc.pack(exe or original, data, new)
 
 
-def write(n, exe, data, image):
-    return disc.pack(n, {disc.PROGRAM[n]: exe, "MAIN.TIM": data}, image)
+def write(n, exe, data, image, movies=()):
+    """movies: paths of changed MOxx.STR; those this disc doesn't have are left out."""
+    tree = disc.unpack(n) / "tree"
+    films = {p.name: p.read_bytes() for p in movies if (tree / p.name).exists()}
+    return disc.pack(n, {disc.PROGRAM[n]: exe, "MAIN.TIM": data, **films}, image)
 
 
 def main(args):
@@ -36,7 +42,13 @@ def main(args):
     program, new, problems = insert.edits(marker)
     if problems:
         return "\n".join([*problems[:40], f"{len(problems)} texts don't fit; nothing built"])
+    movies = []
     if not marker:
+        with ThreadPoolExecutor(2) as ex:
+            for n in (1, 2):
+                disc.unpack(n)
+            strmovie.movietext.frames("MO32")  # the credits of MO00 are drawn on its pictures
+            movies = list(ex.map(strmovie.built, strmovie.movies()))
         program = bytearray(program)
         pictures = gfx.edits(program)
         if both := set(pictures) & set(new):
@@ -45,7 +57,7 @@ def main(args):
     game = make(new, bytes(program))
     name = "marker" if marker else "gatekeepers_en"
     with ThreadPoolExecutor(2) as ex:
-        for image in ex.map(lambda n: write(n, *game, ROOT / f"build/{name}_disc{n}.bin"), discs):
+        for image in ex.map(lambda n: write(n, *game, ROOT / f"build/{name}_disc{n}.bin", movies), discs):
             print(image.relative_to(ROOT))
 
 

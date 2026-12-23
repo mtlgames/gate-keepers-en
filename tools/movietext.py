@@ -3,7 +3,7 @@
     python -X utf8 tools/movietext.py [MO00 MO19 ...]     -> work/movies/en/MOxx/0001.png (changed frames only)
                                                              work/movies/en/MOxx.png (one frame of every title)
 Needs ffmpeg and the unpacked discs in work/disc1|2/tree. Frame numbers count from 1. The original frames are kept in
-work/movies/MOxx/; phase 7 puts the changed ones back into the STR files.
+work/movies/MOxx/; tools/strmovie.py puts the changed ones back into the STR files, build.py asks it for them.
 
 How the Japanese goes away (`under`):
     ("plate", movie)  the same frame of a movie without the text (MO32 is the opening without credits)
@@ -122,7 +122,7 @@ TITLES = {
         (99, 166, 4, 4, "heal", (46, 172, 170, 34), [("serif", "c", 179, "Hold the Tama River Line")]),
     ],
 }
-LOGO = {"MO00": (463, 545), "MO32": (463, 545)}  # frames with ゲートキーパーズ; the letters come one by one until 477
+LOGO = {"MO00": (462, 545), "MO32": (462, 545)}  # frames with ゲートキーパーズ; the letters come one by one until 477
 BLOCK = {"MO00": 478, "MO32": 479}               # the red block behind them fades in
 FIRE = {"MO00": 482, "MO32": 483}                # the road gives way to the fire
 ROAD = 460                                       # the road without the logo: nothing moves in it from here on
@@ -280,7 +280,7 @@ def logo(movie, done):
     x, y = 129 - w // 2, 121 - h // 2
     place = lambda m, dx=0, dy=0: np.pad(m, ((y + dy, 240 - y - dy - m.shape[0]), (x + dx, 256 - x - dx - m.shape[1])))
     area = np.zeros((240, 256), bool)
-    area[92:150, 12:240] = True
+    area[92:150, 12:] = True                 # the Japanese letters fly in from the right edge
     old = grow((load(movie, FIRE[movie] + 1).max(2) > 45) & area, 2)   # the fire is still low: only the logo is bright
     for n in range(first, last + 1):
         pic = load(movie, n)

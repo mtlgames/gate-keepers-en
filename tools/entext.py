@@ -56,16 +56,21 @@ def font():
     return out
 
 
+@functools.cache
+def _code(ch):
+    """The byte of one letter, None if the font has none."""
+    code = SPECIAL.get(SYMBOLS.get(ch, ch)) or (ord(ch) if ord(ch) < 0x7F else 0)
+    return None if code not in font() or ch in "#@[]\\^{`" else code
+
+
+@functools.cache  # the line breaker asks for the same words again and again
 def codes(text):
     """The bytes of plain English text, without letter pairs."""
     for a, b in PLAIN.items():
         text = text.replace(a, b)
-    out = bytearray()
-    for ch in text:
-        code = SPECIAL.get(SYMBOLS.get(ch, ch)) or (ord(ch) if ord(ch) < 0x7F else 0)
-        if code not in font() or (ch in "#@[]\\^{`"):
-            raise ValueError(f"no letter for {ch!r} in {text!r}")
-        out.append(code)
+    out = [_code(ch) for ch in text]
+    if None in out:
+        raise ValueError(f"no letter for {text[out.index(None)]!r} in {text!r}")
     return bytes(out)
 
 
@@ -86,6 +91,7 @@ def stored_name(given, family):
     return (first + rest + b"||").ljust(16, b"\0"), len(first) // 2
 
 
+@functools.cache
 def width(text):
     """Pixels from the first letter's left edge to the last one's right edge."""
     w = 0
@@ -104,6 +110,7 @@ def _pair_table():
     return [(codes(p), bytes((c,))) for p, c in zip(PAIRS, PAIR_CODES)]
 
 
+@functools.cache
 def squeeze(raw):
     """The same letters in the fewest bytes, with the codes for letter pairs."""
     best = [(0, b"")]

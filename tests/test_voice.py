@@ -7,6 +7,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "tools")]
+import arc  # noqa: E402
 import batches  # noqa: E402
 import gfx  # noqa: E402
 import subs  # noqa: E402
@@ -36,9 +37,34 @@ def test_a_forgotten_source_line_or_overlap_is_reported():
 
 def test_wrap_balances_two_lines_and_refuses_more():
     text = "Remember how they buried that time capsule when the Expo closed?"
-    assert " ".join(subs.wrap(text)) == text and len(subs.wrap(text)) == 2
-    with pytest.raises(ValueError):
-        subs.wrap(text * 3)
+    for how in subs.MOVIE, subs.ENDING:
+        assert " ".join(subs.wrap(text, how)) == text and len(subs.wrap(text, how)) == 2
+        with pytest.raises(ValueError):
+            subs.wrap(text * 3, how)
+
+
+def test_a_subtitle_file_gives_every_line_back_with_its_picture_and_time():
+    entries = [e for e in subs.load()["entries"] if e["source"] == "MO00"]
+    back = subs.unpack(subs.pack("MO00", entries))
+    assert len(back) == len(entries) > 1
+    for (first, last, pic), (after, *_) in zip(back, [*back[1:], (1 << 16, 0, 0)]):
+        assert first <= last < after
+    for (_, _, pic), e in zip(back, entries):
+        assert pic.any() and np.array_equal(pic, subs.picture(e["en"], subs.MOVIE))
+
+
+def test_an_archive_without_a_line_or_without_the_index_is_reported(whole):
+    exe, data, _ = whole
+    assert subs.not_built(data) == ["the index of the subtitle files is not in the build"]
+    ours = subs.files()
+    _, built = arc.pack(exe, data, {(arc.EXTRA, k): d for k, d in ours.items()})
+    index = arc.extra_index(ours, len(subs.ORDER))
+    assert subs.not_built(built + index) == []
+    k = min(ours)
+    at = (arc.lba(index[4 * k:4 * k + 3]) - arc.MAIN_LBA) * 2048
+    broken = bytearray(built + index)
+    broken[at + len(ours[k]) // 2] ^= 0x55
+    assert len(subs.not_built(bytes(broken))) == 1
 
 
 def test_the_original_movie_counts_as_not_built(monkeypatch):

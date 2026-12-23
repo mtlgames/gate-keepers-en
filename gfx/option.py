@@ -45,6 +45,7 @@ def menu(p):
     p.fill((0, 32, 184, 32), 0)
     p.fill((176, 0, 80, 32), 0)
     p.fill((0, 64, 240, 80), 0)
+    p.fill((240, 80, 16, 16), 0)  # the end of 防人 操
     p.fill((0, 232, 88, 16), 0)
     title(p, "OPTION", (0, 32, 128, 32), 28, xscale=1.15)
     title(p, "YES", (128, 32, 56, 32), 26, red=False)
@@ -55,6 +56,8 @@ def menu(p):
     widths, at = plate_cells()
     for n, (x, y) in at.items():
         grey = plate(n)
+        if p.px[y:y + 16, x:x + widths[n]].any():
+            raise ValueError(f"{n}: something else stands in the place of this plate")
         for dx in (-1, 0, 1):
             for dy in (-1, 0, 1):
                 p.mask(grey > 60, x + 2 + dx, y + 2 + dy, 14)

@@ -304,6 +304,8 @@ def layout():
                 sprites += len(pieces)
             while stream[-1] == 0xFFFE:
                 stream.pop()
+            if lines and parts([x for x in lines if x][-1])[0] == "small":
+                stream.append(0xFFFE)                    # only this ends small letters: a new column or page doesn't
         if sprites > SPRITES:
             raise ValueError(f"staff roll, page {n}: {sprites} sprites, limit {SPRITES}")
         stream.append(0xFFFB)

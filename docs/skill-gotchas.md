@@ -40,3 +40,11 @@ One line each: the skill file it belongs in, then the fact.
 - translation.md §Voiced FMV: Whisper on the raw movie audio lost or invented half of the lines under music; HTDemucs vocals first, then a second recogniser (litagin/anime-whisper) on the same stretches, settled nearly all. A long initial_prompt of names comes back as text in noisy windows: run those without one.
 - translation.md §Voiced FMV: check every proper name of the transcript against the script (the school's name came out with the wrong characters).
 - pipeline.md §Checks: qa_gate.py hashes exported chapter files; export them afresh and compare before trusting its exit code.
+- platform-ps1.md FMV: burned-in text needs no jPSXdec: recode only the 8x8 blocks with changed pixels (add the DCT of the difference to the old coefficients, keep the quantiser), copy all other bits, and pad back to the old bit offset with 22-bit escape codes, so xdelta copies the rest. Prove the codec by coding original frames again, bit for bit (gate-keepers-en `tools/strmovie.py`).
+- platform-ps1.md FMV: subtitles need no new video at all: draw them into the decoded strips before they go to VRAM (24-bit player, 16-pixel strips) from small two-bit pictures in the archive.
+- platform-ps1.md §Tools: armips looks for `.include` files in the current directory, not beside the source: run it with cwd = the asm folder.
+- platform-ps1.md §Engine: `jal` followed by `sw ra` in its delay slot saves the new ra: store ra before the call.
+- pipeline.md §Build: iterating over a set of strings makes the build differ from run to run (hash seed): build twice and compare before the release step.
+- graphics.md §Checks: compare a drawn sheet with the game's frames pixel by pixel (`tools/debug/rollcheck.py`): two of 76 staff pages looked at by eye were right while names on others were rubbish.
+- pipeline.md §Checks: a test that never saw its bug proves nothing: put the bug back once (a staff-roll test looked for the wrong code and passed on the broken layout).
+- emulator-qa.md §Hooks: `--var FRAMES=` is refused by emu.py (its own global); a tour's 8 GB of savestates fit into 0.8 GB with `compact /c /s:FOLDER` on Windows; a full disk shows as a scene_states.py traceback.

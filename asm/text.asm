@@ -36,6 +36,7 @@ LINE_COUNT       equ (4)
 
 F_PIN        equ (1)            ; looked up once and then shown for a whole battle: never replace these cells
 F_SINGLE     equ (4)            ; every pair is one letter of its own
+F_LEFT       equ (8)            ; starts at the left: 06 nn moves nothing
 F_NUMBER     equ (2)           ; w0-w7 = battle counters, s2 = battle work area
 
 R_S0 equ 0x10
@@ -301,6 +302,28 @@ copy_default_name:
 ; The speaker's name was filled up with full-width spaces, whose first byte is a letter here.
 .org 0x8005F9B4
 	li	a0, 0x0101
+
+; Subtitles (asm/subs.asm). 800CD4E8-800CD4F7: two more places of gate names that have moved.
+.org 0x800127F0 + 3 * 4			; jump table of the file index: group 3 was not in use
+	.word	subs_case
+.org 0x800CD4E8
+	.word	0, 0, 0, 0
+.org 0x8006A1FC
+	jal	movie_run
+.org 0x8006A39C
+	jal	movie_frame
+.org 0x8006A698
+	jal	movie_strip
+.org 0x8006AA78
+	jal	movie_read
+	lw	v0, 8(v0)
+.org 0x80067E6C
+	j	voice_call
+	nop
+.org 0x80068094
+	jal	voice_position
+.org 0x8006258C
+	jal	voice_draw
 
 .close
 
@@ -895,6 +918,9 @@ ascii:
 	bne	t1, t0, @@name_mark
 	lbu	t2, 0(s3)
 	addiu	s3, s3, 1
+	andi	t0, s6, F_LEFT
+	bnez	t0, @@fill
+	nop
 	b	@@fill
 	addu	s2, s2, t2
 @@name_mark:				; 07 ends the given name and starts the surname: a space where they meet
@@ -1222,6 +1248,8 @@ cell_index:
 	jr	ra
 	or	v0, v0, t0
 
+.include "subs.asm"
+
 ; ---- tables ----
 .align 4
 ; Return address of each call, where its string is at that moment, flags. An address missing here gets blank cells.
@@ -1231,14 +1259,14 @@ sites:
 	site 0x80036E18, R_V0, -17 * 2, 0		; gate name
 	site 0x80036F28, R_S3, 0, 0			; walks or floats
 	site 0x80037140, R_S3, -2, 0			; weapon
-	site 0x800373FC, R_V0, 0, 0			; techniques (lookup_technique)
+	site 0x800373FC, R_V0, 0, F_LEFT		; status page: techniques (lookup_technique)
 	site 0x8003916C, R_S3, 0, 0			; talk: speaker
 	site 0x80039684, R_FP, 0, F_NUMBER		; talk: text
 	site 0x8003E3F0, R_S0, -2, F_PIN		; labels of the status page
 	site 0x8003E6B0, R_V0, 0, F_PIN			; turn menu
 	site 0x8003E7DC, R_V0, 0, F_PIN			; end of phase
 	site 0x8003EB50, R_S0, 0, 0			; unit menu
-	site 0x8003ED18, R_S1, 0, 0			; technique list
+	site 0x8003ED18, R_S1, 0, F_LEFT		; technique list
 	site 0x80043B58, R_S1, -2, 0			; help
 	site 0x80045AB8, R_S0, -2, 0			; sortie: names
 	site 0x8004728C, R_S0, -2, 0			; sortie: prompt
@@ -1261,6 +1289,8 @@ sites:
 spread:
 	.halfword 0x0000, 0x0001, 0x0010, 0x0011, 0x0100, 0x0101, 0x0110, 0x0111
 	.halfword 0x1000, 0x1001, 0x1010, 0x1011, 0x1100, 0x1101, 0x1110, 0x1111
+.align 4
+.include "subs_data.asm"
 last_mode:	.word 0xFF
 rectangle:	.word 0, 0
 digits:		.word 0, 0

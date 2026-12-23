@@ -71,8 +71,8 @@ def polish():
 
 
 def ranges():
-    """Writes outside the ranges the patch may touch."""
-    return 1, "not written yet: compare the built program and archive with the originals (romdiff.py)"
+    """Writes outside the ranges the patch may touch (docs/ranges.tsv)."""
+    return run("tools/ranges.py")
 
 
 def main():

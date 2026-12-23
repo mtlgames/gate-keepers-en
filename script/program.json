@@ -322,7 +322,7 @@
   "id": "80010518",
   "kind": "technique help",
   "jp": "オトリの子ヤギが[nl]敵の攻撃を[nl]一時的に引き付ける[nl]（射程：１）",
-  "en": "A decoy baby goat draws enemy attacks for a while.[nl](Range: 1)",
+  "en": "A decoy kid goat draws enemy attacks for a while.[nl](Range: 1)",
   "ptr": [
    "800C1848"
   ],
@@ -600,7 +600,7 @@
   "id": "80010CDC",
   "kind": "technique help",
   "jp": "隣接した敵１体に[nl]通常の２倍の威力の[nl]キックを浴びせる！[nl]（射程：１）",
-  "en": "Kicks one adjacent enemy with 2 times normal power![nl](Range: 1)",
+  "en": "Kicks one adjacent enemy with twice the normal power![nl](Range: 1)",
   "ptr": [
    "800C17DC"
   ],
@@ -969,7 +969,7 @@
   "id": "80011AD8",
   "kind": "technique",
   "jp": "　　アタック！　　　",
-  "en": "Attack!",
+  "en": "Spike!",
   "ptr": [],
   "code": []
  },
@@ -1275,7 +1275,7 @@
   "id": "80011E20",
   "kind": "technique",
   "jp": "　　　うたかた　　　",
-  "en": "Ephemera",
+  "en": "Fleeting Foam",
   "ptr": [],
   "code": []
  },
@@ -2124,7 +2124,7 @@
   "id": "80013A9C",
   "kind": "battle banner",
   "jp": "インベーダーの攻撃",
-  "en": "Invader Attack",
+  "en": "      Invader Attack",
   "ptr": [],
   "code": [
    "800448DC:800448E0"
@@ -2600,7 +2600,7 @@
   "id": "80014D20",
   "kind": "speaker",
   "jp": "謎の少女",
-  "en": "Strange Girl",
+  "en": "Mystery Girl",
   "ptr": [
    "800C49DC",
    "800C49E0"
@@ -2792,7 +2792,7 @@
   "id": "80015B24",
   "kind": "name entry prompt",
   "jp": "この名前で　　",
-  "en": "Use this name?",
+  "en": "Are you happy",
   "ptr": [],
   "code": [
    "8006E2EC:8006E300"
@@ -2802,7 +2802,7 @@
   "id": "80015B38",
   "kind": "name entry prompt",
   "jp": "　　よろしいですか？",
-  "en": "Is that all right?",
+  "en": "with this name?",
   "ptr": [],
   "code": [
    "8006E32C:8006E330"

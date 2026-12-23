@@ -1,0 +1,150 @@
+what	where	why
+program	80010000-8001009D	program strings and pointers to them
+program	800100EC-80010215	program strings and pointers to them
+program	80010270-800102FD	program strings and pointers to them
+program	800103A4-800104C7	program strings and pointers to them
+program	80010518-80010639	program strings and pointers to them
+program	80010690-80010A45	program strings and pointers to them
+program	80010A90-800110ED	program strings and pointers to them
+program	80011940-80011F8F	program strings and pointers to them
+program	80012020-800121CF	program strings and pointers to them
+program	8001220C-80012287	program strings and pointers to them
+program	800122B0-8001240B	program strings and pointers to them
+program	800127FC-800127FE	jump table of the file index: group 3, the subtitle files
+program	800130DD-80013105	title and option mode: places of picture pieces
+program	80013127-8001322F	title and option mode: places of picture pieces
+program	8001326C-80013283	default name of the player
+program	80013284-800132D5	program strings and pointers to them
+program	80013438-80013743	program strings and pointers to them
+program	80013764-80013AAD	program strings and pointers to them
+program	80013AE0-80013B1C	status page: where a cell starts a new column
+program	80013C34-80013C97	program strings and pointers to them
+program	80014A4C-80014D5B	program strings and pointers to them
+program	80014D84-80014DB1	program strings and pointers to them
+program	80014DF0-80014DFB	program strings and pointers to them
+program	80015B04-80015BC1	program strings and pointers to them
+program	80015C2A-80015C38	file screen: places of picture pieces
+program	80015C5A-80015C68	file screen: places of picture pieces
+program	80015D45-80015F14	file screen: places of picture pieces
+program	80016130-80016141	program strings and pointers to them
+program	80016538-80016557	option mode: plates
+program	80016768-8001676D	program strings and pointers to them
+program	80016790-80016795	program strings and pointers to them
+program	800167E8-800167ED	program strings and pointers to them
+program	80016878-8001687D	program strings and pointers to them
+program	80018F04-80018F13	new game: copies the default name
+program	800194F0-80019539	start: loads the payload, heap behind it
+program	80019774-80019785	start: loads the payload, heap behind it
+program	80019A7C-80019A81	start: loads the payload, heap behind it
+program	8003020E-8003024E	battle scripts: the surname
+program	800331C0-800331C0	chapter cards: gap between two tiles
+program	80033418-80033418	chapter cards: gap between two tiles
+program	800362A0-800362AD	address of a string that has moved
+program	80036664-80036670	battle text: cells, status page, hook of the letters
+program	800366C4-800366C4	battle text: cells, status page, hook of the letters
+program	80036CEC-80036D23	battle text: cells, status page, hook of the letters
+program	80036E0C-80036E0C	battle text: cells, status page, hook of the letters
+program	80036EE8-80036EE8	battle text: cells, status page, hook of the letters
+program	800373EC-800373F6	battle text: cells, status page, hook of the letters
+program	80037584-800375E7	battle text: cells, status page, hook of the letters
+program	8003909C-800390C9	address of a string that has moved
+program	8003942C-8003942F	battle text: cells, status page, hook of the letters
+program	8003DAC0-8003DAC3	battle text: size of the texture from a variable
+program	8003DBC8-8003DBCB	battle text: size of the texture from a variable
+program	8003DD7C-8003DD7F	battle text: size of the texture from a variable
+program	8003DE84-8003DE87	battle text: size of the texture from a variable
+program	8003DEF4-8003DEF7	battle text: size of the texture from a variable
+program	8003E0B0-8003E0B3	battle text: size of the texture from a variable
+program	8003E274-8003E277	battle text: size of the texture from a variable
+program	8003E674-8003E677	battle text: size of the texture from a variable
+program	8003E7A0-8003E7A3	battle text: size of the texture from a variable
+program	8003E8B4-8003E8B7	battle text: size of the texture from a variable
+program	8003E910-8003E913	battle text: size of the texture from a variable
+program	8003F330-8003F339	address of a string that has moved
+program	8003F39C-8003F3A5	address of a string that has moved
+program	8003F408-8003F411	address of a string that has moved
+program	8003F588-8003F591	address of a string that has moved
+program	8004511C-8004512B	battle text: size of the texture from a variable
+program	800455DC-800455DF	battle text: size of the texture from a variable
+program	8004568C-8004568F	battle text: size of the texture from a variable
+program	8005F9B4-8005F9B5	story: speaker, names, drawing hooks
+program	800612F0-800612F2	story: speaker, names, drawing hooks
+program	8006258C-8006258E	story: speaker, names, drawing hooks
+program	80063AA4-80063B23	story: speaker, names, drawing hooks
+program	80066690-80066693	story: size of the texture, date and place
+program	800666C0-800666C3	story: size of the texture, date and place
+program	80066708-8006670B	story: size of the texture, date and place
+program	8006673C-8006673F	story: size of the texture, date and place
+program	80066898-8006689B	story: size of the texture, date and place
+program	80066914-80066917	story: size of the texture, date and place
+program	800669C4-800669C7	story: size of the texture, date and place
+program	80066B40-80066B43	story: size of the texture, date and place
+program	80066BC4-80066BC7	story: size of the texture, date and place
+program	80066C08-80066C0B	story: size of the texture, date and place
+program	80066C64-80066C9C	story: size of the texture, date and place
+program	80067E6C-80067E73	subtitles: hooks in the movie player and the voice player
+program	80068094-80068096	subtitles: hooks in the movie player and the voice player
+program	80068DB0-80068DB7	staff roll: proportional letters
+program	80069C4C-80069C8B	staff roll: proportional letters
+program	8006A1FC-8006A1FE	subtitles: hooks in the movie player and the voice player
+program	8006A39C-8006A39E	subtitles: hooks in the movie player and the voice player
+program	8006A698-8006A69A	subtitles: hooks in the movie player and the voice player
+program	8006AA78-8006AA7F	subtitles: hooks in the movie player and the voice player
+program	8006F778-8006F787	name screen: stores the confirmed name
+program	80072BF4-80072EB6	title messages: drawing code in the place of the old one
+program	800738A4-800738A7	title messages: drawing code in the place of the old one
+program	80075F70-80075F70	file screen: places and sizes of picture pieces
+program	80078A40-80078A40	file screen: places and sizes of picture pieces
+program	80078F04-80078F1D	file screen: places and sizes of picture pieces
+program	80079128-80079128	file screen: places and sizes of picture pieces
+program	80079174-80079175	file screen: places and sizes of picture pieces
+program	80079DC4-80079DC4	file screen: places and sizes of picture pieces
+program	80079EAC-80079EAC	file screen: places and sizes of picture pieces
+program	8007A008-8007A008	file screen: places and sizes of picture pieces
+program	80085D14-80085D14	address of a string that has moved
+program	80085D54-80085D55	address of a string that has moved
+program	80086AE0-80086AE0	address of a string that has moved
+program	80086B20-80086B21	address of a string that has moved
+program	8008AA0C-8008AA40	option mode: places and sizes of the disc messages
+program	8008AA68-8008AA68	option mode: places and sizes of the disc messages
+program	8008AAE0-8008AB1A	option mode: places and sizes of the disc messages
+program	8008AB52-8008AB70	option mode: places and sizes of the disc messages
+program	8008ABB4-8008ABB4	option mode: places and sizes of the disc messages
+program	800C1738-800C17AA	short strings and pointers to strings
+program	800C1800-800C1802	short strings and pointers to strings
+program	800C1838-800C1876	short strings and pointers to strings
+program	800C1909-800C195E	short strings and pointers to strings
+program	800C1970-800C1973	archive index: files in another place
+program	800C1EF4-800C1EF7	archive index: files in another place
+program	800C1F19-800C1F1B	archive index: files in another place
+program	800C2249-800C2287	archive index: files in another place
+program	800C26B4-800C26F0	chapter cards: tiles and left edge of each line
+program	800C48A0-800C48DA	short strings and pointers to strings
+program	800C49DC-800C49E2	short strings and pointers to strings
+program	800CD4E0-800CD4F3	the engine's own words, in the places of names that have moved
+program	800CD520-800CD523	short strings and pointers to strings
+program	800CD57C-800CD5A7	short strings and pointers to strings
+program	800CD8AC-800CD8B7	short strings and pointers to strings
+program	800CD924-800CDAB7	file screen: the pieces of each message
+archive	0/1-2	letters; character table with the payload in front of it (asm/text.asm)
+archive	0/9-10	name entry: the pages of letters
+archive	14/0-29	battle scripts
+archive	20/2	option mode: texts
+archive	35/0-57	story scripts
+archive	0/0,3-4,8,11-13,15,19	pictures redrawn in English (docs/re/graphics.md)
+archive	10/3,7,29,31,33,35	pictures redrawn in English (docs/re/graphics.md)
+archive	15/0-28	pictures redrawn in English (docs/re/graphics.md)
+archive	20/0,3	pictures redrawn in English (docs/re/graphics.md)
+archive	23/0	pictures redrawn in English (docs/re/graphics.md)
+archive	24/1-2,6,8,11,23,28,32,35,37,40,45,49,51-67	pictures redrawn in English (docs/re/graphics.md)
+archive	25/0-7	pictures redrawn in English (docs/re/graphics.md)
+archive	26/1	pictures redrawn in English (docs/re/graphics.md)
+archive	30/2,7,18,21,25,31,43	pictures redrawn in English (docs/re/graphics.md)
+archive	31/0,3-5,7,9,29	pictures redrawn in English (docs/re/graphics.md)
+archive	32/1-2,6,8,11,23,28,32,35,37,40,45,49,51-67	pictures redrawn in English (docs/re/graphics.md)
+archive	34/0-4	pictures redrawn in English (docs/re/graphics.md)
+movie	MO00	titles in the picture (tools/movietext.py)
+movie	MO01	titles in the picture (tools/movietext.py)
+movie	MO05	titles in the picture (tools/movietext.py)
+movie	MO19	titles in the picture (tools/movietext.py)
+movie	MO32	titles in the picture (tools/movietext.py)

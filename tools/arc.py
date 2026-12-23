@@ -18,6 +18,7 @@ JUMP, GROUPS, DEFAULT = 0x800127F0, 42, 0x8001AF2C
 TABLES_END = 0x800C2790  # upper bound; tables() stops at the first entry that is not a time inside MAIN.TIM
 MAIN_LBA = 0x17
 FREE = 9532, 9791  # first and last + 1 of the filler sectors no index entry points to
+EXTRA = 3  # group of our own files, the subtitles: the game has none of this number, asm/subs_data.asm holds the index
 
 
 def off(addr):
@@ -40,7 +41,7 @@ def tables(exe):
     out = {}
     for g in range(GROUPS):
         case, = struct.unpack_from("<I", exe, off(JUMP) + g * 4)
-        if case == DEFAULT:
+        if case == DEFAULT or g == EXTRA:
             continue
         w = struct.unpack_from("<4I", exe, off(case))
         lui = next(x for x in w if x >> 16 == 0x3C02)
@@ -93,8 +94,26 @@ def payload(data, start, count):
     return d[:-1]
 
 
+def extra_places(files):
+    """{number: (sector, sectors)} for our own files, one behind the other up to the end of the filler."""
+    size = {k: len(d) // 2048 + 1 for k, d in sorted(files.items())}
+    if max(size.values(), default=0) > 255 or sum(size.values()) > FREE[1] - FREE[0]:
+        raise ValueError(f"our own files need {sum(size.values())} sectors, the filler has {FREE[1] - FREE[0]}")
+    at, out = FREE[1] - sum(size.values()), {}
+    for k, n in size.items():
+        out[k] = at, n
+        at += n
+    return out
+
+
+def extra_index(files, count):
+    """The index of our own files as the loader reads it: `count` entries, zeros where there is no file."""
+    places = extra_places(files)
+    return b"".join(msf(places[k][0]) + bytes((places[k][1],)) if k in places else bytes(4) for k in range(count))
+
+
 def pack(exe, data, new):
-    """(program, MAIN.TIM) with the files `new` = {(group, index): payload} put in.
+    """(program, MAIN.TIM) with the files `new` = {(group, index): payload} put in. Those of group EXTRA are new ones.
 
     A file that still fits stays where it is. A longer one gets a new index entry and moves: to the filler (FREE) or to
     the old places of files that moved, the largest file first, each into the smallest hole it fits. Some entries share
@@ -103,7 +122,12 @@ def pack(exe, data, new):
     ents = entries(exe, len(data) // 2048)
     where = {(g, i): (s, n) for g, i, _, s, n in ents}
     files = {}
+    extra = {i: d for (g, i), d in new.items() if g == EXTRA}
+    ours = extra_places(extra)
+    filler = FREE[0], FREE[1] - sum(n for _, n in ours.values())
     for key, d in new.items():
+        if key[0] == EXTRA:
+            continue
         if files.setdefault(where[key], d) != d:
             raise ValueError(f"file {key} shares its sectors with another entry that got different data")
     exe, out = bytearray(exe), bytearray(data)
@@ -111,7 +135,7 @@ def pack(exe, data, new):
     moving = sorted((p for p in files if size[p] > p[1]), key=lambda p: (-size[p], p))
     used = {k for s, n in set(where.values()) - set(moving) for k in range(s, s + n)}
     holes = []
-    for a, b in sorted([FREE, *((s, s + n) for s, n in moving)]):
+    for a, b in sorted([filler, *((s, s + n) for s, n in moving)]):
         if used & set(range(a, b)):
             raise ValueError(f"sectors {a}-{b} belong to another file too")
         if holes and holes[-1][1] >= a:
@@ -134,6 +158,8 @@ def pack(exe, data, new):
     for p, d in files.items():
         n = max(size[p], p[1]) if place[p] == p[0] else size[p]
         out[place[p] * 2048:(place[p] + n) * 2048] = (d + b"\xff").ljust(n * 2048, b"\0")
+    for k, (s, n) in ours.items():
+        out[s * 2048:(s + n) * 2048] = (extra[k] + b"\xff").ljust(n * 2048, b"\0")
     return bytes(exe), bytes(out)
 
 

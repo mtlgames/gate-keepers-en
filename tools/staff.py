@@ -25,17 +25,17 @@ SIZES = {"big": (1, 20, 40), "narrow": (2, 12, 40), "small": (3, 16, 32), "sheet
 
 def pages(data):
     """[[(side, wait, [(kind, [code or minus the width of a space])])]]"""
-    codes = [v for v, in struct.iter_unpack("<H", data)]
-    out, page, k, lines, kind = [], [], 0, None, "big"
+    codes = [v for v, in struct.iter_unpack("<H", data[:len(data) & ~1])]
+    out, page, k, lines = [], [], 0, None
     while k < len(codes) and codes[k]:
         c = codes[k]
         if c in (0xFFF9, 0xFFFA):
-            lines = [["big", []]]
+            lines = [[lines[-1][0] if lines else "big", []]]  # only FFFE ends the small letters, a new column doesn't
             page.append((c == 0xFFFA, codes[k + 1], lines))
             k += 1
         elif c == 0xFFFB:
             out.append(page)
-            page = []
+            page, lines = [], None
         elif c == 0xFFFC:
             lines[-1][0] = "small"
         elif c == 0xFFFD:

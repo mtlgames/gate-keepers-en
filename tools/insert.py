@@ -18,6 +18,7 @@ import engine
 import entext
 import gktext as gk
 import scn
+import subs
 
 ROOT = Path(__file__).resolve().parent.parent
 SCRIPT = ROOT / "script"
@@ -310,7 +311,10 @@ def put_program_text(program, e, text, long_texts, moved):
     try:
         if e["kind"] in ALWAYS_MOVED or e["kind"] in PROSE or grow and grow.fixed:
             raise ValueError("another size than the Japanese")
-        raw = program_text(e, text, long_texts)
+        if e["kind"] == "technique" and e["jp"].startswith("\u3000"):  # centred in the banner, as it was; the list and
+            raw = entext.field(text, old // 2, True, long_texts)       # the status page start at the left (F_LEFT)
+        else:
+            raw = program_text(e, text, long_texts)
     except ValueError:
         if not grow:
             raise
@@ -427,6 +431,8 @@ def edits(marker_build=False):
             continue
         if out is not None and out != d:
             new[g, i] = out
+    spoken = subs.files()
     program, system = engine.install(bytes(program), long_texts, bytes(moved.block),
-                                     entext.stored_name(names[GIVEN_NAME], names[SURNAME]))
-    return program, {**new, **system}, problems
+                                     entext.stored_name(names[GIVEN_NAME], names[SURNAME]),
+                                     arc.extra_index(spoken, len(subs.ORDER)))
+    return program, {**new, **system, **{(arc.EXTRA, k): d for k, d in spoken.items()}}, problems
