@@ -1,0 +1,2789 @@
+{
+ "sources": {
+  "MO00": {
+   "script": "battle_00",
+   "after": ""
+  },
+  "MO01": {
+   "script": "battle_00",
+   "after": ""
+  },
+  "MO02": {
+   "script": "story_01",
+   "after": "10007E1"
+  },
+  "MO03": {
+   "script": "story_03",
+   "after": "10234F3"
+  },
+  "MO04": {
+   "script": "story_05",
+   "after": "1044131"
+  },
+  "MO05": {
+   "script": "story_06",
+   "after": "10542CC"
+  },
+  "MO06": {
+   "script": "story_12",
+   "after": ""
+  },
+  "MO14": {
+   "script": "story_12",
+   "after": "10B0F3D"
+  },
+  "MO15": {
+   "script": "story_17",
+   "after": "1105B4E"
+  },
+  "MO16": {
+   "silent": "ghost battleships fire at a tanker: no voices"
+  },
+  "MO17": {
+   "script": "story_22",
+   "after": "1155519"
+  },
+  "MO18": {
+   "script": "story_25",
+   "after": "11816D3"
+  },
+  "MO19": {
+   "script": "story_25",
+   "after": "1181E7B"
+  },
+  "MO20": {
+   "script": "story_25",
+   "after": "118207E"
+  },
+  "MO21": {
+   "silent": "the monster is destroyed: roars only"
+  },
+  "MO22": {
+   "script": "story_28",
+   "after": "11B037E"
+  },
+  "MO23": {
+   "script": "story_29",
+   "after": "11C0654"
+  },
+  "MO24": {
+   "script": "story_29",
+   "after": "11C0A4F"
+  },
+  "MO25": {
+   "script": "story_29",
+   "after": "11C0A4F"
+  },
+  "MO26": {
+   "script": "story_29",
+   "after": "11C0A4F"
+  },
+  "MO27": {
+   "script": "story_29",
+   "after": "11C0A4F"
+  },
+  "MO28": {
+   "script": "story_29",
+   "after": "11C0A4F"
+  },
+  "MO29": {
+   "script": "story_29",
+   "after": "11C0A4F"
+  },
+  "MO30": {
+   "script": "story_29",
+   "after": "11C0A4F"
+  },
+  "MO31": {
+   "script": "story_29",
+   "after": "11C0A4F"
+  },
+  "MO32": {
+   "silent": "the opening without the narrator, played from option mode: only the song"
+  },
+  "A9-176": {
+   "script": "story_29",
+   "after": "11C0AC3"
+  },
+  "A9-177": {
+   "script": "story_29",
+   "after": "11C0AC3"
+  },
+  "A9-178": {
+   "script": "story_29",
+   "after": "11C0AC3"
+  },
+  "A9-179": {
+   "script": "story_29",
+   "after": "11C0AC3"
+  },
+  "A9-17A": {
+   "script": "story_29",
+   "after": "11C0AC3"
+  },
+  "A9-17B": {
+   "script": "story_29",
+   "after": "11C0AC3"
+  },
+  "A9-17C": {
+   "script": "story_29",
+   "after": "11C0AC3"
+  },
+  "A9-17D": {
+   "script": "story_29",
+   "after": "11C0AC3"
+  }
+ },
+ "entries": [
+  {
+   "id": "MO00-01",
+   "kind": "voice",
+   "source": "MO00",
+   "start": 18.6,
+   "end": 22.14,
+   "speaker": "ナレーション",
+   "jp": "これは、高度経済成長時代、",
+   "en": "In the era of rapid economic growth,"
+  },
+  {
+   "id": "MO00-02",
+   "kind": "voice",
+   "source": "MO00",
+   "start": 22.26,
+   "end": 25.59,
+   "speaker": "ナレーション",
+   "jp": "インベーダーの魔の手から地球人類を守るために活躍する",
+   "en": "they shield mankind from the Invaders' clutches:"
+  },
+  {
+   "id": "MO00-03",
+   "kind": "voice",
+   "source": "MO00",
+   "start": 25.66,
+   "end": 30.72,
+   "speaker": "ナレーション",
+   "jp": "門の守護者、ゲートキーパーたちの物語である。",
+   "en": "the guardians of the gates. This is the story of the Gate Keepers."
+  },
+  {
+   "id": "MO01-01",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 79.44,
+   "end": 81.74,
+   "speaker": "影山零士",
+   "jp": "１分２２秒……。",
+   "en": "1 minute, 22 seconds..."
+  },
+  {
+   "id": "MO01-02",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 82.58,
+   "end": 84.88,
+   "speaker": "影山零士",
+   "jp": "一人あたり６秒か……。",
+   "en": "Six seconds a man, then..."
+  },
+  {
+   "id": "MO01-03",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 85.88,
+   "end": 88.54,
+   "speaker": "影山零士",
+   "jp": "こいつを使うまでもなかったな。",
+   "en": "I didn't even need to use this thing."
+  },
+  {
+   "id": "MO01-04",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 88.94,
+   "end": 92.78,
+   "speaker": "謎の声",
+   "jp": "じき、思う存分使わせてやるさ。",
+   "en": "Soon I will let you use it to your heart's content."
+  },
+  {
+   "id": "MO01-05",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 93.18,
+   "end": 96.7,
+   "speaker": "影山零士",
+   "jp": "では、次の目標はトンキン湾の艦隊か？",
+   "en": "So, is the Tonkin Gulf fleet my next target?"
+  },
+  {
+   "id": "MO01-06",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 96.82,
+   "end": 98.85,
+   "speaker": "謎の声",
+   "jp": "いや、ここはもういい。",
+   "en": "No. We are finished here."
+  },
+  {
+   "id": "MO01-07",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 98.92,
+   "end": 101.93,
+   "speaker": "謎の声",
+   "jp": "じきにアメリカは撤退を余儀なくされる。",
+   "en": "Soon America will be forced to withdraw."
+  },
+  {
+   "id": "MO01-08",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 102.0,
+   "end": 104.29,
+   "speaker": "謎の声",
+   "jp": "すべてはシナリオ通りだ。",
+   "en": "Everything is going according to plan."
+  },
+  {
+   "id": "MO01-09",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 104.36,
+   "end": 105.78,
+   "speaker": "影山零士",
+   "jp": "じゃあ、どこだ？",
+   "en": "Where to, then?"
+  },
+  {
+   "id": "MO01-10",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 106.22,
+   "end": 107.66,
+   "speaker": "謎の声",
+   "jp": "日本だ。",
+   "en": "Japan."
+  },
+  {
+   "id": "MO01-11",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 108.04,
+   "end": 110.34,
+   "speaker": "影山零士",
+   "jp": "ほう、久しぶりだな。",
+   "en": "Oh? It's been a while."
+  },
+  {
+   "id": "MO01-12",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 110.8,
+   "end": 118.24,
+   "speaker": "謎の声",
+   "jp": "機は熟した。月の力が我らの手に収まる。その時こそ……。",
+   "en": "The time is ripe. The power of the moon will be ours. And then..."
+  },
+  {
+   "id": "MO01-13",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 124.0,
+   "end": 127.74,
+   "speaker": "影山零士",
+   "jp": "面白い……。実に面白いな。",
+   "en": "Interesting... Very interesting indeed."
+  },
+  {
+   "id": "MO01-14",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 134.44,
+   "end": 141.16,
+   "speaker": "ナレーション",
+   "jp": "この事件は、アメリカ国内はもとより、軍内部でも知られることはなかった。",
+   "en": "America never learned of this incident. Nor did its own military."
+  },
+  {
+   "id": "MO01-15",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 151.74,
+   "end": 155.43,
+   "speaker": "ナレーション",
+   "jp": "戦後の復興の証である東京オリンピックから５年。",
+   "en": "Five years after the Tokyo Olympics, proof of postwar recovery,"
+  },
+  {
+   "id": "MO01-16",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 155.5,
+   "end": 160.5,
+   "speaker": "ナレーション",
+   "jp": "万国博覧会の開催を翌年に控え、",
+   "en": "with the World Expo to open the following year,"
+  },
+  {
+   "id": "MO01-17",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 161.08,
+   "end": 165.2,
+   "speaker": "ナレーション",
+   "jp": "とどまることなき高度経済成長の真っ只中にあった。",
+   "en": "Japan was caught up in rapid economic growth without end."
+  },
+  {
+   "id": "MO01-18",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 175.72,
+   "end": 179.76,
+   "speaker": "ナレーション",
+   "jp": "この物語は、そんな時代に始まる。",
+   "en": "It is in such an age that this story begins."
+  },
+  {
+   "id": "MO01-19",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 202.2,
+   "end": 206.32,
+   "speaker": "浮矢瞬",
+   "jp": "ったく、部活の後片付けで、すっかり遅くなっちまった。",
+   "en": "Sheesh, it got awful late, what with cleaning up after practice."
+  },
+  {
+   "id": "MO01-20",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 206.72,
+   "end": 209.5,
+   "speaker": "浮矢瞬",
+   "jp": "それにしても、すごい雪だな。",
+   "en": "Still, that sure is a lot of snow."
+  },
+  {
+   "id": "MO01-21",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 210.88,
+   "end": 215.2,
+   "speaker": "浮矢瞬",
+   "jp": "早く帰んないと、晩飯に間に合わないぞ。",
+   "en": "If I don't hurry home, I'm gonna miss dinner."
+  },
+  {
+   "id": "MO01-22",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 225.76,
+   "end": 227.16,
+   "speaker": "浮矢瞬",
+   "jp": "気のせいか……。",
+   "en": "Must be nothing..."
+  },
+  {
+   "id": "MO01-23",
+   "kind": "voice",
+   "source": "MO01",
+   "start": 230.16,
+   "end": 232.7,
+   "speaker": "浮矢瞬",
+   "jp": "うっ……なんだ！？",
+   "en": "Ugh... What the--!?"
+  },
+  {
+   "id": "MO02-01",
+   "kind": "voice",
+   "source": "MO02",
+   "start": 8.04,
+   "end": 10.24,
+   "speaker": "浮矢瞬",
+   "jp": "こいつは一体、何なんだ！？",
+   "en": "What the heck is this thing!?"
+  },
+  {
+   "id": "MO03-01",
+   "kind": "voice",
+   "source": "MO03",
+   "start": 53.16,
+   "end": 56.26,
+   "speaker": "ナレーション",
+   "jp": "地球防衛機構イージスの極東支部は、",
+   "en": "The A.E.G.I.S. Earth Defense Organization, Far East Branch,"
+  },
+  {
+   "id": "MO03-02",
+   "kind": "voice",
+   "source": "MO03",
+   "start": 56.52,
+   "end": 59.88,
+   "speaker": "ナレーション",
+   "jp": "私立・盾神高校の地下深くに、秘密裏に作られ、",
+   "en": "was built in secret deep under Tategami High School,"
+  },
+  {
+   "id": "MO03-03",
+   "kind": "voice",
+   "source": "MO03",
+   "start": 60.32,
+   "end": 66.84,
+   "speaker": "ナレーション",
+   "jp": "緊急事態発生時には、わずか１２秒でメンバー全員が集結するよう設計されているのだ。",
+   "en": "so that in an emergency, the whole team can assemble in a mere 12 seconds."
+  },
+  {
+   "id": "MO04-01",
+   "kind": "voice",
+   "source": "MO04",
+   "start": 9.5,
+   "end": 14.32,
+   "speaker": "女性アナウンス",
+   "jp": "発進準備完了。整備員は直ちに退避してください。",
+   "en": "Launch preparations complete. Ground crew, clear the area immediately."
+  },
+  {
+   "id": "MO04-02",
+   "kind": "voice",
+   "source": "MO04",
+   "start": 14.46,
+   "end": 15.66,
+   "speaker": "女性アナウンス",
+   "jp": "シャッター開放。",
+   "en": "Shutter open."
+  },
+  {
+   "id": "MO04-03",
+   "kind": "voice",
+   "source": "MO04",
+   "start": 15.8,
+   "end": 22.44,
+   "speaker": "女性アナウンス",
+   "jp": "イージス特別追撃車両、３号ＵＰ１５−１３０７９、発進します。",
+   "en": "A.E.G.I.S. Special Pursuit Vehicle No. 3, UP15-13079, launching."
+  },
+  {
+   "id": "MO04-04",
+   "kind": "voice",
+   "source": "MO04",
+   "start": 22.56,
+   "end": 24.12,
+   "speaker": "浮矢瞬",
+   "jp": "オープン・ザ・ゲート！",
+   "en": "Open the Gate!"
+  },
+  {
+   "id": "MO04-05",
+   "kind": "voice",
+   "source": "MO04",
+   "start": 24.9,
+   "end": 26.6,
+   "speaker": "女子生徒",
+   "jp": "そうなの？",
+   "en": "Oh, really?"
+  },
+  {
+   "id": "MO05-01",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 16.48,
+   "end": 18.03,
+   "speaker": "若者たち",
+   "jp": "機動隊か！",
+   "en": "It's the riot police!"
+  },
+  {
+   "id": "MO05-02",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 18.1,
+   "end": 19.83,
+   "speaker": "若者たち",
+   "jp": "官憲横暴！",
+   "en": "Police brutality!"
+  },
+  {
+   "id": "MO05-03",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 19.9,
+   "end": 21.58,
+   "speaker": "若者たち",
+   "jp": "安保粉砕！",
+   "en": "Smash the Security Treaty!"
+  },
+  {
+   "id": "MO05-04",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 25.78,
+   "end": 28.22,
+   "speaker": "浮矢瞬",
+   "jp": "待ってたぜ、インベーダーども！",
+   "en": "Been waiting for you, Invaders!"
+  },
+  {
+   "id": "MO05-05",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 29.2,
+   "end": 31.4,
+   "speaker": "近衛かおる",
+   "jp": "パンチの効いたメロディーと、",
+   "en": "With melodies that pack a punch,"
+  },
+  {
+   "id": "MO05-06",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 31.5,
+   "end": 34.32,
+   "speaker": "ジュン・サンダース",
+   "jp": "イカすギターでハートをキャッチ。",
+   "en": "and groovy guitars to catch your heart,"
+  },
+  {
+   "id": "MO05-07",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 35.16,
+   "end": 39.04,
+   "speaker": "生沢ルリ子",
+   "jp": "もーれつにカッコいいフォーク集団！",
+   "en": "we're the super-duper coolest folk group around!"
+  },
+  {
+   "id": "MO05-08",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 39.54,
+   "end": 42.72,
+   "speaker": "生沢ルリ子",
+   "jp": "その名も、フォーク・イントルーダーズ！",
+   "en": "And our name is... the Folk Intruders!"
+  },
+  {
+   "id": "MO05-09",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 43.56,
+   "end": 48.48,
+   "speaker": "防人操",
+   "jp": "でも……それは……世を忍ぶ……仮の姿……。",
+   "en": "But... that's only... a disguise... to hide us from the world..."
+  },
+  {
+   "id": "MO05-10",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 49.36,
+   "end": 51.48,
+   "speaker": "フェイ",
+   "jp": "中国人もビックリ！",
+   "en": "Even Chinese people amazed!"
+  },
+  {
+   "id": "MO05-11",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 51.8,
+   "end": 55.83,
+   "speaker": "朝霧麗子",
+   "jp": "実はですねぇ、正義と勇気の戦士……。",
+   "en": "The truth iiis, we're warriors of justice and courage..."
+  },
+  {
+   "id": "MO05-12",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 55.9,
+   "end": 59.6,
+   "speaker": "朝霧麗子",
+   "jp": "えっと……あと、何でしたっけ？",
+   "en": "Ummm... oh dear, what was the rest again?"
+  },
+  {
+   "id": "MO05-13",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 61.66,
+   "end": 65.88,
+   "speaker": "浮矢瞬",
+   "jp": "その名も、イージス特殊遊撃隊！",
+   "en": "And our name is... the A.E.G.I.S. Special Strike Force!"
+  },
+  {
+   "id": "MO05-14",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 66.8,
+   "end": 69.94,
+   "speaker": "フェイ",
+   "jp": "ニイハオ！",
+   "en": "Nihao!"
+  },
+  {
+   "id": "MO05-15",
+   "kind": "voice",
+   "source": "MO05",
+   "start": 72.24,
+   "end": 75.34,
+   "speaker": "全員",
+   "jp": "ゲートキーパーズ！",
+   "en": "Gate Keepers!"
+  },
+  {
+   "id": "MO06-01",
+   "kind": "voice",
+   "source": "MO06",
+   "start": 3.0,
+   "end": 6.93,
+   "speaker": "影山零士",
+   "jp": "はーっはっはっは！　無様だな。",
+   "en": "Haaa ha ha ha! What a sorry sight you are."
+  },
+  {
+   "id": "MO06-02",
+   "kind": "voice",
+   "source": "MO06",
+   "start": 7.0,
+   "end": 12.24,
+   "speaker": "影山零士",
+   "jp": "所詮、第一段階ゲートキーパーの力など、その程度のもの。",
+   "en": "So that is all a First Stage Gate Keeper's power amounts to."
+  },
+  {
+   "id": "MO06-03",
+   "kind": "voice",
+   "source": "MO06",
+   "start": 12.88,
+   "end": 19.04,
+   "speaker": "影山零士",
+   "jp": "死ぬがいい。その後、お前の仲間をゆっくり料理してやろう。",
+   "en": "Die. And then I'll take my time carving up your little friends."
+  },
+  {
+   "id": "MO06-04",
+   "kind": "voice",
+   "source": "MO06",
+   "start": 19.7,
+   "end": 24.84,
+   "speaker": "浮矢瞬",
+   "jp": "俺に……俺に……もう少し力があれば……。",
+   "en": "If I... If I just... had a little more power..."
+  },
+  {
+   "id": "MO06-05",
+   "kind": "voice",
+   "source": "MO06",
+   "start": 27.94,
+   "end": 30.32,
+   "speaker": "影山零士",
+   "jp": "覚悟するがいい！",
+   "en": "Prepare to die!"
+  },
+  {
+   "id": "MO06-06",
+   "kind": "voice",
+   "source": "MO06",
+   "start": 41.0,
+   "end": 42.0,
+   "speaker": "浮矢瞬",
+   "jp": "君は！？",
+   "en": "It's you!?"
+  },
+  {
+   "id": "MO14-01",
+   "kind": "voice",
+   "source": "MO14",
+   "start": 10.04,
+   "end": 13.96,
+   "speaker": "浮矢瞬",
+   "jp": "疾風のゲートよ！　オレに力を！",
+   "en": "Gate of Gales! Give me strength!"
+  },
+  {
+   "id": "MO14-02",
+   "kind": "voice",
+   "source": "MO14",
+   "start": 14.5,
+   "end": 16.34,
+   "speaker": "浮矢瞬",
+   "jp": "オープン・ザ・ゲート！",
+   "en": "Open the Gate!"
+  },
+  {
+   "id": "MO14-03",
+   "kind": "voice",
+   "source": "MO14",
+   "start": 27.78,
+   "end": 29.94,
+   "speaker": "影山零士",
+   "jp": "バカな！？　こ、これは……！",
+   "en": "Impossible! Wh-What is this...!?"
+  },
+  {
+   "id": "MO14-04",
+   "kind": "voice",
+   "source": "MO14",
+   "start": 30.26,
+   "end": 33.75,
+   "speaker": "影山零士",
+   "jp": "三次元積層立体型ゲート！　信じられん！",
+   "en": "A layered, three-dimensional Gate! Unbelievable!"
+  },
+  {
+   "id": "MO14-05",
+   "kind": "voice",
+   "source": "MO14",
+   "start": 33.82,
+   "end": 37.02,
+   "speaker": "影山零士",
+   "jp": "奴のゲートは、第二段階に進化したのか！？",
+   "en": "His Gate has evolved to the Second Stage!?"
+  },
+  {
+   "id": "MO14-06",
+   "kind": "voice",
+   "source": "MO14",
+   "start": 75.84,
+   "end": 80.78,
+   "speaker": "浮矢瞬",
+   "jp": "こいつが、オレの……いや、オレたちの新しい力なのか！",
+   "en": "So this is my... no, this is our new power!"
+  },
+  {
+   "id": "MO15-01",
+   "kind": "voice",
+   "source": "MO15",
+   "start": 2.6,
+   "end": 4.7,
+   "speaker": "女性アナウンス",
+   "jp": "第７ハッチ、開放。",
+   "en": "Hatch 7, open."
+  },
+  {
+   "id": "MO15-02",
+   "kind": "voice",
+   "source": "MO15",
+   "start": 10.88,
+   "end": 12.83,
+   "speaker": "女性アナウンス",
+   "jp": "高圧爆射カタパルト、展開。",
+   "en": "Blast catapult deployed."
+  },
+  {
+   "id": "MO15-03",
+   "kind": "voice",
+   "source": "MO15",
+   "start": 12.9,
+   "end": 16.06,
+   "speaker": "女性アナウンス",
+   "jp": "慣性誘導システム、作動。",
+   "en": "Inertial guidance system activated."
+  },
+  {
+   "id": "MO15-04",
+   "kind": "voice",
+   "source": "MO15",
+   "start": 16.32,
+   "end": 19.3,
+   "speaker": "女性アナウンス",
+   "jp": "Ｘ−１５Ａ−２、離床位置へ。",
+   "en": "Moving X-15A-2 to launch position."
+  },
+  {
+   "id": "MO15-05",
+   "kind": "voice",
+   "source": "MO15",
+   "start": 19.98,
+   "end": 22.94,
+   "speaker": "女性アナウンス",
+   "jp": "各部、問題なし。進路クリア。",
+   "en": "All sections normal. Flight path clear."
+  },
+  {
+   "id": "MO15-06",
+   "kind": "voice",
+   "source": "MO15",
+   "start": 26.74,
+   "end": 29.06,
+   "speaker": "女性アナウンス",
+   "jp": "発進準備、完了。",
+   "en": "Launch preparations complete."
+  },
+  {
+   "id": "MO15-07",
+   "kind": "voice",
+   "source": "MO15",
+   "start": 45.0,
+   "end": 47.5,
+   "speaker": "司令",
+   "jp": "頼んだぞ、ゲートキーパーズ。",
+   "en": "I'm counting on you, Gate Keepers."
+  },
+  {
+   "id": "MO17-01",
+   "kind": "voice",
+   "source": "MO17",
+   "start": 41.16,
+   "end": 44.56,
+   "speaker": "女性アナウンス",
+   "jp": "１０４号、応答してください！　１０４号！",
+   "en": "Number 104, please respond! Number 104!"
+  },
+  {
+   "id": "MO17-02",
+   "kind": "voice",
+   "source": "MO17",
+   "start": 45.72,
+   "end": 47.4,
+   "speaker": "生沢ルリ子",
+   "jp": "隊長……。",
+   "en": "Captain..."
+  },
+  {
+   "id": "MO18-01",
+   "kind": "voice",
+   "source": "MO18",
+   "start": 9.6,
+   "end": 12.59,
+   "speaker": "司令",
+   "jp": "敵の攻撃だと！？　まさか！",
+   "en": "An enemy attack!? It can't be!"
+  },
+  {
+   "id": "MO18-02",
+   "kind": "voice",
+   "source": "MO18",
+   "start": 12.66,
+   "end": 15.68,
+   "speaker": "司令",
+   "jp": "なぜ、この基地の場所が奴らに知られたのだ！？",
+   "en": "How did they learn where this base is!?"
+  },
+  {
+   "id": "MO18-03",
+   "kind": "voice",
+   "source": "MO18",
+   "start": 30.6,
+   "end": 33.13,
+   "speaker": "女性アナウンス",
+   "jp": "レーダーシステム、使用不能！",
+   "en": "Radar system inoperable!"
+  },
+  {
+   "id": "MO18-04",
+   "kind": "voice",
+   "source": "MO18",
+   "start": 33.2,
+   "end": 35.28,
+   "speaker": "女性アナウンス",
+   "jp": "装甲シャッター、大破！",
+   "en": "Armored shutters wrecked!"
+  },
+  {
+   "id": "MO18-05",
+   "kind": "voice",
+   "source": "MO18",
+   "start": 38.7,
+   "end": 41.63,
+   "speaker": "女性アナウンス",
+   "jp": "自動修復装置、作動しません！",
+   "en": "Auto-repair system not responding!"
+  },
+  {
+   "id": "MO18-06",
+   "kind": "voice",
+   "source": "MO18",
+   "start": 41.7,
+   "end": 43.15,
+   "speaker": "女性アナウンス",
+   "jp": "第５区画、放棄します！",
+   "en": "Abandoning Sector 5!"
+  },
+  {
+   "id": "MO18-07",
+   "kind": "voice",
+   "source": "MO18",
+   "start": 43.22,
+   "end": 44.53,
+   "speaker": "女性アナウンス",
+   "jp": "主電源室、崩壊！",
+   "en": "Main power's gone!"
+  },
+  {
+   "id": "MO18-08",
+   "kind": "voice",
+   "source": "MO18",
+   "start": 44.6,
+   "end": 47.06,
+   "speaker": "女性アナウンス",
+   "jp": "第４、第６区画、被害甚大！",
+   "en": "Heavy damage in Sectors 4 and 6!"
+  },
+  {
+   "id": "MO18-09",
+   "kind": "voice",
+   "source": "MO18",
+   "start": 53.76,
+   "end": 57.06,
+   "speaker": "司令",
+   "jp": "インベーダーめ、最後の攻撃に出たか。",
+   "en": "The Invaders... So this is their final assault."
+  },
+  {
+   "id": "MO19-01",
+   "kind": "voice",
+   "source": "MO19",
+   "start": 25.0,
+   "end": 27.68,
+   "speaker": "隊員",
+   "jp": "でかい……まさに怪獣だ！",
+   "en": "It's huge... A real live monster!"
+  },
+  {
+   "id": "MO19-02",
+   "kind": "voice",
+   "source": "MO19",
+   "start": 29.86,
+   "end": 31.24,
+   "speaker": "指揮官",
+   "jp": "了解しました。",
+   "en": "Understood, sir."
+  },
+  {
+   "id": "MO19-03",
+   "kind": "voice",
+   "source": "MO19",
+   "start": 36.94,
+   "end": 38.5,
+   "speaker": "指揮官",
+   "jp": "撃ち方、始め！",
+   "en": "Commence firing!"
+  },
+  {
+   "id": "MO19-04",
+   "kind": "voice",
+   "source": "MO19",
+   "start": 52.56,
+   "end": 53.86,
+   "speaker": "指揮官",
+   "jp": "目標は……。",
+   "en": "The target is..."
+  },
+  {
+   "id": "MO19-05",
+   "kind": "voice",
+   "source": "MO19",
+   "start": 56.5,
+   "end": 57.5,
+   "speaker": "指揮官",
+   "jp": "何！？",
+   "en": "What!?"
+  },
+  {
+   "id": "MO20-01",
+   "kind": "voice",
+   "source": "MO20",
+   "start": 30.48,
+   "end": 33.44,
+   "speaker": "浮矢瞬",
+   "jp": "いいな、みんな！",
+   "en": "All right, everybody!"
+  },
+  {
+   "id": "MO20-02",
+   "kind": "voice",
+   "source": "MO20",
+   "start": 34.14,
+   "end": 38.76,
+   "speaker": "浮矢瞬",
+   "jp": "これを、ゲートキーパーズ最後の戦いとする！",
+   "en": "This will be the last battle of the Gate Keepers!"
+  },
+  {
+   "id": "MO22-01",
+   "kind": "voice",
+   "source": "MO22",
+   "start": 4.78,
+   "end": 8.34,
+   "speaker": "影山零士",
+   "jp": "決着をつけに来たぞ。",
+   "en": "I've come to settle the score."
+  },
+  {
+   "id": "MO22-02",
+   "kind": "voice",
+   "source": "MO22",
+   "start": 8.54,
+   "end": 9.63,
+   "speaker": "浮矢瞬",
+   "jp": "貴様！",
+   "en": "You bastard!"
+  },
+  {
+   "id": "MO22-03",
+   "kind": "voice",
+   "source": "MO22",
+   "start": 9.7,
+   "end": 13.0,
+   "speaker": "影山零士",
+   "jp": "お互い、多くのものを失った。",
+   "en": "We have both lost a great deal."
+  },
+  {
+   "id": "MO22-04",
+   "kind": "voice",
+   "source": "MO22",
+   "start": 13.14,
+   "end": 17.74,
+   "speaker": "影山零士",
+   "jp": "だが、まだ最後に一つだけ、残っているものがある。",
+   "en": "But one thing still remains to us, one last thing."
+  },
+  {
+   "id": "MO22-05",
+   "kind": "voice",
+   "source": "MO22",
+   "start": 17.84,
+   "end": 21.49,
+   "speaker": "影山零士",
+   "jp": "それは、互いの未来！　互いの命だ！",
+   "en": "Your future and mine! Your life and mine!"
+  },
+  {
+   "id": "MO22-06",
+   "kind": "voice",
+   "source": "MO22",
+   "start": 21.56,
+   "end": 25.58,
+   "speaker": "浮矢瞬",
+   "jp": "お前だけは、絶対に許さん！",
+   "en": "You're the one person I'll never forgive!"
+  },
+  {
+   "id": "MO22-07",
+   "kind": "voice",
+   "source": "MO22",
+   "start": 26.64,
+   "end": 32.42,
+   "speaker": "影山零士",
+   "jp": "始めようぜ。誰にも邪魔されない、一対一の勝負だ！",
+   "en": "Let's begin. One on one, with nobody to get in our way!"
+  },
+  {
+   "id": "MO22-08",
+   "kind": "voice",
+   "source": "MO22",
+   "start": 32.8,
+   "end": 37.0,
+   "speaker": "浮矢瞬・影山零士",
+   "jp": "ゲート、オープン！",
+   "en": "Gate... Open!"
+  },
+  {
+   "id": "MO22-09",
+   "kind": "voice",
+   "source": "MO22",
+   "start": 51.4,
+   "end": 52.76,
+   "speaker": "影山零士",
+   "jp": "来るがいい！",
+   "en": "Come, then!"
+  },
+  {
+   "id": "MO22-10",
+   "kind": "voice",
+   "source": "MO22",
+   "start": 53.4,
+   "end": 56.26,
+   "speaker": "影山零士",
+   "jp": "ゲートキーパー！",
+   "en": "Gate Keeper!"
+  },
+  {
+   "id": "MO23-01",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 7.84,
+   "end": 11.1,
+   "speaker": "浮矢瞬",
+   "jp": "戦いには勝った。だけど……、",
+   "en": "We won the battle. But..."
+  },
+  {
+   "id": "MO23-02",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 14.08,
+   "end": 17.2,
+   "speaker": "浮矢瞬",
+   "jp": "彼女はもう、二度と帰ってこない。",
+   "en": "she's never coming back."
+  },
+  {
+   "id": "MO23-03",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 19.08,
+   "end": 23.5,
+   "speaker": "浮矢瞬",
+   "jp": "未来は一つだけじゃない。でも、確実なことがある。",
+   "en": "There isn't just one future. But one thing is certain."
+  },
+  {
+   "id": "MO23-04",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 24.12,
+   "end": 27.9,
+   "speaker": "浮矢瞬",
+   "jp": "それは、誰もが必ず、いつかは死ぬということだ。",
+   "en": "Sooner or later, every one of us will die."
+  },
+  {
+   "id": "MO23-05",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 28.36,
+   "end": 30.6,
+   "speaker": "浮矢瞬",
+   "jp": "だからこそ、みんな一生懸命生きてる。",
+   "en": "That's why we all give life everything,"
+  },
+  {
+   "id": "MO23-06",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 31.1,
+   "end": 34.13,
+   "speaker": "浮矢瞬",
+   "jp": "心の奥底にある、おぼろげな不安に怯えながら、",
+   "en": "haunted by a dim unease deep in our hearts,"
+  },
+  {
+   "id": "MO23-07",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 34.2,
+   "end": 38.62,
+   "speaker": "浮矢瞬",
+   "jp": "わずか一瞬の輝きをつかみ取ろうと、懸命に生きているんだ。",
+   "en": "living for all we're worth to catch one brief flash of light."
+  },
+  {
+   "id": "MO23-08",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 48.14,
+   "end": 49.88,
+   "speaker": "浮矢瞬",
+   "jp": "パイロットになれる。",
+   "en": "You could be a pilot."
+  },
+  {
+   "id": "MO23-09",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 50.2,
+   "end": 51.93,
+   "speaker": "浮矢瞬",
+   "jp": "プロ野球の選手になれる。",
+   "en": "You could be a ballplayer."
+  },
+  {
+   "id": "MO23-10",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 52.0,
+   "end": 54.58,
+   "speaker": "浮矢瞬",
+   "jp": "スチュワーデスになれる。",
+   "en": "You could be a stewardess."
+  },
+  {
+   "id": "MO23-11",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 55.28,
+   "end": 57.08,
+   "speaker": "浮矢瞬",
+   "jp": "漫画家になれる。",
+   "en": "You could be a manga artist."
+  },
+  {
+   "id": "MO23-12",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 57.36,
+   "end": 59.2,
+   "speaker": "浮矢瞬",
+   "jp": "学校の先生になれる。",
+   "en": "You could be a teacher."
+  },
+  {
+   "id": "MO23-13",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 59.42,
+   "end": 61.8,
+   "speaker": "浮矢瞬",
+   "jp": "可愛い花嫁さんになれる。",
+   "en": "You could be a lovely bride."
+  },
+  {
+   "id": "MO23-14",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 61.92,
+   "end": 63.03,
+   "speaker": "浮矢瞬",
+   "jp": "警察官になれる。",
+   "en": "You could be a cop."
+  },
+  {
+   "id": "MO23-15",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 63.1,
+   "end": 66.5,
+   "speaker": "浮矢瞬",
+   "jp": "オリンピックの選手になれる。",
+   "en": "You could be an Olympic athlete."
+  },
+  {
+   "id": "MO23-16",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 68.2,
+   "end": 72.76,
+   "speaker": "浮矢瞬",
+   "jp": "それは、世界中のどんな宝石よりも、",
+   "en": "And brighter than any jewel in the whole world,"
+  },
+  {
+   "id": "MO23-17",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 72.98,
+   "end": 76.06,
+   "speaker": "浮矢瞬",
+   "jp": "光り輝く、未来への夢だ。",
+   "en": "those dreams of the future shine."
+  },
+  {
+   "id": "MO23-18",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 84.56,
+   "end": 89.15,
+   "speaker": "浮矢瞬",
+   "jp": "だけど、もう、彼女の夢が叶うことはない。",
+   "en": "But her dream... it won't ever come true now."
+  },
+  {
+   "id": "MO23-19",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 89.22,
+   "end": 93.14,
+   "speaker": "浮矢瞬",
+   "jp": "二度と叶うことはないんだ！",
+   "en": "It'll never come true! Not ever!"
+  },
+  {
+   "id": "MO23-20",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 133.76,
+   "end": 135.94,
+   "speaker": "浮矢瞬",
+   "jp": "これは……ゲート……？",
+   "en": "Is this... a Gate...?"
+  },
+  {
+   "id": "MO23-21",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 150.44,
+   "end": 151.48,
+   "speaker": "浮矢瞬",
+   "jp": "まさか……。",
+   "en": "It can't be..."
+  },
+  {
+   "id": "MO23-22",
+   "kind": "voice",
+   "source": "MO23",
+   "start": 152.38,
+   "end": 153.88,
+   "speaker": "浮矢瞬",
+   "jp": "し、司令！？",
+   "en": "C-Commander!?"
+  },
+  {
+   "id": "MO24-01",
+   "kind": "voice",
+   "source": "MO24",
+   "start": 18.84,
+   "end": 19.84,
+   "speaker": "浮矢瞬",
+   "jp": "司令！",
+   "en": "Commander!"
+  },
+  {
+   "id": "MO24-02",
+   "kind": "voice",
+   "source": "MO24",
+   "start": 33.52,
+   "end": 34.93,
+   "speaker": "浮矢瞬",
+   "jp": "街も元に戻っている……。",
+   "en": "The city's restored..."
+  },
+  {
+   "id": "MO24-03",
+   "kind": "voice",
+   "source": "MO24",
+   "start": 35.0,
+   "end": 37.8,
+   "speaker": "浮矢瞬",
+   "jp": "幻だったのか……？　すべてが……。",
+   "en": "Was it an illusion...? All of it...?"
+  },
+  {
+   "id": "MO24-04",
+   "kind": "voice",
+   "source": "MO24",
+   "start": 64.0,
+   "end": 66.0,
+   "speaker": "生沢ルリ子",
+   "jp": "隊長！",
+   "en": "Captain!"
+  },
+  {
+   "id": "MO25-01",
+   "kind": "voice",
+   "source": "MO25",
+   "start": 18.84,
+   "end": 19.84,
+   "speaker": "浮矢瞬",
+   "jp": "司令！",
+   "en": "Commander!"
+  },
+  {
+   "id": "MO25-02",
+   "kind": "voice",
+   "source": "MO25",
+   "start": 33.52,
+   "end": 34.93,
+   "speaker": "浮矢瞬",
+   "jp": "街も元に戻っている……。",
+   "en": "The city's restored..."
+  },
+  {
+   "id": "MO25-03",
+   "kind": "voice",
+   "source": "MO25",
+   "start": 35.0,
+   "end": 37.8,
+   "speaker": "浮矢瞬",
+   "jp": "幻だったのか……？　すべてが……。",
+   "en": "Was it an illusion...? All of it...?"
+  },
+  {
+   "id": "MO25-04",
+   "kind": "voice",
+   "source": "MO25",
+   "start": 64.2,
+   "end": 66.0,
+   "speaker": "近衛かおる",
+   "jp": "先輩！",
+   "en": "Senpai!"
+  },
+  {
+   "id": "MO26-01",
+   "kind": "voice",
+   "source": "MO26",
+   "start": 18.84,
+   "end": 19.84,
+   "speaker": "浮矢瞬",
+   "jp": "司令！",
+   "en": "Commander!"
+  },
+  {
+   "id": "MO26-02",
+   "kind": "voice",
+   "source": "MO26",
+   "start": 33.52,
+   "end": 34.93,
+   "speaker": "浮矢瞬",
+   "jp": "街も元に戻っている……。",
+   "en": "The city's restored..."
+  },
+  {
+   "id": "MO26-03",
+   "kind": "voice",
+   "source": "MO26",
+   "start": 35.0,
+   "end": 37.8,
+   "speaker": "浮矢瞬",
+   "jp": "幻だったのか……？　すべてが……。",
+   "en": "Was it an illusion...? All of it...?"
+  },
+  {
+   "id": "MO26-04",
+   "kind": "voice",
+   "source": "MO26",
+   "start": 64.2,
+   "end": 66.0,
+   "speaker": "防人操",
+   "jp": "隊長……。",
+   "en": "Captain..."
+  },
+  {
+   "id": "MO27-01",
+   "kind": "voice",
+   "source": "MO27",
+   "start": 18.84,
+   "end": 19.84,
+   "speaker": "浮矢瞬",
+   "jp": "司令！",
+   "en": "Commander!"
+  },
+  {
+   "id": "MO27-02",
+   "kind": "voice",
+   "source": "MO27",
+   "start": 33.52,
+   "end": 34.93,
+   "speaker": "浮矢瞬",
+   "jp": "街も元に戻っている……。",
+   "en": "The city's restored..."
+  },
+  {
+   "id": "MO27-03",
+   "kind": "voice",
+   "source": "MO27",
+   "start": 35.0,
+   "end": 37.8,
+   "speaker": "浮矢瞬",
+   "jp": "幻だったのか……？　すべてが……。",
+   "en": "Was it an illusion...? All of it...?"
+  },
+  {
+   "id": "MO27-04",
+   "kind": "voice",
+   "source": "MO27",
+   "start": 63.8,
+   "end": 66.0,
+   "speaker": "朝霧麗子",
+   "jp": "隊長さーん！",
+   "en": "Captain-saaan!"
+  },
+  {
+   "id": "MO28-01",
+   "kind": "voice",
+   "source": "MO28",
+   "start": 18.84,
+   "end": 19.84,
+   "speaker": "浮矢瞬",
+   "jp": "司令！",
+   "en": "Commander!"
+  },
+  {
+   "id": "MO28-02",
+   "kind": "voice",
+   "source": "MO28",
+   "start": 33.52,
+   "end": 34.93,
+   "speaker": "浮矢瞬",
+   "jp": "街も元に戻っている……。",
+   "en": "The city's restored..."
+  },
+  {
+   "id": "MO28-03",
+   "kind": "voice",
+   "source": "MO28",
+   "start": 35.0,
+   "end": 37.8,
+   "speaker": "浮矢瞬",
+   "jp": "幻だったのか……？　すべてが……。",
+   "en": "Was it an illusion...? All of it...?"
+  },
+  {
+   "id": "MO29-01",
+   "kind": "voice",
+   "source": "MO29",
+   "start": 18.84,
+   "end": 19.84,
+   "speaker": "浮矢瞬",
+   "jp": "司令！",
+   "en": "Commander!"
+  },
+  {
+   "id": "MO29-02",
+   "kind": "voice",
+   "source": "MO29",
+   "start": 33.52,
+   "end": 34.93,
+   "speaker": "浮矢瞬",
+   "jp": "街も元に戻っている……。",
+   "en": "The city's restored..."
+  },
+  {
+   "id": "MO29-03",
+   "kind": "voice",
+   "source": "MO29",
+   "start": 35.0,
+   "end": 37.8,
+   "speaker": "浮矢瞬",
+   "jp": "幻だったのか……？　すべてが……。",
+   "en": "Was it an illusion...? All of it...?"
+  },
+  {
+   "id": "MO29-04",
+   "kind": "voice",
+   "source": "MO29",
+   "start": 64.0,
+   "end": 66.0,
+   "speaker": "フランシーヌ",
+   "jp": "リーダー！",
+   "en": "Leader!"
+  },
+  {
+   "id": "MO30-01",
+   "kind": "voice",
+   "source": "MO30",
+   "start": 18.84,
+   "end": 19.84,
+   "speaker": "浮矢瞬",
+   "jp": "司令！",
+   "en": "Commander!"
+  },
+  {
+   "id": "MO30-02",
+   "kind": "voice",
+   "source": "MO30",
+   "start": 33.52,
+   "end": 34.93,
+   "speaker": "浮矢瞬",
+   "jp": "街も元に戻っている……。",
+   "en": "The city's restored..."
+  },
+  {
+   "id": "MO30-03",
+   "kind": "voice",
+   "source": "MO30",
+   "start": 35.0,
+   "end": 37.8,
+   "speaker": "浮矢瞬",
+   "jp": "幻だったのか……？　すべてが……。",
+   "en": "Was it an illusion...? All of it...?"
+  },
+  {
+   "id": "MO30-04",
+   "kind": "voice",
+   "source": "MO30",
+   "start": 63.9,
+   "end": 66.0,
+   "speaker": "フェイ",
+   "jp": "お兄ちゃん！",
+   "en": "Big Brother!"
+  },
+  {
+   "id": "MO31-01",
+   "kind": "voice",
+   "source": "MO31",
+   "start": 18.84,
+   "end": 19.84,
+   "speaker": "浮矢瞬",
+   "jp": "司令！",
+   "en": "Commander!"
+  },
+  {
+   "id": "MO31-02",
+   "kind": "voice",
+   "source": "MO31",
+   "start": 33.52,
+   "end": 34.93,
+   "speaker": "浮矢瞬",
+   "jp": "街も元に戻っている……。",
+   "en": "The city's restored..."
+  },
+  {
+   "id": "MO31-03",
+   "kind": "voice",
+   "source": "MO31",
+   "start": 35.0,
+   "end": 37.8,
+   "speaker": "浮矢瞬",
+   "jp": "幻だったのか……？　すべてが……。",
+   "en": "Was it an illusion...? All of it...?"
+  },
+  {
+   "id": "A9-176-01",
+   "kind": "voice",
+   "source": "A9-176",
+   "start": 0.54,
+   "end": 2.56,
+   "speaker": "近衛かおる",
+   "jp": "ねえ、知ってますか、先輩？",
+   "en": "Hey, you know what, Senpai?"
+  },
+  {
+   "id": "A9-176-02",
+   "kind": "voice",
+   "source": "A9-176",
+   "start": 2.68,
+   "end": 4.23,
+   "speaker": "浮矢瞬",
+   "jp": "なんだい、かおるちゃん。",
+   "en": "What is it, Kaoru-chan?"
+  },
+  {
+   "id": "A9-176-03",
+   "kind": "voice",
+   "source": "A9-176",
+   "start": 4.3,
+   "end": 9.23,
+   "speaker": "近衛かおる",
+   "jp": "こないだ閉幕した万博の最後の記念に、タイムカプセル埋めたじゃないですか。",
+   "en": "When the Expo ended the other day, they buried a time capsule, remember?"
+  },
+  {
+   "id": "A9-176-04",
+   "kind": "voice",
+   "source": "A9-176",
+   "start": 9.3,
+   "end": 15.1,
+   "speaker": "浮矢瞬",
+   "jp": "ああ、確か何百年かしたら地面から掘り起こす、未来への手紙っていうやつだよね。",
+   "en": "Oh, yeah. A letter to the future, to be dug up in a few hundred years, right?"
+  },
+  {
+   "id": "A9-176-05",
+   "kind": "voice",
+   "source": "A9-176",
+   "start": 15.42,
+   "end": 19.78,
+   "speaker": "近衛かおる",
+   "jp": "あれね、最初のカプセルを開くの、西暦２０００年なんですって。",
+   "en": "Well, they say they'll open the first capsule in the year 2000!"
+  },
+  {
+   "id": "A9-176-06",
+   "kind": "voice",
+   "source": "A9-176",
+   "start": 20.42,
+   "end": 24.16,
+   "speaker": "浮矢瞬",
+   "jp": "うーん、３０年も先の話なんだな。",
+   "en": "Huh. That's 30 years from now."
+  },
+  {
+   "id": "A9-176-07",
+   "kind": "voice",
+   "source": "A9-176",
+   "start": 24.62,
+   "end": 27.76,
+   "speaker": "近衛かおる",
+   "jp": "その頃あたしたち、どうしてるでしょうね。",
+   "en": "I wonder what we'll be doing then."
+  },
+  {
+   "id": "A9-176-08",
+   "kind": "voice",
+   "source": "A9-176",
+   "start": 28.3,
+   "end": 29.23,
+   "speaker": "浮矢瞬",
+   "jp": "そうだな……。",
+   "en": "Let's see..."
+  },
+  {
+   "id": "A9-176-09",
+   "kind": "voice",
+   "source": "A9-176",
+   "start": 29.3,
+   "end": 33.49,
+   "speaker": "近衛かおる",
+   "jp": "あ、いえ、すいませんでした。つい変なこと聞いちゃったりして。",
+   "en": "Oh, never mind! I'm sorry, what a strange thing to ask you."
+  },
+  {
+   "id": "A9-176-10",
+   "kind": "voice",
+   "source": "A9-176",
+   "start": 33.56,
+   "end": 38.04,
+   "speaker": "浮矢瞬",
+   "jp": "いや、オレの予想だとさ、きっと……。",
+   "en": "No, hey, the way I see it, I'm sure..."
+  },
+  {
+   "id": "A9-176-11",
+   "kind": "voice",
+   "source": "A9-176",
+   "start": 38.2,
+   "end": 39.4,
+   "speaker": "近衛かおる",
+   "jp": "きっと？",
+   "en": "You're sure...?"
+  },
+  {
+   "id": "A9-177-01",
+   "kind": "voice",
+   "source": "A9-177",
+   "start": 0.52,
+   "end": 2.61,
+   "speaker": "フランシーヌ",
+   "jp": "リーダー、知ってるデスか？",
+   "en": "Leader, you know what?"
+  },
+  {
+   "id": "A9-177-02",
+   "kind": "voice",
+   "source": "A9-177",
+   "start": 2.68,
+   "end": 4.27,
+   "speaker": "浮矢瞬",
+   "jp": "もうオレはリーダーじゃないぜ。",
+   "en": "I'm not Leader anymore."
+  },
+  {
+   "id": "A9-177-03",
+   "kind": "voice",
+   "source": "A9-177",
+   "start": 4.34,
+   "end": 6.82,
+   "speaker": "フランシーヌ",
+   "jp": "オー、そんなの関係ないデス！",
+   "en": "Oh! Zat does not matter at all!"
+  },
+  {
+   "id": "A9-177-04",
+   "kind": "voice",
+   "source": "A9-177",
+   "start": 7.0,
+   "end": 11.13,
+   "speaker": "フランシーヌ",
+   "jp": "だって、リーダーは私の心のリーダーなんですから！",
+   "en": "Because, Leader, you are ze Leader of my heart!"
+  },
+  {
+   "id": "A9-177-05",
+   "kind": "voice",
+   "source": "A9-177",
+   "start": 11.2,
+   "end": 14.41,
+   "speaker": "浮矢瞬",
+   "jp": "わかったよ、フランシーヌ。それで、どうしたんだい？",
+   "en": "All right, Francine. So, what is it?"
+  },
+  {
+   "id": "A9-177-06",
+   "kind": "voice",
+   "source": "A9-177",
+   "start": 14.48,
+   "end": 20.43,
+   "speaker": "フランシーヌ",
+   "jp": "こないだ閉幕した万博の最後に、タイムカプセルを埋めたじゃないですか。",
+   "en": "When the Expo ended the other day, they buried ze time capsule, no?"
+  },
+  {
+   "id": "A9-177-07",
+   "kind": "voice",
+   "source": "A9-177",
+   "start": 20.5,
+   "end": 24.81,
+   "speaker": "浮矢瞬",
+   "jp": "ああ、確か未来になったら地面から掘り起こすっていうやつだろ？",
+   "en": "Oh, yeah. The thing they'll dig up in the future, right?"
+  },
+  {
+   "id": "A9-177-08",
+   "kind": "voice",
+   "source": "A9-177",
+   "start": 24.88,
+   "end": 31.66,
+   "speaker": "フランシーヌ",
+   "jp": "あれ、最初のカプセルを開くの、西暦２０００年なんだそうデス。",
+   "en": "Well, ze first capsule, they will open it in the year 2000, I hear!"
+  },
+  {
+   "id": "A9-177-09",
+   "kind": "voice",
+   "source": "A9-177",
+   "start": 31.98,
+   "end": 33.67,
+   "speaker": "浮矢瞬",
+   "jp": "ずいぶん先の話だな。",
+   "en": "That's a long way off."
+  },
+  {
+   "id": "A9-177-10",
+   "kind": "voice",
+   "source": "A9-177",
+   "start": 33.74,
+   "end": 39.13,
+   "speaker": "フランシーヌ",
+   "jp": "でも、３０年後のフューチャー、この地球、どうなってるんでしょうね。",
+   "en": "But ze future, 30 years from now! What will this Earth of ours be like?"
+  },
+  {
+   "id": "A9-177-11",
+   "kind": "voice",
+   "source": "A9-177",
+   "start": 39.2,
+   "end": 42.33,
+   "speaker": "フランシーヌ",
+   "jp": "今からワクワクしちゃいます！",
+   "en": "Already I am tingling with excitement!"
+  },
+  {
+   "id": "A9-177-12",
+   "kind": "voice",
+   "source": "A9-177",
+   "start": 42.4,
+   "end": 44.87,
+   "speaker": "浮矢瞬",
+   "jp": "そうだな……きっと……。",
+   "en": "Let's see... I'm sure..."
+  },
+  {
+   "id": "A9-177-13",
+   "kind": "voice",
+   "source": "A9-177",
+   "start": 44.94,
+   "end": 46.82,
+   "speaker": "フランシーヌ",
+   "jp": "きっと？",
+   "en": "You are sure...?"
+  },
+  {
+   "id": "A9-178-01",
+   "kind": "voice",
+   "source": "A9-178",
+   "start": 0.52,
+   "end": 2.17,
+   "speaker": "生沢ルリ子",
+   "jp": "ねえ、知ってる、隊長？",
+   "en": "Captain, you know what?"
+  },
+  {
+   "id": "A9-178-02",
+   "kind": "voice",
+   "source": "A9-178",
+   "start": 2.24,
+   "end": 3.88,
+   "speaker": "浮矢瞬",
+   "jp": "急になんだよ、ルリっぺ。",
+   "en": "What's this now, Rurippe?"
+  },
+  {
+   "id": "A9-178-03",
+   "kind": "voice",
+   "source": "A9-178",
+   "start": 4.16,
+   "end": 8.31,
+   "speaker": "生沢ルリ子",
+   "jp": "こないだ閉幕した万博の記念に、タイムカプセルを埋めたじゃない？",
+   "en": "When the Expo ended, they buried a time capsule, remember?"
+  },
+  {
+   "id": "A9-178-04",
+   "kind": "voice",
+   "source": "A9-178",
+   "start": 8.38,
+   "end": 12.6,
+   "speaker": "浮矢瞬",
+   "jp": "ああ、確か未来になったら地面から掘り起こすっていうやつね。",
+   "en": "Oh, yeah. The thing they'll dig up in the future, right?"
+  },
+  {
+   "id": "A9-178-05",
+   "kind": "voice",
+   "source": "A9-178",
+   "start": 12.84,
+   "end": 17.23,
+   "speaker": "生沢ルリ子",
+   "jp": "あれね、最初のカプセルを開くの、西暦２０００年の話なんですって。",
+   "en": "Well, they say they'll open the first capsule in the year 2000."
+  },
+  {
+   "id": "A9-178-06",
+   "kind": "voice",
+   "source": "A9-178",
+   "start": 17.3,
+   "end": 22.18,
+   "speaker": "浮矢瞬",
+   "jp": "２０００年？　３０年も先の話か……。",
+   "en": "The year 2000? That's 30 years from now, huh..."
+  },
+  {
+   "id": "A9-178-07",
+   "kind": "voice",
+   "source": "A9-178",
+   "start": 22.58,
+   "end": 24.83,
+   "speaker": "生沢ルリ子",
+   "jp": "その頃、私たちどうなってると思う？",
+   "en": "Where do you think we'll be then?"
+  },
+  {
+   "id": "A9-178-08",
+   "kind": "voice",
+   "source": "A9-178",
+   "start": 24.9,
+   "end": 27.16,
+   "speaker": "浮矢瞬",
+   "jp": "ただのおじさんとおばさんじゃないの？",
+   "en": "Just a couple of old folks, right?"
+  },
+  {
+   "id": "A9-178-09",
+   "kind": "voice",
+   "source": "A9-178",
+   "start": 27.28,
+   "end": 30.0,
+   "speaker": "生沢ルリ子",
+   "jp": "もう、夢のないこと言うのね。",
+   "en": "Honestly! You've got no romance in you."
+  },
+  {
+   "id": "A9-178-10",
+   "kind": "voice",
+   "source": "A9-178",
+   "start": 30.78,
+   "end": 33.25,
+   "speaker": "生沢ルリ子",
+   "jp": "ねえ、こんな風な予想してるの。",
+   "en": "Say, you know how I picture it?"
+  },
+  {
+   "id": "A9-178-11",
+   "kind": "voice",
+   "source": "A9-178",
+   "start": 33.32,
+   "end": 34.23,
+   "speaker": "浮矢瞬",
+   "jp": "どんなの？",
+   "en": "How?"
+  },
+  {
+   "id": "A9-178-12",
+   "kind": "voice",
+   "source": "A9-178",
+   "start": 34.3,
+   "end": 36.86,
+   "speaker": "生沢ルリ子",
+   "jp": "ふふ……それはね……。",
+   "en": "Hee hee... You see..."
+  },
+  {
+   "id": "A9-179-01",
+   "kind": "voice",
+   "source": "A9-179",
+   "start": 0.52,
+   "end": 3.35,
+   "speaker": "防人操",
+   "jp": "あの……知ってますか、隊長……。",
+   "en": "Um... have you heard, Captain...?"
+  },
+  {
+   "id": "A9-179-02",
+   "kind": "voice",
+   "source": "A9-179",
+   "start": 3.42,
+   "end": 8.7,
+   "speaker": "浮矢瞬",
+   "jp": "はは、もう隊長じゃないからさ。名前で呼んでくれていいよ、操ちゃん。",
+   "en": "Ha ha, I'm not your Captain anymore. You can call me by name, Misao-chan."
+  },
+  {
+   "id": "A9-179-03",
+   "kind": "voice",
+   "source": "A9-179",
+   "start": 10.06,
+   "end": 11.4,
+   "speaker": "防人操",
+   "jp": "……わかりました。",
+   "en": "...All right."
+  },
+  {
+   "id": "A9-179-04",
+   "kind": "voice",
+   "source": "A9-179",
+   "start": 11.68,
+   "end": 13.26,
+   "speaker": "浮矢瞬",
+   "jp": "それで、何の話？",
+   "en": "So, what's it about?"
+  },
+  {
+   "id": "A9-179-05",
+   "kind": "voice",
+   "source": "A9-179",
+   "start": 13.76,
+   "end": 19.86,
+   "speaker": "防人操",
+   "jp": "あの……こないだ閉幕した……万博の最後に……。",
+   "en": "Um... the Expo... that closed the other day... When it ended..."
+  },
+  {
+   "id": "A9-179-06",
+   "kind": "voice",
+   "source": "A9-179",
+   "start": 20.68,
+   "end": 26.36,
+   "speaker": "防人操",
+   "jp": "記念のタイムカプセル……地面に埋めたの……ご存じですか？",
+   "en": "they buried a time capsule... in the ground... Did you know...?"
+  },
+  {
+   "id": "A9-179-07",
+   "kind": "voice",
+   "source": "A9-179",
+   "start": 26.6,
+   "end": 33.92,
+   "speaker": "浮矢瞬",
+   "jp": "タイムカプセル？　ああ、確か未来になったら地面から掘り起こすっていうやつか。",
+   "en": "A time capsule? Oh, yeah. The thing they'll dig up in the future, right?"
+  },
+  {
+   "id": "A9-179-08",
+   "kind": "voice",
+   "source": "A9-179",
+   "start": 34.8,
+   "end": 38.66,
+   "speaker": "防人操",
+   "jp": "あれ……最初のカプセル開くの……。",
+   "en": "Well... the first capsule..."
+  },
+  {
+   "id": "A9-179-09",
+   "kind": "voice",
+   "source": "A9-179",
+   "start": 39.5,
+   "end": 46.15,
+   "speaker": "防人操",
+   "jp": "今から……３０年後の……西暦……２０００年なんだそうです……。",
+   "en": "they say it will be opened... 30 years from now... in the year... 2000..."
+  },
+  {
+   "id": "A9-179-10",
+   "kind": "voice",
+   "source": "A9-179",
+   "start": 46.22,
+   "end": 51.08,
+   "speaker": "浮矢瞬",
+   "jp": "ふーん……ずいぶん先の話だな。",
+   "en": "Hmmm... That's a long way off."
+  },
+  {
+   "id": "A9-179-11",
+   "kind": "voice",
+   "source": "A9-179",
+   "start": 52.18,
+   "end": 58.92,
+   "speaker": "防人操",
+   "jp": "その頃……あたしたち……いったい……どうなってるんでしょうね……。",
+   "en": "When that time comes... what on earth... will have become of us...?"
+  },
+  {
+   "id": "A9-179-12",
+   "kind": "voice",
+   "source": "A9-179",
+   "start": 59.88,
+   "end": 62.84,
+   "speaker": "浮矢瞬",
+   "jp": "そうだな……きっと……。",
+   "en": "Let's see... I'm sure..."
+  },
+  {
+   "id": "A9-179-13",
+   "kind": "voice",
+   "source": "A9-179",
+   "start": 63.5,
+   "end": 65.02,
+   "speaker": "防人操",
+   "jp": "きっと……？",
+   "en": "You're sure...?"
+  },
+  {
+   "id": "A9-17A-01",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 0.5,
+   "end": 2.87,
+   "speaker": "朝霧麗子",
+   "jp": "隊長さん、ご存じですか？",
+   "en": "Captain-san, have you heaaard?"
+  },
+  {
+   "id": "A9-17A-02",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 2.94,
+   "end": 7.05,
+   "speaker": "浮矢瞬",
+   "jp": "あはは、もう隊長じゃないですからね。名前でいいですよ。",
+   "en": "Ha ha, I'm not your Captain anymore. Please, use my name."
+  },
+  {
+   "id": "A9-17A-03",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 7.12,
+   "end": 10.17,
+   "speaker": "朝霧麗子",
+   "jp": "あ、そういえばそうですよね。",
+   "en": "Oh myyy, that's right, isn't it?"
+  },
+  {
+   "id": "A9-17A-04",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 10.24,
+   "end": 15.03,
+   "speaker": "朝霧麗子",
+   "jp": "でも、隊長さんは私の中では永遠の隊長さんですから、",
+   "en": "But in my heart, you will be Captain-san foreverrr, so..."
+  },
+  {
+   "id": "A9-17A-05",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 15.1,
+   "end": 19.28,
+   "speaker": "朝霧麗子",
+   "jp": "今のままでもいいですか？",
+   "en": "may I go on calling you that?"
+  },
+  {
+   "id": "A9-17A-06",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 19.7,
+   "end": 21.8,
+   "speaker": "浮矢瞬",
+   "jp": "ええ、構いませんよ、麗子さん。",
+   "en": "That's fine with me, Reiko-san."
+  },
+  {
+   "id": "A9-17A-07",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 22.18,
+   "end": 24.03,
+   "speaker": "浮矢瞬",
+   "jp": "で、何の話でしたっけ？",
+   "en": "Now, what was it about?"
+  },
+  {
+   "id": "A9-17A-08",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 24.1,
+   "end": 26.13,
+   "speaker": "朝霧麗子",
+   "jp": "あ、そうです、そうです。",
+   "en": "Oh, yes, yesss, that's right."
+  },
+  {
+   "id": "A9-17A-09",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 26.2,
+   "end": 31.23,
+   "speaker": "朝霧麗子",
+   "jp": "この間、万博の最後の記念に、タイムカプセルを埋めたの、",
+   "en": "When the Expo ended the other day, they buried a time capsuuule."
+  },
+  {
+   "id": "A9-17A-10",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 31.3,
+   "end": 34.04,
+   "speaker": "朝霧麗子",
+   "jp": "隊長さんはご存じですか？",
+   "en": "Did you know about that, Captain-san?"
+  },
+  {
+   "id": "A9-17A-11",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 34.62,
+   "end": 38.43,
+   "speaker": "浮矢瞬",
+   "jp": "ああ、確か未来になったら地面から掘り起こすやつですよね。",
+   "en": "Oh, yes. The thing they'll dig up in the future, right?"
+  },
+  {
+   "id": "A9-17A-12",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 38.5,
+   "end": 41.02,
+   "speaker": "浮矢瞬",
+   "jp": "でも、それがどうかしたんですか？",
+   "en": "But what about it?"
+  },
+  {
+   "id": "A9-17A-13",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 41.2,
+   "end": 48.63,
+   "speaker": "朝霧麗子",
+   "jp": "いいえ、その、最初のカプセルを開くの、西暦２０００年のことらしいんですよ。",
+   "en": "Oh, nothing, only they say they'll open the first capsule in the year 2000."
+  },
+  {
+   "id": "A9-17A-14",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 48.7,
+   "end": 49.72,
+   "speaker": "浮矢瞬",
+   "jp": "へえ……。",
+   "en": "Really..."
+  },
+  {
+   "id": "A9-17A-15",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 50.1,
+   "end": 54.53,
+   "speaker": "朝霧麗子",
+   "jp": "でも、３０年も先の話だなんて、なんだか気が遠くなっちゃいますね。",
+   "en": "But 30 years from now! The very thought makes me feel faaaint."
+  },
+  {
+   "id": "A9-17A-16",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 54.6,
+   "end": 62.83,
+   "speaker": "朝霧麗子",
+   "jp": "それでですね、３０年後に私たちがどうなっているか、勝手にお話にしてみたんです。",
+   "en": "And sooo, I made up my own little story about what we'll be in 30 years."
+  },
+  {
+   "id": "A9-17A-17",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 62.9,
+   "end": 65.28,
+   "speaker": "浮矢瞬",
+   "jp": "どんなお話なんですか？",
+   "en": "What kind of story is it?"
+  },
+  {
+   "id": "A9-17A-18",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 65.6,
+   "end": 66.51,
+   "speaker": "朝霧麗子",
+   "jp": "聞いてくれますか？",
+   "en": "May I tell you?"
+  },
+  {
+   "id": "A9-17A-19",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 66.58,
+   "end": 68.73,
+   "speaker": "浮矢瞬",
+   "jp": "ええ、もちろんですよ。",
+   "en": "Yes, of course."
+  },
+  {
+   "id": "A9-17A-20",
+   "kind": "voice",
+   "source": "A9-17A",
+   "start": 68.8,
+   "end": 70.8,
+   "speaker": "朝霧麗子",
+   "jp": "それは……。",
+   "en": "Well, it goes..."
+  },
+  {
+   "id": "A9-17B-01",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 0.5,
+   "end": 2.34,
+   "speaker": "ジュン・サンダース",
+   "jp": "ねえ、あなた、知ってる？",
+   "en": "Tell me, have you heard?"
+  },
+  {
+   "id": "A9-17B-02",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 2.76,
+   "end": 4.63,
+   "speaker": "ジュン・サンダース",
+   "jp": "万博のタイムカプセルの話。",
+   "en": "About the Expo time capsule."
+  },
+  {
+   "id": "A9-17B-03",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 4.7,
+   "end": 8.16,
+   "speaker": "浮矢瞬",
+   "jp": "タイムカプセル？　何ですか？",
+   "en": "A time capsule? What's that?"
+  },
+  {
+   "id": "A9-17B-04",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 8.62,
+   "end": 11.43,
+   "speaker": "ジュン・サンダース",
+   "jp": "呆れた。相変わらず不勉強ね。",
+   "en": "You astound me. As uninformed as ever."
+  },
+  {
+   "id": "A9-17B-05",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 11.5,
+   "end": 19.22,
+   "speaker": "ジュン・サンダース",
+   "jp": "タイムカプセルっていうのは、記念品を地面に埋めて、何百年かしたらそれを開ける、",
+   "en": "They bury mementos in the ground, and open them a few hundred years later."
+  },
+  {
+   "id": "A9-17B-06",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 19.5,
+   "end": 21.8,
+   "speaker": "ジュン・サンダース",
+   "jp": "いわば未来への手紙よ。",
+   "en": "A letter to the future, so to speak."
+  },
+  {
+   "id": "A9-17B-07",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 22.26,
+   "end": 24.38,
+   "speaker": "浮矢瞬",
+   "jp": "でも、それがどうしたんですか？",
+   "en": "But what about it?"
+  },
+  {
+   "id": "A9-17B-08",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 25.38,
+   "end": 27.78,
+   "speaker": "ジュン・サンダース",
+   "jp": "万博の最後の記念に埋めたカプセル、",
+   "en": "The one buried to mark the Expo's end"
+  },
+  {
+   "id": "A9-17B-09",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 28.1,
+   "end": 31.23,
+   "speaker": "ジュン・サンダース",
+   "jp": "最初に開くのは今から３０年後。",
+   "en": "will first be opened 30 years from now."
+  },
+  {
+   "id": "A9-17B-10",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 31.3,
+   "end": 34.14,
+   "speaker": "ジュン・サンダース",
+   "jp": "西暦２０００年になるんだそうよ。",
+   "en": "That makes it the year 2000, they say."
+  },
+  {
+   "id": "A9-17B-11",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 34.4,
+   "end": 38.66,
+   "speaker": "浮矢瞬",
+   "jp": "３０年後か……。ずいぶん先ですね。",
+   "en": "In 30 years... That's a long way off."
+  },
+  {
+   "id": "A9-17B-12",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 39.2,
+   "end": 44.14,
+   "speaker": "ジュン・サンダース",
+   "jp": "その頃、私たちどうしてるかな、なんてことを考えていたのよ。",
+   "en": "I was just wondering what we'll be doing then, that's all."
+  },
+  {
+   "id": "A9-17B-13",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 44.7,
+   "end": 48.63,
+   "speaker": "浮矢瞬",
+   "jp": "そうですね……たぶん……。",
+   "en": "Let's see... Maybe..."
+  },
+  {
+   "id": "A9-17B-14",
+   "kind": "voice",
+   "source": "A9-17B",
+   "start": 48.7,
+   "end": 49.96,
+   "speaker": "ジュン・サンダース",
+   "jp": "たぶん？",
+   "en": "Maybe?"
+  },
+  {
+   "id": "A9-17C-01",
+   "kind": "voice",
+   "source": "A9-17C",
+   "start": 0.5,
+   "end": 2.79,
+   "speaker": "フェイ",
+   "jp": "タイチョさん、知ってるか？",
+   "en": "Cap'n-san, you know what?"
+  },
+  {
+   "id": "A9-17C-02",
+   "kind": "voice",
+   "source": "A9-17C",
+   "start": 2.86,
+   "end": 6.82,
+   "speaker": "浮矢瞬",
+   "jp": "こらこら、フェイ、違うだろ。お兄ちゃんと呼んでいいって、確か前に言ったじゃないか。",
+   "en": "Hey now, Fei. Didn't I say you can call me Big Brother?"
+  },
+  {
+   "id": "A9-17C-03",
+   "kind": "voice",
+   "source": "A9-17C",
+   "start": 7.94,
+   "end": 11.22,
+   "speaker": "フェイ",
+   "jp": "そうだったヨ。ふふっ、お兄ちゃん！",
+   "en": "Oh, that's right! Heehee, Big Brother!"
+  },
+  {
+   "id": "A9-17C-04",
+   "kind": "voice",
+   "source": "A9-17C",
+   "start": 11.32,
+   "end": 12.39,
+   "speaker": "浮矢瞬",
+   "jp": "で、どうしたんだい、フェイ。",
+   "en": "What is it, Fei?"
+  },
+  {
+   "id": "A9-17C-05",
+   "kind": "voice",
+   "source": "A9-17C",
+   "start": 12.46,
+   "end": 18.89,
+   "speaker": "フェイ",
+   "jp": "こないだ万博の最後に、ほら、タイムカプセルいうのを記念に埋めたの、知ってるか？",
+   "en": "When Expo ended the other day, they bury time capsule thing, you know it?"
+  },
+  {
+   "id": "A9-17C-06",
+   "kind": "voice",
+   "source": "A9-17C",
+   "start": 18.96,
+   "end": 25.6,
+   "speaker": "浮矢瞬",
+   "jp": "ああ、何百年かしたら掘り返して、中身を開けてみるっていう、未来への手紙とかいうやつだよな。",
+   "en": "Yeah, a letter to the future, to be dug up and opened in a few hundred years."
+  },
+  {
+   "id": "A9-17C-07",
+   "kind": "voice",
+   "source": "A9-17C",
+   "start": 25.72,
+   "end": 30.31,
+   "speaker": "フェイ",
+   "jp": "それネ、最初のカプセル開けるの、西暦２０００年のことらしいヨ。",
+   "en": "Well, they say they open first capsule in year 2000!"
+  },
+  {
+   "id": "A9-17C-08",
+   "kind": "voice",
+   "source": "A9-17C",
+   "start": 30.38,
+   "end": 34.11,
+   "speaker": "浮矢瞬",
+   "jp": "へえ、３０年も先の話なんだな。",
+   "en": "Wow, that's 30 years from now, huh?"
+  },
+  {
+   "id": "A9-17C-09",
+   "kind": "voice",
+   "source": "A9-17C",
+   "start": 34.18,
+   "end": 39.73,
+   "speaker": "フェイ",
+   "jp": "でもネ、３０年経ったら、フェイたちどんなことしてるかな？",
+   "en": "But when 30 years go by, what will we be doing, Fei wonders?"
+  },
+  {
+   "id": "A9-17C-10",
+   "kind": "voice",
+   "source": "A9-17C",
+   "start": 39.8,
+   "end": 42.03,
+   "speaker": "フェイ",
+   "jp": "お兄ちゃんは気になったりしない？",
+   "en": "Big Brother not curious about it?"
+  },
+  {
+   "id": "A9-17C-11",
+   "kind": "voice",
+   "source": "A9-17C",
+   "start": 42.1,
+   "end": 44.45,
+   "speaker": "浮矢瞬",
+   "jp": "そうだなぁ……たぶん……。",
+   "en": "Well, let's see... Maybe..."
+  },
+  {
+   "id": "A9-17C-12",
+   "kind": "voice",
+   "source": "A9-17C",
+   "start": 44.52,
+   "end": 47.4,
+   "speaker": "フェイ",
+   "jp": "なになになに？",
+   "en": "What, what, what, what?"
+  },
+  {
+   "id": "A9-17D-01",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 0.58,
+   "end": 3.17,
+   "speaker": "北条雪乃",
+   "jp": "昨日、テレビというものを見た。",
+   "en": "Yesterday I saw a thing called television."
+  },
+  {
+   "id": "A9-17D-02",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 3.24,
+   "end": 5.32,
+   "speaker": "浮矢瞬",
+   "jp": "え？　どんな番組を？",
+   "en": "Huh? What program?"
+  },
+  {
+   "id": "A9-17D-03",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 5.78,
+   "end": 8.48,
+   "speaker": "北条雪乃",
+   "jp": "万国博覧会の最後の記念に、",
+   "en": "To mark the end of the World Expo,"
+  },
+  {
+   "id": "A9-17D-04",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 8.82,
+   "end": 11.64,
+   "speaker": "北条雪乃",
+   "jp": "タイムカプセルという不思議なものを埋めていた。",
+   "en": "they buried a strange \"time capsule.\""
+  },
+  {
+   "id": "A9-17D-05",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 12.88,
+   "end": 13.92,
+   "speaker": "北条雪乃",
+   "jp": "あれは何？",
+   "en": "What is that?"
+  },
+  {
+   "id": "A9-17D-06",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 14.08,
+   "end": 16.92,
+   "speaker": "浮矢瞬",
+   "jp": "ああ、タイムカプセルのことか。",
+   "en": "Oh, you mean the time capsule."
+  },
+  {
+   "id": "A9-17D-07",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 17.14,
+   "end": 23.68,
+   "speaker": "浮矢瞬",
+   "jp": "中に記念品とか入れておいてさ、何百年後かに開ける、まあ、未来への手紙ってところかな。",
+   "en": "Mementos to be opened in a few hundred years. Kind of a letter to the future."
+  },
+  {
+   "id": "A9-17D-08",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 24.38,
+   "end": 31.22,
+   "speaker": "北条雪乃",
+   "jp": "そう……。何でも、それを最初に開けるのは３０年後のことらしい。",
+   "en": "I see... They say it will first be opened in 30 years."
+  },
+  {
+   "id": "A9-17D-09",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 32.1,
+   "end": 35.34,
+   "speaker": "北条雪乃",
+   "jp": "でも……それ、未来でも何でもないと思う。",
+   "en": "But... I do not think that is the future at all."
+  },
+  {
+   "id": "A9-17D-10",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 35.68,
+   "end": 39.14,
+   "speaker": "浮矢瞬",
+   "jp": "３０年後というと……西暦２０００年か。",
+   "en": "30 years from now... That's the year 2000, huh."
+  },
+  {
+   "id": "A9-17D-11",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 39.6,
+   "end": 43.9,
+   "speaker": "浮矢瞬",
+   "jp": "うーん、確かに雪乃ちゃんには、未来のことじゃないかもしれないね。",
+   "en": "Hmm, yeah. For you, Yukino-chan, maybe that isn't the future."
+  },
+  {
+   "id": "A9-17D-12",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 44.16,
+   "end": 49.8,
+   "speaker": "北条雪乃",
+   "jp": "でも……この１年は……ずいぶん長かった気がする。",
+   "en": "And yet... this one year... has felt very long."
+  },
+  {
+   "id": "A9-17D-13",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 51.3,
+   "end": 56.12,
+   "speaker": "北条雪乃",
+   "jp": "そう……あなたと出会ってから、凍りついていた時が、",
+   "en": "Yes... Ever since I met you, my frozen time"
+  },
+  {
+   "id": "A9-17D-14",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 56.32,
+   "end": 59.38,
+   "speaker": "北条雪乃",
+   "jp": "少しずつ動き出した……そんな気がする。",
+   "en": "has begun to stir, bit by bit... So I feel."
+  },
+  {
+   "id": "A9-17D-15",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 60.54,
+   "end": 61.54,
+   "speaker": "浮矢瞬",
+   "jp": "そっか。",
+   "en": "I see."
+  },
+  {
+   "id": "A9-17D-16",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 62.76,
+   "end": 66.68,
+   "speaker": "北条雪乃",
+   "jp": "……常世辺に　住むべきものを　剣大刀",
+   "en": "\"...In the ageless land[nl]he could have dwelt forever,"
+  },
+  {
+   "id": "A9-17D-17",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 67.4,
+   "end": 70.98,
+   "speaker": "北条雪乃",
+   "jp": "己が心から　鈍やこの君……。",
+   "en": "but his own heart undid him.[nl]How foolish, this man...\""
+  },
+  {
+   "id": "A9-17D-18",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 72.96,
+   "end": 75.74,
+   "speaker": "北条雪乃",
+   "jp": "私……これからどこへ行くんだろう。",
+   "en": "Where shall I go from here, I wonder."
+  },
+  {
+   "id": "A9-17D-19",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 76.7,
+   "end": 79.98,
+   "speaker": "北条雪乃",
+   "jp": "３０年の後、何をしているんだろう。",
+   "en": "When 30 years have passed, what shall I be doing?"
+  },
+  {
+   "id": "A9-17D-20",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 80.3,
+   "end": 83.74,
+   "speaker": "浮矢瞬",
+   "jp": "そうだな……きっと……。",
+   "en": "Let's see... I'm sure..."
+  },
+  {
+   "id": "A9-17D-21",
+   "kind": "voice",
+   "source": "A9-17D",
+   "start": 84.16,
+   "end": 85.16,
+   "speaker": "北条雪乃",
+   "jp": "きっと……。",
+   "en": "Surely..."
+  }
+ ]
+}

@@ -88,22 +88,27 @@ TITLES = {
             ("name", ("c", 127), 175, "GONZO")]),
     ],
     "MO01": [
-        (426, 443, 0, 0, "heal", (60, 176, 140, 48), [("hand", "c", 197, "Damn it!")]),
+        # the radio talk is in English: these are the words the soldiers say, not the Japanese subtitles
+        (426, 443, 0, 0, "heal", (60, 176, 140, 48), [("hand", "c", 197, "Shoot!")]),
         (447, 468, 0, 0, "heal", (40, 176, 170, 48), [("hand", "c", 197, "Yellow Cab 102!")]),
-        (469, 487, 0, 0, "heal", (40, 176, 176, 48), [("hand", "c", 197, "What's the holdup? Move it!")]),
+        (469, 487, 0, 0, "heal", (40, 176, 176, 48), [("hand", "c", 197, "Come on, hurry up!")]),
         (503, 532, 0, 0, "heal", (22, 170, 220, 54), [
             ("hand", 30, 178, "This is 102."),
-            ("hand", 40, 197, "We are en route to you, full speed.")]),
+            ("hand", 90, 197, "We're on our way.")]),
         (545, 574, 0, 0, "heal", (26, 176, 206, 48), [("hand", "c", 197, "Report the size of the enemy force.")]),
-        (584, 626, 0, 0, "heal", (26, 176, 206, 48), [("hand", "c", 197, "One man!! It's just one man!")]),
-        (637, 672, 0, 0, "heal", (24, 176, 212, 48), [("hand", "c", 197, "I can't hear you. Say again.")]),
-        (673, 685, 0, 0, "heal", (24, 176, 212, 48), [("hand", "c", 197, "Listen up, you bastard!")]),
+        (584, 626, 0, 0, "heal", (26, 176, 206, 48), [("hand", "c", 197, "The enemy is just one guy! Just one!")]),
+        (637, 672, 0, 0, "heal", (24, 176, 212, 48), [("hand", "c", 197, "What? I can't make that out. Repeat.")]),
+        (673, 685, 0, 0, "heal", (24, 176, 212, 48), [("hand", "c", 197, "Listen, man!")]),
         (686, 717, 0, 0, "heal", (22, 170, 220, 54), [
-            ("hand", 30, 178, "A kid in weird clothes."),
-            ("hand", 118, 197, "Just one of him!")]),
-        (999, 1036, 0, 0, "heal", (24, 176, 212, 48), [("hand", "c", 197, "Shadows! The shadows are attacking!")]),
-        (1037, 1073, 0, 0, "heal", (24, 176, 212, 48), [("hand", "c", 197, "What's wrong? What happened?")]),
-        (1982, 2022, 0, 0, "heal", (22, 176, 212, 48), [("hand", "c", 197, "Good God. What the hell is this?")]),
+            ("hand", 30, 178, "The enemy is just"),
+            ("hand", 60, 197, "one goofy-looking kid!")]),
+        (999, 1036, 0, 0, "heal", (24, 176, 212, 48), [("hand", "c", 197, "Oh no! The shadows are attacking us!")]),
+        (1037, 1073, 0, 0, "heal", (24, 170, 212, 54), [
+            ("hand", 30, 178, "What's going on?"),
+            ("hand", 80, 197, "What the heck's going on?")]),
+        (1982, 2022, 0, 0, "heal", (22, 170, 220, 54), [
+            ("hand", 30, 178, "We're going down for a closer look."),
+            ("hand", 150, 197, "What the...?")]),
         (2166, 2197, 4, 4, "black", (60, 90, 136, 60), [("serif", "c", 104, "Around that same time...")]),
         (2207, 2238, 4, 4, "black", (60, 90, 136, 60), [("large", "c", 104, "in Japan...")]),
         (2793, 2882, 14, 14, "heal", (90, 40, 60, 126), [("serif", "c", 92, "March 12, 1969")]),

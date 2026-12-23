@@ -95,7 +95,7 @@
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "あ、うちのクラスの仲良しグループが、[nl]今度、国立博物館に展示される、[nl]月の石を見に行くことになったんです。",
-  "en": "Oh, a group of friends in my class are going to see the moon rock when it's shown at the National Museum."
+  "en": "Oh, a group of friends in my class are going to see the moon rock when it's shown at the National Science Museum."
  },
  {
   "id": "111082D",
@@ -1258,7 +1258,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あはは……。",
-  "en": "Ahaha..."
+  "en": "Ha ha..."
  },
  {
   "id": "1112AE1",
@@ -2125,7 +2125,7 @@
   "kind": "message",
   "speaker": "司令",
   "jp": "それは、上野の国立科学博物館で、[nl]今月末から、[nl]広く一般に公開される予定の……。",
-  "en": "It is an object at the National Science Museum in Ueno, due to go on public display from the end of this month..."
+  "en": "It is something due to go on public display at the National Science Museum in Ueno from the end of this month..."
  },
  {
   "id": "111485A",

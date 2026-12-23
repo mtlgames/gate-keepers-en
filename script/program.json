@@ -2832,7 +2832,7 @@
   "id": "80015B80",
   "kind": "name entry prompt",
   "jp": "姓の欄が未登録です",
-  "en": "No family name set.",
+  "en": "No last name set.",
   "ptr": [],
   "code": [
    "8006E3EC:8006E3F0"
@@ -2842,7 +2842,7 @@
   "id": "80015B98",
   "kind": "name entry prompt",
   "jp": "名の欄が未登録です",
-  "en": "No given name set.",
+  "en": "No first name set.",
   "ptr": [],
   "code": [
    "8006E424:8006E428"

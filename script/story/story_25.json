@@ -25,7 +25,7 @@
   "kind": "message",
   "speaker": "悪魔伯爵",
   "jp": "開祖の作りし……月に封印された……、[nl]結晶光子細胞を触媒として……、[nl]暗黒の塔は……ついに動き出した……。",
-  "en": "With the crystal photon cells our founder made... and sealed in the moon... the Dark Tower... moves at last..."
+  "en": "Crystal photon cells... our founder's work, sealed in the moon... were the catalyst... Now the Dark Tower... moves at last..."
  },
  {
   "id": "1180192",
@@ -298,7 +298,7 @@
   "kind": "message",
   "speaker": "秘書",
   "jp": "極東支部は、地上の盾神高校もろとも、[nl]インベーダー空爆部隊の猛攻を受け、[nl]つい８時間ほど前、機能を停止しました。",
-  "en": "Invader bombers struck with all their might. The Far East Branch and Tategami High above it went dead 8 hours ago."
+  "en": "Invader bombers struck with all their might. Tategami High and the Far East Branch below it fell about 8 hours ago."
  },
  {
   "id": "1181B28",
@@ -389,7 +389,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "どうした、メガネ！？",
-  "en": "What's up, Specs!?"
+  "en": "What is it, Specs!?"
  },
  {
   "id": "1181D87",
@@ -403,7 +403,7 @@
   "kind": "message",
   "speaker": "メガネ",
   "jp": "数時間ほど前、神奈川県・北西部に、[nl]全高７０メートルのロボット兵器が出現！[nl]都心に向かって移動中だそうです！",
-  "en": "A few hours ago, a robot weapon 70 meters tall popped up in northwest Kanagawa! They say it's headin' for central Tokyo!"
+  "en": "A few hours ago, a robot weapon 70 meters tall appeared in northwest Kanagawa! They say it's headin' for central Tokyo!"
  },
  {
   "id": "1181E37",

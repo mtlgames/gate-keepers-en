@@ -39,14 +39,14 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "友達だなんて……ウソなんです……。[nl]向こうは私のことなんて……、[nl]きっと……覚えていませんから……。",
-  "en": "Calling him a friend... was a lie... I'm sure he... doesn't even... remember me..."
+  "en": "Saying we were friends... was a lie... I'm sure I'm... not even... remembered..."
  },
  {
   "id": "10D01A1",
   "kind": "message",
   "speaker": "防人操",
   "jp": "彼とは同じクラスだっただけで……。[nl]ほとんど……口もきいたことなかった。[nl]だから友達なんて……ウソなんです……。",
-  "en": "We were only... in the same class... We hardly... ever spoke. So \"friend\"... was just a lie..."
+  "en": "He and I were only... in the same class... We hardly... ever spoke. So \"friend\"... was just a lie..."
  },
  {
   "id": "10D0217",
@@ -88,7 +88,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そんな悲しいこと言うなよ、操ちゃん。",
-  "en": "Don't say such sad things, Misao-chan."
+  "en": "C'mon, Misao-chan, don't say sad stuff like that."
  },
  {
   "id": "10D0389",

@@ -43,7 +43,7 @@ Order of play: battles 0-5 lead to story b + 1; most stories end on the save scr
 ## Story mode
 - Script pointer at work+0x128, program counter (absolute pointer) at +0x12C, current opcode at +0x9BD4. While a `B1` or `B4` box is open the counter already stands on the next command, so writing it there moves the script anywhere, once a button closes the box.
 - **The choice box is drawn by `B4` but opened by the `86` behind it.** A `B4` without its `86` never shows.
-- **The eight partner endings are voice only** (`A9` 0x176-0x17D over a sunset, no text): they need subtitles or stay unreadable in English. Other `A9` lines come with a message.
+- **The eight partner endings are voice only** (`A9` 0x176-0x17D over a sunset, no text): their English is in `voice/lines.json`, to be drawn while the clip plays. Other `A9` lines come with a message ([voice.md](voice.md)).
 - Movies: `9D n`. Which script plays which number: the `movie_NN` scenes in `warp.lua`; 17-24 are the partner endings, chosen at 0xA5F of file 28 by the same flags as the epilogue.
 - Ending: script file 28 at 0xAB8 is the narration; `BC` at 0xC0A picks the partner by flags 0x145-0x14C, else the group ending; 0xC8B is the staff roll (`C2`), which runs about 25,000 frames and ends on the save screen.
 

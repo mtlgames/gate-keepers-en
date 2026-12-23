@@ -184,6 +184,6 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 
 ## Decisions from earlier batches
 - 新幹線 -> Shinkansen, or bullet train where the words explain it; ひかり号 -> the Hikari.
-- Running phrases, always the same: 了解、イージス！ -> "Roger, A.E.G.I.S.!"; 地球防衛開始！ -> "Commence Earth defense!"; 必ず、これに勝て！ -> "You must win this!"; ゲート……オープン！ -> "Gate... Open!"; Kageyama's 『X』のゲートを開く者よ -> "Farewell, you who open the Gate of X!"
+- Running phrases, always the same: 了解、イージス！ -> "Roger, A.E.G.I.S.!"; 地球防衛開始！ -> "Commence Earth defense!" (only the battle banner says "EARTH DEFENSE START!!": the game joins one 地球防衛 picture to 開始, 完了, 失敗 or 続行); 必ず、これに勝て！ -> "You must win this!"; ゲート……オープン！ -> "Gate... Open!"; Kageyama's 『X』のゲートを開く者よ -> "Farewell, you who open the Gate of X!"
 - キビシー！ -> "Yeesh, harsh!"; バッハハーイ -> "Bye-byeee!"; シェー！ -> "Sheeeh!"; エッチ、スケッチ、ワンタッチ -> "Pervert! Creep! Peeping Pete!"; モーレツ -> "super-duper", "like mad".
 - 本作戦の目的は「...」です。頑張ってください。 -> `Mission objective: "...!" Good luck out there.`

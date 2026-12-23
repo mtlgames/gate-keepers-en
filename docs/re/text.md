@@ -55,4 +55,4 @@
 - `story_insert`, `battle_insert` and `option_insert` put texts back; `story_insert` writes every jump address again. The program has no insert yet (phase 5).
 
 ## Voice
-**guess** (from the numbers rising line by line): `A9` in a story script plays voice clip n from `XA.XA`. The movies have sound but no Japanese subtitles, except MO01 (graphics-text.tsv); the spoken ones are due English subtitles.
+What is only spoken (movies, partner endings) is in `voice/lines.json`: [voice.md](voice.md).

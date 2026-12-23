@@ -1,13 +1,8 @@
 """Name tags and the surnames on gym shirts: conversation art (31, copies in 26) and event pictures (32).
 
 Only the surname changes; the class lines ("2-A") are Latin already. A surname that does not fit a tag of 5-6 px
-Japanese letters, unreadable in the original at 1x, is left as it is:
-  31/2, 31/28 生沢 and 31/8, 31/30 朝霧 (IKUSAWA, ASAGIRI are wider than the tag); 31/10, 31/31 (Thunders), 31/11, 31/32
-  (Feng), 31/15, 31/33 (Allumage): tag too narrow for the name; 31/13 (Hojo): hair covers the tag; 31/24: no readable
-  name. 31/1 (torn jacket) and 31/6 (book in front) show no tag.
-  32/12, 32/15, 32/17, 32/18, 32/25, 32/33, 32/46, 32/47 and the small tags of 32/2: marks of a few pixels, unreadable at
-  1x, covered or too narrow for a surname.
-  26/0, 26/2, 26/3, 26/4, 26/6, 26/7 copy tags kept above; 26/1 is written by the build from 31/5.
+Japanese letters, unreadable in the original at 1x, is left as it is: KEPT_FILES, and the small tags of 32/2.
+26/1 is written by the build from 31/5.
 """
 import numpy as np
 from PIL import Image, ImageFilter
@@ -15,6 +10,16 @@ from PIL import Image, ImageFilter
 import gfx
 
 ROWS = ["event-name-tags", "art-name-tags", "option-name-tags"]
+NARROW = "the tag is too narrow for the English surname; unreadable in the original at 1x"
+SPECKS = "marks of a few pixels: unreadable at 1x, covered or too narrow for a surname"
+COPY = "packed copy of a tag kept in group 31"
+KEPT_FILES = {  # tools/gfx.py fails on any other file of these rows that is not redrawn
+    (31, 1): "the torn jacket shows no tag", (31, 6): "the book in front hides the tag",
+    (31, 13): "hair covers the tag", (31, 24): "no readable name",
+    **{(31, i): NARROW for i in (2, 8, 10, 11, 15, 28, 30, 31, 32, 33)},
+    **{(32, i): SPECKS for i in (12, 15, 17, 18, 25, 33, 46, 47)},
+    **{(26, i): COPY for i in (0, 2, 3, 4, 6, 7)},
+}
 
 TINY = {
     "A": "010101111101101", "E": "111100110100111", "I": "11111", "K": "101101110101101",

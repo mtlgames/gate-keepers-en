@@ -32,7 +32,7 @@
   "kind": "message",
   "speaker": "ジュン",
   "jp": "フッ、前よりは、ましな戦いが、[nl]出来るようになって来たわね。",
-  "en": "Hmph. You are starting to put up a better fight than before."
+  "en": "Hmph. At least your fighting is less dreadful than it was before."
  },
  {
   "id": "10701AB",
@@ -590,14 +590,14 @@
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "私の知らないうちに、[family]君、[nl]ずいぶん、たくましくなったのね。",
-  "en": "You've gotten so strong, [family]-kun, and I never even noticed."
+  "en": "You've gotten so strong, [family]-kun. And all while I wasn't looking."
  },
  {
   "id": "10714DF",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "知らないうちにって、出会ってから、[nl]まだ四か月しか経ってないぜ。[nl]ちょっとオーバーなんじゃないか？",
-  "en": "Never noticed? It's only been four months since we met. Aren't you laying it on a little thick?"
+  "en": "While you weren't looking? It's only been four months since we met. Aren't you laying it on a little thick?"
  },
  {
   "id": "1071549",
@@ -716,7 +716,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "え？　でもインベーダーの秘密って、[nl]奴らの正体や具体的な目的って、[nl]イージスの諜報部も掴んでないんじゃ？",
-  "en": "Huh? But not even A.E.G.I.S. intelligence knows what the Invaders really are or what they're after, right?"
+  "en": "Huh? But not even A.E.G.I.S. Intelligence knows what the Invaders really are or what they're after, right?"
  },
  {
   "id": "10718E0",
@@ -805,7 +805,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "国家権力の横暴。思想の弾圧。[nl]時として、それは個人レベルから始まる。[nl]本人たちが、それと気付かないうちに。",
-  "en": "The tyranny of state power. The suppression of thought. Sometimes it starts with individuals, before they even notice."
+  "en": "The tyranny of state power. The suppression of thought. At times it begins with individuals, who never even notice it."
  },
  {
   "id": "1071AA5",

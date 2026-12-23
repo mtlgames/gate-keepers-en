@@ -39,10 +39,10 @@ def fixes(names, skip):
         rows = {}
         for line in report.read_text(encoding="utf-8").splitlines():
             line = re.sub(r"^[-*] ", "", line)
-            m = (re.match(r"[`*]*([0-9A-F]{6,9})\b.*[Ss]uggested(?: EN)?:? ?(.*)$", line)
-                 or re.match(r"[`*]*([0-9A-F]{6,9})\b.* - \"(.*)\"$", line))
+            m = (re.match(r"[`*]*([0-9A-F]{6,9}|(?:MO|A9-)[0-9A-F]+-\d+)\b.*[Ss]uggested(?: EN)?:? ?(.*)$", line)
+                 or re.match(r"[`*]*([0-9A-F]{6,9}|(?:MO|A9-)[0-9A-F]+-\d+)\b.* - \"(.*)\"$", line))
             if not m:
-                if re.match(r"[`*]*[0-9A-F]{6,9}\b", line):
+                if re.match(r"[`*]*(?:[0-9A-F]{6,9}|(?:MO|A9-)[0-9A-F]+-\d+)\b", line):
                     print("no suggestion read:", line[:150])
                 continue
             i, text = m[1], re.sub(r" \((?:keep|with) [^)]*\)$", "", m[2].strip()).strip("`").strip()

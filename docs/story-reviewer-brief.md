@@ -13,6 +13,9 @@ it, judging what the reviewers of single batches can't see. Read-only: no edits,
 - Story files hold optional visits to all the girls and alternative versions of a scene one after the other. Don't read them as one sequence.
 - The speaker column can be wrong in branch scenes; report only where the English follows the wrong speaker.
 - A box holds about 115-125 letters.
+- Ids like `MO17-03` and `A9-176-05` are only spoken (movies, partner endings) and shown as subtitles: two short lines, about 16 letters a
+  second, one sentence often cut over several. The eight ending movies (MO24-MO31) and the eight ending talks (A9-176 to A9-17D) are
+  versions of one scene, one for each girl; the player sees one. Their Japanese was transcribed by ear: report a line that can't be right.
 
 ## Judge, across the whole chapter
 - Continuity: each line follows from the one before; setups, callbacks and references back are kept; who knows what stays coherent; nothing

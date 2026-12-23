@@ -16,6 +16,7 @@ import hashlib
 import importlib.util
 import os
 import random
+import re
 import struct
 import subprocess
 import sys
@@ -400,6 +401,27 @@ def survey():
         return list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
 
 
+def files_of(row):
+    """{(group, index)} of a survey row ("31/0-11,13"); empty for movies."""
+    out, group = set(), None
+    for part in row["files"].split(","):
+        m = re.fullmatch(r"\s*(?:(\d+)/)?(\d+)(?:-(\d+))?\s*", part)
+        if not m:
+            continue
+        group = int(m[1]) if m[1] else group
+        out |= {(group, i) for i in range(int(m[2]), int(m[3] or m[2]) + 1)}
+    return out
+
+
+def untouched(pics, rows, kept_rows, kept_files):
+    """Files of the survey that are neither redrawn, a copy of a redrawn one, nor kept with a reason; and stale reasons."""
+    drawn = {(g, i) for (g, i, _), p in pics.items() if (p.px != p.jp).any()}
+    drawn |= {t for f in drawn for t in twins(*f)}
+    bad = [f"{r['id']}: {g}/{i} is neither redrawn nor in KEPT_FILES" for r in rows
+           if r["kind"] not in KEPT and r["id"] not in kept_rows for g, i in sorted(files_of(r) - drawn - set(kept_files))]
+    return bad + [f"{g}/{i}: in KEPT_FILES but redrawn" for g, i in sorted(set(kept_files) & drawn)]
+
+
 def side_by_side(p, clut, crop=None, zoom=3):
     out = [p.rgb(clut, px) for px in (p.jp, p.px)]
     if crop:
@@ -443,7 +465,10 @@ def main():
     bad += [f"{r['id']} ({r['files']}): not redrawn: {r['japanese'][:60]}" for r in rows
             if r["kind"] not in KEPT and r["id"] not in done | kept]
     bad += [f"{g}/{i}: opened but not changed" for (g, i, _), p in pics.items() if (p.px == p.jp).all()]
-    print(f"{len(pics)} images redrawn, {len(done)} rows of the survey, {len(kept)} kept with a reason")
+    kept_files = {f: why for m in groups().values() for f, why in getattr(m, "KEPT_FILES", {}).items()}
+    bad += untouched(pics, rows, kept, kept_files)
+    print(f"{len(pics)} images redrawn, {len(done)} rows of the survey; kept with a reason: {len(kept)} rows, "
+          f"{len(kept_files)} files of redrawn rows")
     print("\n".join(bad) or "gfx: ok")
     return 1 if bad else 0
 

@@ -37,6 +37,7 @@ from pathlib import Path
 
 import entext
 import insert
+import subs
 
 ROOT = Path(__file__).resolve().parents[1]
 TL = ROOT / "work/tl"
@@ -72,7 +73,7 @@ def docs():
     """(path, doc, entries) per script file (JSON list / {"entries": [...]}, or CSV/TSV with COLUMNS);
     entries hold id, jp, en, and optionally speaker, box, max, dup."""
     loaded = []
-    for path in sorted((p for ext in ("json", "csv", "tsv") for p in SCRIPT.rglob(f"*.{ext}")), key=order):
+    for path in [*sorted((p for ext in ("json", "csv", "tsv") for p in SCRIPT.rglob(f"*.{ext}")), key=order), subs.FILE]:
         if path.suffix == ".json":
             doc = json.loads(path.read_text(encoding="utf-8"))
             if isinstance(doc, dict) and ENTRIES not in doc:  # a config beside the script (yggdra's windows.json)
@@ -181,6 +182,8 @@ def limit_label(entry):
     """Letters that fit, a soft target (5.4 pixels a letter and some space left at the line ends); check is exact."""
     if entry["kind"] == insert.TITLE:
         return str(insert.limit(entry))
+    if entry["kind"] == subs.KIND:  # two lines, and time to read them
+        return str(int(min(subs.WIDTH * subs.LINES / 5.4 * 0.93, 16 * (entry["end"] - entry["start"]))))
     return str(int(insert.limit(entry) / 5.4 * PROSE.get(entry["kind"], 1) * (0.93 if entry["kind"] in PROSE else 1)))
 
 
@@ -196,7 +199,7 @@ def width(line, entry):
 
 def width_problems(entry, en):
     """Over the box's real limit; add lines per page here when boxes have a page limit."""
-    return [x] if (x := insert.problem(entry, en)) else []
+    return [x] if (x := (subs if entry["kind"] == subs.KIND else insert).problem(entry, en)) else []
 
 
 def story(synopsis):
@@ -210,8 +213,20 @@ def story(synopsis):
             for g in line.split(":", 1)[1].split():
                 for path in sorted(SCRIPT.glob(g)):
                     doc = json.loads(path.read_text(encoding="utf-8"))
-                    out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
+                    out[-1][1].extend(with_voice(path.stem, doc[ENTRIES] if isinstance(doc, dict) else doc))
     return [c for c in out if c[1]]
+
+
+def with_voice(name, entries):
+    """The spoken lines of movies and clips put where the script `name` plays them (voice/lines.json)."""
+    doc = subs.load()
+    here = {}
+    for source, s in doc["sources"].items():
+        if s.get("script") == name:
+            here.setdefault(s["after"], []).extend(e for e in doc["entries"] if e["source"] == source)
+    if lost := set(here) - {"", *(e["id"] for e in entries)}:
+        raise ValueError(f"voice/lines.json: {name} has no text {sorted(lost)}")
+    return here.get("", []) + [x for e in entries for x in (e, *here.get(e["id"], []))]
 
 
 def encodable(char):
@@ -526,7 +541,7 @@ def pairs(names, out, lang2=None):
         entries_by_key.update((k, e.get("en", "")) for k, e in zip(keys, entries))
         show = sorted({j for n, k in enumerate(keys) if k in want for j in range(max(0, n - 2), min(len(keys), n + 3))})
         if show:
-            text.append(f"## {path.relative_to(SCRIPT).as_posix()}")
+            text.append(f"## {path.relative_to(ROOT).as_posix()}")
         for j, n in enumerate(show):
             if j and n != show[j - 1] + 1:
                 text.append("   ...")

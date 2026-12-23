@@ -255,7 +255,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ふーん、フェイって１２歳だったんだ。[nl]背も、ずいぶんちっこかったし、[nl]たしかに、よくよく考えてみれば……。",
-  "en": "Huh, so Fei's 12. She was awful tiny, and now that I really think about it..."
+  "en": "Huh, so Fei's 12. She is awful tiny, and now that I really think about it..."
  },
  {
   "id": "10509E9",
@@ -805,7 +805,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "まぁね。",
-  "en": "I guess so."
+  "en": "Heh, well, y'know."
  },
  {
   "id": "1051BBF",
@@ -1034,7 +1034,7 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "いえ……あの映画……私は好きです……。[nl]今はまだ……誰も評価してませんけど。[nl]きっと……いつか理解される日が……。",
-  "en": "No... I... like that film... Nobody appreciates it... yet. But someday... I'm sure they'll understand it..."
+  "en": "Never mind... I... like that film... Nobody appreciates it... yet. But someday... I'm sure they'll understand it..."
  },
  {
   "id": "1052471",
@@ -1216,7 +1216,7 @@
   "kind": "message",
   "speaker": "秘書",
   "jp": "えっとですね、その点は大丈夫です。[nl]メディカルセンターの検査でも、[nl]特に、異常はありませんでしたから。",
-  "en": "Umm, let's see, she's fine there! The medical center checked her, too, and found nothing wrong at all."
+  "en": "Umm, let's see, no need to worry about that! The medical center checked her, too, and found nothing wrong at all."
  },
  {
   "id": "1052AA2",

@@ -36,3 +36,7 @@ One line each: the skill file it belongs in, then the fact.
 - graphics.md §Movies: a "clean" version of a movie (opening without credits) can differ in brightness and in whole shots: take only the letters' pixels from it and shift the colours, never a rectangle.
 - platform-ps1.md: before putting a jump over an instruction, check whether the next one is a branch target: its delay slot then runs in both paths, so the word there must stay.
 - emulator-qa.md §Debug tool: a name-entry screen needs a scene that types a name: confirming the default name skips the game's store routine, and a wrong offset there stored garbage while every other scene passed.
+- pipeline.md §Recon: the phase-1 survey should list what is only SPOKEN (movies, voice clips a script plays with no message behind them) next to the drawn text; noted only in prose, it escaped every check until a review of phase 6.
+- translation.md §Voiced FMV: Whisper on the raw movie audio lost or invented half of the lines under music; HTDemucs vocals first, then a second recogniser (litagin/anime-whisper) on the same stretches, settled nearly all. A long initial_prompt of names comes back as text in noisy windows: run those without one.
+- translation.md §Voiced FMV: check every proper name of the transcript against the script (the school's name came out with the wrong characters).
+- pipeline.md §Checks: qa_gate.py hashes exported chapter files; export them afresh and compare before trusting its exit code.
