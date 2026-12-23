@@ -4,7 +4,7 @@ import random
 import gfx
 import numpy as np
 
-ROWS = ["title-logo", "battle-ui", "name-entry-ui", "adjust-screen", "disclaimer", "end-card"]
+ROWS = ["title-logo", "battle-ui", "name-entry-ui", "adjust-screen", "disclaimer", "end-card", "school-ui"]
 
 
 def grow(m, left=1, right=1, up=1, down=1):
@@ -129,6 +129,7 @@ def draw(open_):
     names(open_(0, 8))
     adjust(open_(0, 13))
     disclaimer(open_(0, 19))
+    open_(30, 2).fill((90, 106, 97, 12), 0)          # 昭和 年 月 日: a leftover, the date is text (asm/text.asm, story_date)
     p = open_(34, 4)
     p.fill((0, 0, 60, 120), 15)
     for y, text in ((16, "The"), (62, "End")):

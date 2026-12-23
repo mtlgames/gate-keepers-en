@@ -16,7 +16,10 @@ import hashlib
 import importlib.util
 import os
 import random
+import struct
+import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -69,7 +72,7 @@ class Pic:
         self.data_at = end - len(px)
         while bytes(self.file[self.data_at:self.data_at + len(px)]) != px:  # the block may end in filling
             self.data_at -= 1
-        raw = np.frombuffer(px, np.uint8)
+        raw = np.frombuffer(px, "<u2" if self.mode == 2 else np.uint8)  # mode 2: colours themselves, see word()
         if self.mode == 0:
             raw = np.stack((raw & 15, raw >> 4), 1).ravel()
         self.px = raw[:self.w * self.h].reshape(self.h, self.w).copy()
@@ -86,6 +89,9 @@ class Pic:
         return bytes(out)
 
     def rgb(self, clut=0, px=None):
+        if self.mode == 2:
+            a = self.px if px is None else px
+            return np.stack([(a >> s & 31) << 3 for s in (0, 5, 10)], 2).astype(np.uint8)
         pal = np.array([tim.rgb(c) for c in self.cluts[clut]] + [(255, 0, 255)] * 256, np.uint8)
         return pal[self.px if px is None else px]
 
@@ -165,10 +171,64 @@ class Pic:
     def paint(self, image, x, y, clut=0, allowed=None):
         """An RGB picture, each pixel in the nearest colour of a palette (of the indices `allowed`)."""
         a = np.asarray(image.convert("RGB")).astype(int)
+        if self.mode == 2:
+            self.px[y:y + a.shape[0], x:x + a.shape[1]] = word(a)
+            return
         pick = list(allowed) if allowed is not None else list(range(len(self.cluts[clut])))
         pal = np.array([tim.rgb(self.cluts[clut][k]) for k in pick], int)
         near = ((a[:, :, None] - pal) ** 2).sum(3).argmin(2)
         self.px[y:y + a.shape[0], x:x + a.shape[1]] = np.array(pick)[near]
+
+    def blend(self, grey, x, y, colour, clut=0, allowed=None, strength=1.0):
+        """Smooth letters (letters(..., smooth=True), 0-255) mixed with the picture under them; colour = (r, g, b)."""
+        h, w = grey.shape
+        x0, y0 = max(0, -x), max(0, -y)
+        grey = grey[y0:y0 + max(0, self.h - y - y0), x0:x0 + max(0, self.w - x - x0)]
+        x, y, (h, w) = x + x0, y + y0, grey.shape
+        old = self.rgb(clut)[y:y + h, x:x + w].astype(float)
+        part = self.px[y:y + h, x:x + w].copy()
+        a = (grey / 255 * strength)[:, :, None]
+        self.paint(Image.fromarray((old * (1 - a) + np.array(colour, float) * a).round().astype(np.uint8)), x, y, clut, allowed)
+        self.px[y:y + h, x:x + w][grey < 8] = part[grey < 8]
+
+    def heal(self, box, ink=None, clut=0, allowed=None, grow=1, grain=0.0, seed=1):
+        """Take writing off a picture: the pixels of a box (all, or those where ink(rgb array) is true, `grow` pixels wider)
+        are filled from what lies round them. grain = strength of the noise laid over the fill (0-8)."""
+        x, y, w, h = box
+        pad = 3
+        x0, y0, x1, y1 = max(0, x - pad), max(0, y - pad), min(self.w, x + w + pad), min(self.h, y + h + pad)
+        a = self.rgb(clut)[y0:y1, x0:x1].astype(float)
+        bad = np.zeros(a.shape[:2], bool)
+        inner = bad[y - y0:y - y0 + h, x - x0:x - x0 + w]
+        inner[:] = True if ink is None else ink(self.rgb(clut)[y:y + h, x:x + w].astype(int))
+        for _ in range(grow if ink is not None else 0):
+            wide = np.pad(inner, 1)
+            inner |= wide[:-2, 1:-1] | wide[2:, 1:-1] | wide[1:-1, :-2] | wide[1:-1, 2:]
+        if not bad.any() or bad.all():
+            return
+        known = ~bad                                     # first guess: grow the known pixels inwards, then smooth
+        while not known.all():
+            v = np.pad(np.where(known[:, :, None], a, 0), ((1, 1), (1, 1), (0, 0)))
+            n = np.pad(known.astype(float), 1)
+            total = v[:-2, 1:-1] + v[2:, 1:-1] + v[1:-1, :-2] + v[1:-1, 2:]
+            count = n[:-2, 1:-1] + n[2:, 1:-1] + n[1:-1, :-2] + n[1:-1, 2:]
+            new = ~known & (count > 0)
+            a[new] = total[new] / count[new][:, None]
+            known |= new
+        for _ in range(200):
+            v = np.pad(a, ((1, 1), (1, 1), (0, 0)), mode="edge")
+            a[bad] = ((v[:-2, 1:-1] + v[2:, 1:-1] + v[1:-1, :-2] + v[1:-1, 2:]) / 4)[bad]
+        if grain:
+            a[bad] += np.random.default_rng(seed).normal(0, grain, (int(bad.sum()), 1))
+        part = self.px[y0:y1, x0:x1].copy()
+        self.paint(Image.fromarray(a.clip(0, 255).round().astype(np.uint8)), x0, y0, clut, allowed)
+        self.px[y0:y1, x0:x1][~bad] = part[~bad]
+
+
+def word(colour):
+    """(r, g, b) or an array of them -> the colour word of a 16-bit image (event pictures, backgrounds)."""
+    c = (np.asarray(colour).astype(int) + 4).clip(0, 255) >> 3
+    return (0x8000 | c[..., 0] | c[..., 1] << 5 | c[..., 2] << 10).astype(np.uint16)
 
 
 class Canvas(Pic):
@@ -219,6 +279,34 @@ def shelves(widths, rooms):
 def poke(program, address, data):
     """Bytes into the program (a bytearray) at a RAM address."""
     program[arc.off(address):arc.off(address) + len(data)] = bytes(data)
+
+
+def replace(program, address, old, new):
+    """New instruction words at an address; stops when the old ones aren't there."""
+    if struct.unpack_from(f"<{len(old)}I", program, arc.off(address)) != tuple(old):
+        raise ValueError(f"{address:08X}: not the instructions expected")
+    poke(program, address, struct.pack(f"<{len(new)}I", *new))
+
+
+def jump(address):
+    """The instruction j address."""
+    return 0x08000000 | (address & 0x0FFFFFFF) >> 2
+
+
+def assemble(source, numbers=None, files=None):
+    """asm/<source> through armips -> the bytes of the file it creates as BLOB. files = {name: bytes} for .incbin."""
+    with tempfile.TemporaryDirectory() as tmp:
+        blob, args = Path(tmp) / "blob", []
+        for name, value in (numbers or {}).items():
+            args += ["-equ", name, hex(value)]
+        for name, data in (files or {}).items():
+            (Path(tmp) / name).write_bytes(data)
+            args += ["-strequ", name, (Path(tmp) / name).as_posix()]
+        r = subprocess.run([str(ROOT / "tools/armips/armips.exe"), str(ROOT / "asm" / source), "-erroronwarning", "-strequ", "BLOB",
+                            blob.as_posix(), *args], capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if r.returncode:
+            raise RuntimeError("armips: " + (r.stdout + r.stderr).strip())
+        return blob.read_bytes()
 
 
 def bold(m):
@@ -281,6 +369,13 @@ def draw(only=None):
     return pics
 
 
+def twins(g, i):
+    """Option mode's packed copies of an image: the album (24) of the event pictures (32), and 26 of character art (31)."""
+    if g == 32:
+        return [(24, i)]
+    return [(26, k) for k, n in enumerate((2, 5, 6, 8)) if (g, n) == (31, i)]
+
+
 def edits(program=None):
     """{(group, index): file}. Groups with a patch(program) change tables of the program that go with their images."""
     out = {}
@@ -288,7 +383,13 @@ def edits(program=None):
         if (g, i) in out:
             raise ValueError(f"{g}/{i}: two images of one file were redrawn")
         out[g, i] = p.bytes()
+        for twin in twins(g, i):
+            q = Pic(*twin)
+            q.px = p.px
+            out[twin] = q.bytes()
     for m in groups().values():
+        if hasattr(m, "files"):  # files that are no images
+            out.update(m.files())
         if program is not None and hasattr(m, "patch"):
             m.patch(program)
     return out
