@@ -61,28 +61,28 @@
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ヤツらって……？",
-  "en": ""
+  "en": "Brought who...?"
  },
  {
   "id": "2010004",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "んもぅ、さっきも言ったでしょ！[nl]インベーダー！[nl]地球を狙う、侵略者のことよ！",
-  "en": ""
+  "en": "Oh, honestly, I just told you! Invaders! They're aggressors out to take over the Earth!"
  },
  {
   "id": "2010005",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "とにかく時間がないわ！　今から、[nl]カンタンに戦い方を教えてあげる！",
-  "en": ""
+  "en": "Anyway, there's no time! I'll give you a quick lesson in how to fight, right now!"
  },
  {
   "id": "2010006",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "まず「行動」！",
-  "en": ""
+  "en": "First, \"Action\"!"
  },
  {
   "id": "2010007",
@@ -96,340 +96,340 @@
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "最初の「通常攻撃」は、[nl]その人が持っている武器によって、[nl]攻撃できる範囲も変わるの！",
-  "en": ""
+  "en": "The first one, \"Attack,\" reaches a different distance depending on the weapon you carry!"
  },
  {
   "id": "2010009",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "たとえば、[family]くんは、[nl]木刀しか持っていないから、[nl]隣り合った敵しか、攻撃できない。",
-  "en": ""
+  "en": "Take you, [family]-kun. All you've got is a wooden sword, so you can only attack an enemy right next to you."
  },
  {
   "id": "201000A",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "でも私は、弓を持っているから、[nl]少しくらい離れていても、[nl]敵を攻撃することが出来るってわけ。",
-  "en": ""
+  "en": "But I've got a bow, so I can attack an enemy even from a little way off. See?"
  },
  {
   "id": "201000B",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "それくらいならオレにも判るけど、[nl]その後の「ゲート技」ってのは、[nl]いったい、どういうモンなんだ！？",
-  "en": ""
+  "en": "Even I can figure that much out, but what the heck is that \"Gate Skill\" thing you said next!?"
  },
  {
   "id": "201000C",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "さっきも話したように、私たち、[nl]ゲートキーパーは、ゲートを開き、[nl]さまざまな技を使うことが出来る。[0D][0A]",
-  "en": ""
+  "en": "Like I told you before, we Gate Keepers can open a Gate and use all kinds of skills."
  },
  {
   "id": "201000D",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "そのためには「ゲート技」を選び、[nl]さらに「オープン」を選んで、[nl]ゲートを開かなきゃいけないの！",
-  "en": ""
+  "en": "To do that, you have to choose \"Gate Skill,\" and then choose \"Open\" to open your Gate!"
  },
  {
   "id": "201000E",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "なるほどな！　判って来たぜ！[nl]ゲートさえ開いちまえば、[nl]強力な技を、使い放題ってワケだ！",
-  "en": ""
+  "en": "I get it! Now it's making sense! Once I've got that Gate open, I can use powerful skills as much as I want!"
  },
  {
   "id": "201000F",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "ちょっと待って！",
-  "en": ""
+  "en": "Now just a minute!"
  },
  {
   "id": "2010010",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "最初に「オープン」を選んだターンは、[nl]ほかのことは、何も出来ないわ！[nl]技が使えるのは、次のターンからよ！",
-  "en": ""
+  "en": "On the turn you choose \"Open,\" you can't do anything else! You can only use your skills from the next turn on!"
  },
  {
   "id": "2010011",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "それと「ゲート」には制限時間があって、[nl]技を使うたびに、決められた数だけ、[nl]開いていられる制限時間がへっていくの！",
-  "en": ""
+  "en": "And a Gate has a time limit. Every time you use a skill, the time it can stay open goes down by a set amount!"
  },
  {
   "id": "2010012",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "制限時間が来て、ゲートが閉じると、[nl]その戦いでは、もう二度と[nl]「ゲート」は開けなくなってしまう……。",
-  "en": ""
+  "en": "When the time runs out and the Gate closes, you can't open it again for the rest of that battle..."
  },
  {
   "id": "2010013",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "いつ、どのタイミングで開けばいいか。[nl]よく考えてから「ゲート」を開いてね！",
-  "en": ""
+  "en": "So think hard about when the right moment is before you open your Gate, okay?"
  },
  {
   "id": "2010014",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "な、なんか難しいけど、要するに。",
-  "en": ""
+  "en": "Th-This is kinda tough, but what it comes down to is..."
  },
  {
   "id": "2010015",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "強力な「ゲート技」を使いたきゃ、まず、[nl]「行動」の中の「ゲート技」を選び、[nl]さらに、その中の「オープン」を選ぶ！",
-  "en": ""
+  "en": "If I wanna use a powerful \"Gate Skill,\" first I choose \"Gate Skill\" under \"Action,\" and then I choose \"Open\"!"
  },
  {
   "id": "2010016",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ただし、ゲート技を使えば使うほど、[nl]ゲートの制限時間は減っていく。",
-  "en": ""
+  "en": "But the more I use my Gate Skills, the less time my Gate's got left."
  },
  {
   "id": "2010017",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "しかも制限時間が来て、ゲートが閉じたら、[nl]その戦いでは、もう二度と、[nl]ゲートを開くことは出来ない……っと！",
-  "en": ""
+  "en": "And when time runs out and the Gate closes, I can't open it again for the rest of that battle... Got it!"
  },
  {
   "id": "2010018",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "そういうこと！",
-  "en": ""
+  "en": "That's right!"
  },
  {
   "id": "2010019",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "そして最後に「ジャンプ」！",
-  "en": ""
+  "en": "And last of all, \"Jump\"!"
  },
  {
   "id": "201001A",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "ほら、これを見て！",
-  "en": ""
+  "en": "Here, watch this!"
  },
  {
   "id": "201001B",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "こんなふうに「ジャンプ」を使えば、[nl]歩いて行けないような、[nl]高い場所へも、一度に移動できるの。",
-  "en": ""
+  "en": "See? With \"Jump,\" you can get up to high places you can't walk to, all in one go."
  },
  {
   "id": "201001C",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "そうそう、言い忘れたけど。",
-  "en": ""
+  "en": "Oh, right, I forgot to tell you."
  },
  {
   "id": "201001D",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "「移動」はもちろん、「行動」の後の、[nl]「通常攻撃」「ゲート技」「ジャンプ」、[nl]この三つは、どれか一つしか選べないわ。",
-  "en": ""
+  "en": "You can \"Move,\" of course, but under \"Action\" you can only choose one of the three: \"Attack,\" \"Gate Skill\" or \"Jump.\""
  },
  {
   "id": "201001E",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "つまり「ゲート技」を使った後や、[nl]「ジャンプ」をした後には、[nl]「通常攻撃」は出来ないっていうこと。",
-  "en": ""
+  "en": "So once you've used a \"Gate Skill\" or done a \"Jump,\" you can't \"Attack\" anymore."
  },
  {
   "id": "201001F",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "判った？",
-  "en": ""
+  "en": "Got that?"
  },
  {
   "id": "2010020",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "それと、もう何もすることがない時や、[nl]何もしたくない時は、[nl]その場で「待機」しておくといいわ。",
-  "en": ""
+  "en": "And when there's nothing left to do, or nothing you want to do, just stay put and choose \"Wait.\""
  },
  {
   "id": "2010021",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "わ、判ったことは判ったけどさ、[nl]これから、どうするんだよ！？[nl]手に、銃みたいなの持ってるぜ！？",
-  "en": ""
+  "en": "I-I get it, sure, but what are we gonna do now!? Those guys are holding something like guns!"
  },
  {
   "id": "2010022",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "じゃあ、いよいよ行くわよ！",
-  "en": ""
+  "en": "All right, here we go!"
  },
  {
   "id": "2010023",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "行くわよって、やっぱり？",
-  "en": ""
+  "en": "Here we go? You don't mean...?"
  },
  {
   "id": "2010024",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "そう、戦うのよ！",
-  "en": ""
+  "en": "That's right, we fight!"
  },
  {
   "id": "2010025",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "仕方ない！　やるしかないか！",
-  "en": ""
+  "en": "No way around it! Guess I've gotta do this!"
  },
  {
   "id": "2010026",
   "kind": "talk",
   "speaker": "司令",
   "jp": "通信が聞こえるかね、[family]君。[nl]あれは「プラズマストーン」。[nl]圧縮され、物質化したエネルギー体だ。",
-  "en": ""
+  "en": "Can you hear me, [family]-kun? That is a \"Plasma Stone.\" It is energy, compressed until it became solid matter."
  },
  {
   "id": "2010027",
   "kind": "talk",
   "speaker": "司令",
   "jp": "インベーダーの中には、倒された時、[nl]プラズマストーンを落とす者もいる。",
-  "en": ""
+  "en": "Some Invaders drop a Plasma Stone when they are defeated."
  },
  {
   "id": "2010028",
   "kind": "talk",
   "speaker": "司令",
   "jp": "[family]くん、もしも可能なら、[nl]その石を回収してくれたまえ。[nl]ヤツらの正体を探るサンプルにしたい。",
-  "en": ""
+  "en": "[family]-kun, if at all possible, recover those stones. I want them as samples to learn what our enemy really is."
  },
  {
   "id": "2010029",
   "kind": "talk",
   "speaker": "司令",
   "jp": "戦いの中、サンプルを回収することで、[nl]君や仲間たちには「経験値」が貯まる。",
-  "en": ""
+  "en": "By recovering samples in battle, you and your comrades will build up \"experience.\""
  },
  {
   "id": "201002A",
   "kind": "talk",
   "speaker": "司令",
   "jp": "そして戦場における「経験値」は、[nl]君たちをレベルアップさせる、[nl]自信への裏付けにもなるはずだ……。",
-  "en": ""
+  "en": "And that \"experience\" from the battlefield will raise your level, and should give you good reason for confidence..."
  },
  {
   "id": "201002B",
   "kind": "talk",
   "speaker": "司令",
   "jp": "サンプルの回収、頼んだぞ！",
-  "en": ""
+  "en": "I leave the samples to you!"
  },
  {
   "id": "201002C",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "何が何だかわかんないけど、[nl]とにかく、取ればいいんだろ！",
-  "en": ""
+  "en": "I don't get any of this, but I've just gotta grab 'em, right!?"
  },
  {
   "id": "201002D",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "よし、何とか敵を倒せたぜ！",
-  "en": ""
+  "en": "All right, we managed to beat 'em!"
  },
  {
   "id": "201002E",
   "kind": "retreat",
   "speaker": "浮矢瞬",
   "jp": "何だかよく判らないうちに……[nl]オレ、やられちまったのか……[nl]なんで……こんな……め……に……",
-  "en": ""
+  "en": "I don't even know what happened... Did they... get me...? Why... did this... have to..."
  },
  {
   "id": "201002F",
   "kind": "retreat",
   "speaker": "生沢ルリ子",
   "jp": "この程度の敵に負けるなんて！？[nl]ゴメンなさい[family]くん。後はお願い。[nl]頑張ってね。あなたの力、信じてるから！",
-  "en": ""
+  "en": "I lost to enemies like these!? I'm sorry, [family]-kun. Take over for me. Good luck. I believe in your power!"
  },
  {
   "id": "2010030",
   "kind": "retreat",
   "speaker": "近衛かおる",
   "jp": "そんな、私が負けちゃうなんて！？[nl]す、すみません隊長！[nl]地球防衛任務から、離脱します！",
-  "en": ""
+  "en": "No way, I can't have lost!? I-I'm sorry, Captain! Withdrawing from Earth defense duty!"
  },
  {
   "id": "2010031",
   "kind": "retreat",
   "speaker": "防人操",
   "jp": "言論統制……暴力による支配……。[nl]力に……負けました……。[nl]ひとまず……本部に帰還します……。",
-  "en": ""
+  "en": "Censorship... rule by violence... I lost... to brute force... Returning... to base for now..."
  },
  {
   "id": "2010032",
   "kind": "retreat",
   "speaker": "朝霧麗子",
   "jp": "あらまぁ、やられちゃいましたぁ？[nl]ちょっと目まいもしますのでぇ、[nl]後ろの方で、休んでいますねぇぇぇ。",
-  "en": ""
+  "en": "Oh myyy, did they get me? I feel a bit dizzy, so I'll just go and rest in the baaack, all right?"
  },
  {
   "id": "2010033",
   "kind": "retreat",
   "speaker": "ジュン",
   "jp": "くッ、この私が、何てザマなの！？[nl]悪いけど、後は頼んだわよ！[nl]隊長らしい所、見せてちょうだい！",
-  "en": ""
+  "en": "Tch! Me, in this sorry state!? I'm leaving the rest to you. Show me you can act like a captain!"
  },
  {
   "id": "2010034",
   "kind": "retreat",
   "speaker": "フェイ",
   "jp": "あやややややや！？　もうダメ！[nl]体ボロボロになっちゃたヨ！[nl]タイチョさん、後は頼んだからネ！",
-  "en": ""
+  "en": "Ayayaya!? No more! Fei is all beat up! Cap'n-san, you do the rest, okay?"
  },
  {
   "id": "2010035",
   "kind": "retreat",
   "speaker": "北条雪乃",
   "jp": "あ。",
-  "en": ""
+  "en": "Ah."
  },
  {
   "id": "2010036",
   "kind": "retreat",
   "speaker": "フランシーヌ",
   "jp": "アイムソーリー、リーダー！[nl]あまりにダメージ大きすぎマス！[nl]戦闘から、離脱させて下さい！",
-  "en": ""
+  "en": "I'm sorry, Leader! Ze damage, it is too big! Please, let me ride off from zis battle!"
  },
  {
   "id": "2010037",
   "kind": "objective",
   "jp": "本作戦の目的は[nl]「全ての敵を撃破する！」[nl]です。頑張ってください。",
-  "en": ""
+  "en": "Mission objective: \"Defeat all the enemies!\" Good luck out there."
  },
  {
   "id": "2010038",
   "kind": "objective",
   "jp": "なし",
-  "en": ""
+  "en": "None"
  }
 ]

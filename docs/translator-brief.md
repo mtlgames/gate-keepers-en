@@ -43,7 +43,11 @@ A glossary complaint can be a false hit; then choose a wording that has the term
 - When the same Japanese line comes again in your batches with the same sense, translate it the same way.
 
 ## Mistakes of earlier batches
-- (none yet)
+- Fei: never "no can ..." (mock pidgin). She drops articles and endings: "Too bad Fei can't swim with Cap'n-san."
+- Francine: at most one "ze" in a line.
+- Words carried over one by one: 判らない can be "I don't understand", 契約者 is the "pact-holder", not a "contractor"; read the line before.
+- "!?" after a sentence that is no question reads as an error in English: use "!" there.
+- Reiko's drawl (ですねぇ, ますぅ) needs a trace in the English ("weee", "yooou"), once a line.
 
 ## Report (reply with only this)
 Files written and entry count; then any lines: `NEW TERM: jp -> en`, `UNSURE: id - note`, `LONG: id - note`, `SPEAKER: id - who really speaks`.

@@ -160,182 +160,182 @@
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "こちらＸ－１５Ａ－２、[family]。[nl]現在、高度５万２千メートル。[nl]いまだ敵影なし、上昇を続けます。",
-  "en": ""
+  "en": "This is [family] in the X-15A-2. Altitude now 52,000 meters. Still no sign of the enemy. Continuing my climb."
  },
  {
   "id": "2120001",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "了解。アポロ３２号の大気圏突入まで、[nl]あと１２０分２１秒。そろそろ、[nl]敵が動き出してもおかしくない頃です。",
-  "en": ""
+  "en": "Roger. Apollo 32 enters the atmosphere in 120 minutes, 21 seconds. The enemy could start moving any time now."
  },
  {
   "id": "2120002",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "引き続き、警戒して下さい。",
-  "en": ""
+  "en": "Please stay on the alert."
  },
  {
   "id": "2120003",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解です。",
-  "en": ""
+  "en": "Roger that."
  },
  {
   "id": "2120004",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "（いま秘書さん、３２号って言ってたな。[nl]ほんと、おっちょこちょいなんだから）",
-  "en": ""
+  "en": "(Secretary-san just said 32, didn't she? Boy, what a scatterbrain.)"
  },
  {
   "id": "2120005",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あ、それと隊長さん。",
-  "en": ""
+  "en": "Oh, and one more thing, Captain-san."
  },
  {
   "id": "2120006",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "あ、ハイ！　な、なな、何でしょう！？",
-  "en": ""
+  "en": "Ah, y-yes!? Wh-wh-what is it!?"
  },
  {
   "id": "2120007",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "（ヤバイ、聞かれたかな？）",
-  "en": ""
+  "en": "(Uh-oh, did she hear me?)"
  },
  {
   "id": "2120008",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "うふふ、あのですね、ちょっとだけ、[nl]通信を代わりたいって人がいるんです。",
-  "en": ""
+  "en": "Teehee! Well, you see, there's somebody here who'd like to take over the radio for just a little bit."
  },
  {
   "id": "2120009",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "え、通信を？",
-  "en": ""
+  "en": "Huh? The radio?"
  },
  {
   "id": "212000A",
   "kind": "talk",
   "speaker": "近衛かおる",
   "jp": "先輩、聞こえますか？　近衛です！",
-  "en": ""
+  "en": "Senpai, can you hear me? It's Konoe!"
  },
  {
   "id": "212000B",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "あ、かおるちゃん、どうしたんだい？",
-  "en": ""
+  "en": "Oh, Kaoru-chan! What's up?"
  },
  {
   "id": "212000C",
   "kind": "talk",
   "speaker": "近衛かおる",
   "jp": "あ、いえ、急に先輩のこと、気になって。",
-  "en": ""
+  "en": "Oh, nothing, I just suddenly got worried about you, Senpai."
  },
  {
   "id": "212000D",
   "kind": "talk",
   "speaker": "近衛かおる",
   "jp": "あの、その、私、待ってますから、[nl]先輩も無理しないで、[nl]必ず、ここに戻ってきて下さいね。",
-  "en": ""
+  "en": "Um, well, I... I'll be waiting, so please don't push yourself too hard, Senpai. Please be sure to come back here!"
  },
  {
   "id": "212000E",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "もちろんさ、かおるちゃん。",
-  "en": ""
+  "en": "You bet I will, Kaoru-chan."
  },
  {
   "id": "212000F",
   "kind": "talk",
   "speaker": "フランシーヌ",
   "jp": "リーダー、聞こえますデスか！？[nl]こちら、イージス極東支部デース！",
-  "en": ""
+  "en": "Leader, do you hear me!? Zis is A.E.G.I.S. Far East Branch, partner!"
  },
  {
   "id": "2120010",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "フランシーヌ、どうしたんだい？",
-  "en": ""
+  "en": "Francine, what's up?"
  },
  {
   "id": "2120011",
   "kind": "talk",
   "speaker": "フランシーヌ",
   "jp": "さっき、面白いジョーク浮かんだので、[nl]リーダーにも、お伝えしますデース！",
-  "en": ""
+  "en": "A little while ago I think up a very funny joke, so I share it with you too, Leader!"
  },
  {
   "id": "2120012",
   "kind": "talk",
   "speaker": "フランシーヌ",
   "jp": "ヘイ、スティーブ、知ってるかい？[nl]あの失敗続きのソ連が、[nl]とうとう月に赤い旗を立てたらしいぜ。",
-  "en": ""
+  "en": "\"Hey, Steve, did you hear? The Soviets kept on failing, but they finally put a red flag on the moon!\""
  },
  {
   "id": "2120013",
   "kind": "talk",
   "speaker": "フランシーヌ",
   "jp": "え？　どうやったのかって？",
-  "en": ""
+  "en": "\"Huh? How did they do it?\""
  },
  {
   "id": "2120014",
   "kind": "talk",
   "speaker": "フランシーヌ",
   "jp": "選ばれた宇宙飛行士の身長が、[nl]３８万キロメートルあったのさ。",
-  "en": ""
+  "en": "\"They picked a cosmonaut who was 380,000 kilometers tall!\""
  },
  {
   "id": "2120015",
   "kind": "talk",
   "speaker": "フランシーヌ",
   "jp": "イヤーッハッハッハッハッハッ！[nl]あまりにも面白すぎます！[nl]さァ、リーダーも笑って下さい！",
-  "en": ""
+  "en": "Yeee-ha-ha-ha-ha-ha! It is too, too funny! Come on, Leader, you laugh too!"
  },
  {
   "id": "2120016",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ああ……そうだね……。",
-  "en": ""
+  "en": "Yeah... good one..."
  },
  {
   "id": "2120017",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "イージス極東支部、生沢です。",
-  "en": ""
+  "en": "A.E.G.I.S. Far East Branch, Ikusawa speaking."
  },
  {
   "id": "2120018",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "あ、ルリっぺ、どうしたんだい？",
-  "en": ""
+  "en": "Oh, Rurippe, what's up?"
  },
  {
   "id": "2120019",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "あ、うん、その、あの、えっとね。",
-  "en": ""
+  "en": "Oh, um, well, you see, it's, uh..."
  },
  {
   "id": "212001A",
@@ -349,21 +349,21 @@
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "あ、ほら、えっと。",
-  "en": ""
+  "en": "Oh, you know, umm..."
  },
  {
   "id": "212001C",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "隊長、いつも掃除サボってるから、[nl]もしかしたら、空の上でも、[nl]任務をサボってるんじゃないかなって。",
-  "en": ""
+  "en": "You're always goofing off at cleanup, Captain, so I thought maybe you were goofing off on your mission up there, too."
  },
  {
   "id": "212001D",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "なーんて思って、通信、したんだけど。",
-  "en": ""
+  "en": "Anyway, that's sort of why I called, but..."
  },
  {
   "id": "212001E",
@@ -377,7 +377,7 @@
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "ご、ごめん、そんなこと、ない、よ、ね。",
-  "en": ""
+  "en": "S-sorry. You wouldn't... do that... would you?"
  },
  {
   "id": "2120020",
@@ -391,196 +391,196 @@
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "安心しろって、ルリっぺ。",
-  "en": ""
+  "en": "Don't you worry, Rurippe."
  },
  {
   "id": "2120022",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "な、何がよ！？",
-  "en": ""
+  "en": "Wh-worry about what!?"
  },
  {
   "id": "2120023",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "必ず、生きて帰ってくるからさ。",
-  "en": ""
+  "en": "I'm coming back alive, no matter what."
  },
  {
   "id": "2120024",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "そ、そんなの、当たり前じゃない！[nl]んもぅ、知らない！[nl]それじゃ、秘書さんと代わるからね！",
-  "en": ""
+  "en": "W-well, of course you are! Oh, honestly! See if I care! I'm giving the radio back to Secretary-san now!"
  },
  {
   "id": "2120025",
   "kind": "talk",
   "speaker": "防人操",
   "jp": "こちら……イージス極東支部……どうぞ。",
-  "en": ""
+  "en": "This is... A.E.G.I.S. Far East Branch... Come in, please."
  },
  {
   "id": "2120026",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "あ、操ちゃんかい？　どうしたの？",
-  "en": ""
+  "en": "Oh, is that you, Misao-chan? What's up?"
  },
  {
   "id": "2120027",
   "kind": "talk",
   "speaker": "防人操",
   "jp": "あ……いえ……その……あの……。[nl]一言だけ……隊長に言いたくて。[nl]その……気を付けて……下さい……。",
-  "en": ""
+  "en": "Ah... no... well... um... I just wanted to say one thing... Captain. Please... be careful..."
  },
  {
   "id": "2120028",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ん、ありがとう、操ちゃん。",
-  "en": ""
+  "en": "Mm. Thanks, Misao-chan."
  },
  {
   "id": "2120029",
   "kind": "talk",
   "speaker": "朝霧麗子",
   "jp": "はぁい。聞こえますかぁ、隊長さん。",
-  "en": ""
+  "en": "Helloooo. Can you hear me, Captain-san?"
  },
  {
   "id": "212002A",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "麗子さん、どうしたんですか？",
-  "en": ""
+  "en": "Reiko-san, what is it?"
  },
  {
   "id": "212002B",
   "kind": "talk",
   "speaker": "朝霧麗子",
   "jp": "何しろぉ、そちらは、お星様の近い、[nl]はるか空の上ですからぁ、無理なさらず、[nl]気を付けて戦って下さいねぇぇぇぇ。",
-  "en": ""
+  "en": "Well, you are waaay up in the sky, so close to the stars. Please don't overdo it, and do be careful when you fight."
  },
  {
   "id": "212002C",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ありがとうございます、麗子さん。",
-  "en": ""
+  "en": "Thank you, Reiko-san."
  },
  {
   "id": "212002D",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "そうだ。もし、お星様を見つけたら、[nl]この手でつかまえて、[nl]麗子さんにプレゼントしますから。",
-  "en": ""
+  "en": "I know! If I find a star up here, I'll catch it with my own hands and bring it to you as a present, Reiko-san."
  },
  {
   "id": "212002E",
   "kind": "talk",
   "speaker": "朝霧麗子",
   "jp": "まぁぁぁ、とっても嬉しいですぅ。",
-  "en": ""
+  "en": "Oh myyy, that would make me so very happy."
  },
  {
   "id": "212002F",
   "kind": "talk",
   "speaker": "ジュン",
   "jp": "聞こえる、こちらイージス極東支部。",
-  "en": ""
+  "en": "Do you read me? This is A.E.G.I.S. Far East Branch."
  },
  {
   "id": "2120030",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "あれ、ジュンさんじゃないですか？",
-  "en": ""
+  "en": "Huh? Is that you, June-san?"
  },
  {
   "id": "2120031",
   "kind": "talk",
   "speaker": "ジュン",
   "jp": "判ってるとは思うけど、油断は禁物よ！[nl]超高層圏での空戦は、かつて、例がない！[nl]甘く見てると、敵の返り討ちに合うわ！",
-  "en": ""
+  "en": "You know this, I trust, but stay sharp! No one has ever fought at that altitude! Take it lightly and they will cut you down!"
  },
  {
   "id": "2120032",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "もちろん判っています。",
-  "en": ""
+  "en": "Of course. I know that."
  },
  {
   "id": "2120033",
   "kind": "talk",
   "speaker": "ジュン",
   "jp": "ま、見せてもらうわよ、あなたのお手並み。",
-  "en": ""
+  "en": "Well, let's see how good you really are."
  },
  {
   "id": "2120034",
   "kind": "talk",
   "speaker": "フェイ",
   "jp": "タイチョさん、聞こえるか？",
-  "en": ""
+  "en": "Cap'n-san, you hear Fei?"
  },
  {
   "id": "2120035",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "あれ、フェイ？　どうしたんだい？",
-  "en": ""
+  "en": "Huh, Fei? What's up?"
  },
  {
   "id": "2120036",
   "kind": "talk",
   "speaker": "フェイ",
   "jp": "フェイ、秘書さんと待ってるから、[nl]タイチョさん、絶対、絶対、[nl]無事に帰ってきてネ！　約束だよ！",
-  "en": ""
+  "en": "Fei wait here with Secretary-san, so Cap'n-san, you come back safe, absolutely, absolutely! Promise!"
  },
  {
   "id": "2120037",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ああ、約束だ、フェイ。",
-  "en": ""
+  "en": "Yeah, it's a promise, Fei."
  },
  {
   "id": "2120038",
   "kind": "talk",
   "speaker": "フェイ",
   "jp": "ホントだからね！",
-  "en": ""
+  "en": "Fei mean it, okay!? Really, really!"
  },
  {
   "id": "2120039",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ああ、もちろんさ。",
-  "en": ""
+  "en": "Yeah, you bet I do."
  },
  {
   "id": "212003A",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "あ。",
-  "en": ""
+  "en": "Ah."
  },
  {
   "id": "212003B",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "あれ？　その声、雪乃ちゃんかい？[nl]いったい、どうしたんだい？",
-  "en": ""
+  "en": "Huh? That voice... is that you, Yukino-chan? What in the world is it?"
  },
  {
   "id": "212003C",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "ん、やっぱり、何でもない。",
-  "en": ""
+  "en": "Mm. No. It is nothing after all."
  },
  {
   "id": "212003D",
@@ -594,550 +594,550 @@
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ん？　レーダーに、反応！？",
-  "en": ""
+  "en": "Hm? Something on the radar!?"
  },
  {
   "id": "212003F",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "さすが、インベーダーと言うべきか！？[nl]５万メートルの高々度に、[nl]これほどの大部隊を送り込めるだなんて！",
-  "en": ""
+  "en": "That's the Invaders for you! Who else could send a force this big up to 50,000 meters!?"
  },
  {
   "id": "2120040",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "隊長、アポロ１２号の大気圏突入まで、[nl]あと１５分しかありません！[nl]それまでに、全ての敵を掃討して下さい！",
-  "en": ""
+  "en": "Captain, only 15 minutes until Apollo 12 enters the atmosphere! Please clear out all the enemies before then!"
  },
  {
   "id": "2120041",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "2120042",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "それにしても、分が悪すぎるぜ。[nl]戦力は自分一人だけ。[nl]もちろん、ゲートロボも使えない。",
-  "en": ""
+  "en": "Boy, the odds are lousy, though. I'm all the force we've got. And of course, I can't use a Gate Robo."
  },
  {
   "id": "2120043",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "やれるかどうか判らないけど。",
-  "en": ""
+  "en": "I don't know if I can do it, but..."
  },
  {
   "id": "2120044",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "行くぞ、１５分（ターン）の勝負！",
-  "en": ""
+  "en": "Here I go! It's a fight against the clock: 15 minutes, 15 turns!"
  },
  {
   "id": "2120045",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "くッ、残り時間はあと３分か！",
-  "en": ""
+  "en": "Ngh, only 3 minutes left!"
  },
  {
   "id": "2120046",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ダメだ、残り時間が１分しかない！[nl]このターンで、敵を全滅させないと！",
-  "en": ""
+  "en": "Oh no, only 1 minute left! I've gotta wipe them all out this turn!"
  },
  {
   "id": "2120047",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "し、しまった、アポロ１２号が！？",
-  "en": ""
+  "en": "D-darn it, Apollo 12...!?"
  },
  {
   "id": "2120048",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "作戦は……失敗だったか……。",
-  "en": ""
+  "en": "So the mission... is a failure..."
  },
  {
   "id": "2120049",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "よし、全ての敵を撃破したぞ！",
-  "en": ""
+  "en": "All right, we beat every last enemy!"
  },
  {
   "id": "212004A",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "くッ、あれはヤツらの空中母艦か！？[nl]うかつだった、まだ敵がいたなんて！",
-  "en": ""
+  "en": "Ngh, is that their airborne carrier!? How careless of me! There were still enemies left!"
  },
  {
   "id": "212004B",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、１４分。",
-  "en": ""
+  "en": "14 minutes left."
  },
  {
   "id": "212004C",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、１３分。",
-  "en": ""
+  "en": "13 minutes left."
  },
  {
   "id": "212004D",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、１２分。",
-  "en": ""
+  "en": "12 minutes left."
  },
  {
   "id": "212004E",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、１１分。",
-  "en": ""
+  "en": "11 minutes left."
  },
  {
   "id": "212004F",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、１０分。",
-  "en": ""
+  "en": "10 minutes left."
  },
  {
   "id": "2120050",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、９分。",
-  "en": ""
+  "en": "9 minutes left."
  },
  {
   "id": "2120051",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、８分。",
-  "en": ""
+  "en": "8 minutes left."
  },
  {
   "id": "2120052",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、７分。",
-  "en": ""
+  "en": "7 minutes left."
  },
  {
   "id": "2120053",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、６分。",
-  "en": ""
+  "en": "6 minutes left."
  },
  {
   "id": "2120054",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、５分。",
-  "en": ""
+  "en": "5 minutes left."
  },
  {
   "id": "2120055",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、４分。",
-  "en": ""
+  "en": "4 minutes left."
  },
  {
   "id": "2120056",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、３分。",
-  "en": ""
+  "en": "3 minutes left."
  },
  {
   "id": "2120057",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、２分。",
-  "en": ""
+  "en": "2 minutes left."
  },
  {
   "id": "2120058",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残り時間、１分。",
-  "en": ""
+  "en": "1 minute left."
  },
  {
   "id": "2120059",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ダメだ！　このままじゃ勝てない！",
-  "en": ""
+  "en": "It's no good! I can't win like this!"
  },
  {
   "id": "212005A",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "あれは、ＮＦ－１０４Ａ！？",
-  "en": ""
+  "en": "Is that an NF-104A!?"
  },
  {
   "id": "212005B",
   "kind": "talk",
   "speaker": "近衛かおる",
   "jp": "あきらめないで下さい、先輩！",
-  "en": ""
+  "en": "Please don't give up, Senpai!"
  },
  {
   "id": "212005C",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "かおるちゃん、どうしてここに！？[nl]それにＮＦ－１０４Ａだと、[nl]５万メートルまでは上昇できないはず！？",
-  "en": ""
+  "en": "Kaoru-chan, what are you doing here!? And an NF-104A shouldn't be able to climb to 50,000 meters!"
  },
  {
   "id": "212005D",
   "kind": "talk",
   "speaker": "近衛かおる",
   "jp": "先輩が敵と戦っている間に、[nl]じょじょに高度が下がって来たんです。[nl]現在の高度は、約３万メートル。",
-  "en": ""
+  "en": "You kept getting lower and lower while you were fighting the enemy, Senpai. You're at about 30,000 meters now!"
  },
  {
   "id": "212005E",
   "kind": "talk",
   "speaker": "フランシーヌ",
   "jp": "あきらめちゃダメです、リーダー！",
-  "en": ""
+  "en": "You must not give up, Leader!"
  },
  {
   "id": "212005F",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "フランシーヌ、どうしてここに！？[nl]それにＮＦ－１０４Ａだと、[nl]この高度までは、上昇できないはず！？",
-  "en": ""
+  "en": "Francine, what are you doing here!? And an NF-104A shouldn't be able to climb this high!"
  },
  {
   "id": "2120060",
   "kind": "talk",
   "speaker": "フランシーヌ",
   "jp": "リーダーが敵と戦っているうちに、[nl]じょじょに空戦高度、下がりました！[nl]現在の高度は、約３万メートル！",
-  "en": ""
+  "en": "While you fight the enemy, Leader, ze battle comes down, little by little! Now we are at about 30,000 meters!"
  },
  {
   "id": "2120061",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "しっかりして、隊長！",
-  "en": ""
+  "en": "Pull yourself together, Captain!"
  },
  {
   "id": "2120062",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ルリっぺ、どうしてここに！？[nl]それにＮＦ－１０４Ａだと、[nl]この高度までは、上昇できないはず！？",
-  "en": ""
+  "en": "Rurippe, what are you doing here!? And an NF-104A shouldn't be able to climb this high!"
  },
  {
   "id": "2120063",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "隊長が必死に敵と戦っているうちに、[nl]じょじょに空戦高度が下がってきたの。[nl]現在の高度は、約３万メートル。",
-  "en": ""
+  "en": "While you were fighting for your life, Captain, the battle kept drifting lower and lower! We're at about 30,000 meters now."
  },
  {
   "id": "2120064",
   "kind": "talk",
   "speaker": "防人操",
   "jp": "あきらめないで下さい……隊長……。",
-  "en": ""
+  "en": "Please don't give up... Captain..."
  },
  {
   "id": "2120065",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "操ちゃん、ど、どうしてここに！？[nl]それにＮＦ－１０４Ａだと、[nl]この高度までは、上昇できないはず！？",
-  "en": ""
+  "en": "Misao-chan, wh-what are you doing here!? And an NF-104A shouldn't be able to climb this high!"
  },
  {
   "id": "2120066",
   "kind": "talk",
   "speaker": "防人操",
   "jp": "あ……隊長が……戦っているうちに……、[nl]少しずつ……高度が下がったんです。[nl]現在の高度は……約３万メートル……。",
-  "en": ""
+  "en": "Ah... while you were fighting... Captain... you came down... bit by bit. We're now at... about 30,000 meters..."
  },
  {
   "id": "2120067",
   "kind": "talk",
   "speaker": "朝霧麗子",
   "jp": "まだまだ戦えますよぉ、隊長さん。",
-  "en": ""
+  "en": "You can still fiiight, Captain-san."
  },
  {
   "id": "2120068",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "麗子さん、どうしてここに！？[nl]それにＮＦ－１０４Ａだと、[nl]この高度までは、上昇できないはず！？",
-  "en": ""
+  "en": "Reiko-san, what are you doing here!? And an NF-104A shouldn't be able to climb this high!"
  },
  {
   "id": "2120069",
   "kind": "talk",
   "speaker": "朝霧麗子",
   "jp": "はぃぃ、隊長さんが戦っているうちにぃ、[nl]少しずつ、空戦高度が下がったんですよぉ。[nl]今の高さは、だいたい約３万メートル。",
-  "en": ""
+  "en": "Yesss, while you were fighting, Captain-san, you came down bit by bit. We are at about 30,000 meters now, you see."
  },
  {
   "id": "212006A",
   "kind": "talk",
   "speaker": "ジュン",
   "jp": "ったく、なに泣きごと言ってるの！？",
-  "en": ""
+  "en": "Good grief, what are you whining about!?"
  },
  {
   "id": "212006B",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ジュンさん！？　どうしてここに！？[nl]それにＮＦ－１０４Ａだと、[nl]この高度までは、上昇できないはず！？",
-  "en": ""
+  "en": "June-san!? What are you doing here!? And an NF-104A shouldn't be able to climb this high!"
  },
  {
   "id": "212006C",
   "kind": "talk",
   "speaker": "ジュン",
   "jp": "あなたが敵と戦っているうちに、[nl]じょじょに空戦高度が下がったのよ。[nl]現在の高度は、約３万メートル。",
-  "en": ""
+  "en": "While you were fighting, the battle gradually lost altitude. We are now at approximately 30,000 meters."
  },
  {
   "id": "212006D",
   "kind": "talk",
   "speaker": "フェイ",
   "jp": "しっかりするヨ、タイチョさん！",
-  "en": ""
+  "en": "You be strong, Cap'n-san!"
  },
  {
   "id": "212006E",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "フェイじゃないか？　何でここに！？[nl]それにＮＦ－１０４Ａだと、[nl]この高度までは、上昇できないはず！？",
-  "en": ""
+  "en": "Is that Fei? What are you doing here!? And an NF-104A shouldn't be able to climb this high!"
  },
  {
   "id": "212006F",
   "kind": "talk",
   "speaker": "フェイ",
   "jp": "タイチョさんが敵と戦っているうちに、[nl]少しずつ、高度が下がっていったヨ。[nl]今の高さは、えっと、約３万メートル。",
-  "en": ""
+  "en": "While Cap'n-san fight the enemy, you come down, little by little! Now we are at, umm, about 30,000 meters!"
  },
  {
   "id": "2120070",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "まだ、大丈夫。",
-  "en": ""
+  "en": "It is not over yet."
  },
  {
   "id": "2120071",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "雪乃ちゃん、どうしてここに！？[nl]それにＮＦ－１０４Ａだと、[nl]この高度までは、上昇できないはず！？",
-  "en": ""
+  "en": "Yukino-chan, what are you doing here!? And an NF-104A shouldn't be able to climb this high!"
  },
  {
   "id": "2120072",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "あなたが戦っているうちに、少しずつ、[nl]高さが、低く、低くなっていった。",
-  "en": ""
+  "en": "While you fought, little by little, you came down, lower and lower."
  },
  {
   "id": "2120073",
   "kind": "talk",
   "speaker": "近衛かおる",
   "jp": "だから、ＮＦ－１０４Ａでも戦えます！",
-  "en": ""
+  "en": "So even an NF-104A can fight here!"
  },
  {
   "id": "2120074",
   "kind": "talk",
   "speaker": "フランシーヌ",
   "jp": "だからＮＦ－１０４Ａでも、ＯＫです！",
-  "en": ""
+  "en": "So even ze NF-104A is A-okay!"
  },
  {
   "id": "2120075",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "だから、この機体でも十分に戦えるわ！",
-  "en": ""
+  "en": "So this plane can fight here just fine!"
  },
  {
   "id": "2120076",
   "kind": "talk",
   "speaker": "防人操",
   "jp": "ですから……この機体でも……戦えます。",
-  "en": ""
+  "en": "And so... even this plane... can fight."
  },
  {
   "id": "2120077",
   "kind": "talk",
   "speaker": "朝霧麗子",
   "jp": "はぃぃぃ、というわけなのでぇ、[nl]このＮＦ－１０４Ａでも戦えますぅぅ！",
-  "en": ""
+  "en": "Yesss, and that is why even this NF-104A can fight, you seee!"
  },
  {
   "id": "2120078",
   "kind": "talk",
   "speaker": "ジュン",
   "jp": "だから、この機体でも戦えるって寸法よ。",
-  "en": ""
+  "en": "So even this aircraft can fight. That is how it works."
  },
  {
   "id": "2120079",
   "kind": "talk",
   "speaker": "フェイ",
   "jp": "だから、この飛行機で援護できちゃうヨ！",
-  "en": ""
+  "en": "So Fei can help you with this airplane!"
  },
  {
   "id": "212007A",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "だから、この鉄の鳥も、追いつけた。",
-  "en": ""
+  "en": "So this iron bird, too, could reach you."
  },
  {
   "id": "212007B",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "そうか、そういうことか！",
-  "en": ""
+  "en": "I get it! So that's how it is!"
  },
  {
   "id": "212007C",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "よし、これで条件は互角だ！[nl]アポロ１２号を守り抜くために、[nl]残された時間、全力で戦うぞ！",
-  "en": ""
+  "en": "All right, now we're even! Let's fight with all we've got in the time that's left, and protect Apollo 12 to the end!"
  },
  {
   "id": "212007D",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "くッ、残り時間はあと３分か！",
-  "en": ""
+  "en": "Ngh, only 3 minutes left!"
  },
  {
   "id": "212007E",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ダメだ、残り時間が１分しかない！[nl]このターンで、敵の空中母艦を倒さないと！",
-  "en": ""
+  "en": "Oh no, only 1 minute left! I've gotta take down their airborne carrier this turn!"
  },
  {
   "id": "212007F",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "し、しまった、アポロ１２号が！？",
-  "en": ""
+  "en": "D-darn it, Apollo 12...!?"
  },
  {
   "id": "2120080",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "作戦は……失敗だったか……。",
-  "en": ""
+  "en": "So the mission... is a failure..."
  },
  {
   "id": "2120081",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "よし、ぎりぎり間に合ったな！[nl]これでアポロ１２号も、[nl]無事に大気圏に突入できるはずだ！",
-  "en": ""
+  "en": "All right, just barely in time! Now Apollo 12 should be able to enter the atmosphere safely, too!"
  },
  {
   "id": "2120082",
   "kind": "retreat",
   "speaker": "浮矢瞬",
   "jp": "ゲートロボの力を……手に入れながら……、[nl]こんな所で……やられちまうなんて。[nl]やはり……オレは……隊長……失格……。",
-  "en": ""
+  "en": "I finally get... the power of a Gate Robo... and I go down... in a place like this. I guess... I'm no good... as a captain..."
  },
  {
   "id": "2120083",
   "kind": "retreat",
   "speaker": "生沢ルリ子",
   "jp": "ご……ごめんね……[family]隊長……。[nl]あなたのそばに……いたかったけど。[nl]一足先に……本部に帰還……するわ……。",
-  "en": ""
+  "en": "I-I'm sorry... Captain [family]... I wanted... to stay by your side... I'll head back... to base... ahead of you..."
  },
  {
   "id": "2120084",
   "kind": "retreat",
   "speaker": "近衛かおる",
   "jp": "く……絶対に負けたくなかったのに……、[nl]何で……これくらいのことで？[nl]すみません……ひとまず脱出します……。",
-  "en": ""
+  "en": "Ngh... I didn't want to lose, no matter what... Why... from just this...? I'm sorry... I'm pulling out for now..."
  },
  {
   "id": "2120085",
   "kind": "retreat",
   "speaker": "防人操",
   "jp": "あ……なぜ私が……私だけが……。[nl]……こんな……目に合わなきゃ。[nl]どうせ……私は……誰から……も……。",
-  "en": ""
+  "en": "Ah... Why me... Why am I the only one... who has to go through this...? Nobody... would... anyway..."
  },
  {
   "id": "2120086",
   "kind": "retreat",
   "speaker": "朝霧麗子",
   "jp": "あらまぁ……傷を負いすぎましたぁ……？[nl]離脱しても……いいですよねぇ……。[nl]私なんかがいても……皆さんの迷惑に……。",
-  "en": ""
+  "en": "Oh myyy... Am I hurt too badly...? I may withdraw... mayn't I...? I'd only be... in everyone's way..."
  },
  {
   "id": "2120087",
   "kind": "retreat",
   "speaker": "ジュン",
   "jp": "く……たかが……この程度の攻撃で……、[nl]戦場を……離脱するようじゃ……、[nl]ジョニーのかたきは……討てない……。",
-  "en": ""
+  "en": "Ngh... If a mere attack like this... drives me from the battlefield... I can never... avenge Johnny..."
  },
  {
   "id": "2120088",
   "kind": "retreat",
   "speaker": "フェイ",
   "jp": "ご……ごめんネ……お兄ちゃん……。[nl]ちょっと……やられすぎちゃった。[nl]先にお家に……帰てる……から……。",
-  "en": ""
+  "en": "S-Sorry... Big Brother... Fei get beat up... little too much. Fei go home... first... okay...?"
  },
  {
   "id": "2120089",
   "kind": "retreat",
   "speaker": "北条雪乃",
   "jp": "さよなら。",
-  "en": ""
+  "en": "Farewell."
  },
  {
   "id": "212008A",
   "kind": "retreat",
   "speaker": "フランシーヌ",
   "jp": "オゥ！　ミステイクです、リーダー！[nl]デンジャラスな状態になりました！[nl]本部に、ゴーホームしますデスから！",
-  "en": ""
+  "en": "Oh! I make ze mistake, Leader! It has become very dangerous! I go home to headquarters now!"
  },
  {
   "id": "212008B",
   "kind": "objective",
   "jp": "本作戦の目的は、[nl]「１５ターン以内に全ての敵を撃破せよ！」[nl]です。頑張ってください。",
-  "en": ""
+  "en": "Mission objective: \"Defeat all enemies within 15 turns!\" Good luck out there."
  },
  {
   "id": "212008C",
   "kind": "objective",
   "jp": "本作戦の目的は、[nl]「１５ターン以内に空中母艦を撃破せよ！」[nl]です。頑張ってください。",
-  "en": ""
+  "en": "Mission objective: \"Destroy the airborne carrier within 15 turns!\" Good luck out there."
  }
 ]

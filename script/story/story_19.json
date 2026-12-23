@@ -4,635 +4,635 @@
   "kind": "message",
   "speaker": "影山零士",
   "jp": "やるじゃないか、[family]？[nl]ゲート力の使い方、[nl]前よりはマシになって来たようだな。",
-  "en": ""
+  "en": "Not bad, [family]. It seems you have become a little less hopeless at using your Gate power."
  },
  {
   "id": "1120086",
   "kind": "message",
   "speaker": "影山零士",
   "jp": "よかろう。その力に敬意を表して、[nl]この場は退くことにしよう。[nl]だが、お前たち人類に、もう後はない。",
-  "en": ""
+  "en": "Very well. Out of respect for that power, I shall withdraw for now. But you humans have nowhere left to run."
  },
  {
   "id": "11200EE",
   "kind": "message",
   "speaker": "影山零士",
   "jp": "全ての準備は、間もなく整う。[nl]その時まで、月の石。[nl]お前たちに預けておくことにしよう。",
-  "en": ""
+  "en": "Soon, all the preparations will be complete. Until that time, I shall leave the moon rock in your care."
  },
  {
   "id": "1120148",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "くそっ、負け惜しみを！",
-  "en": ""
+  "en": "Darn it, you're just a sore loser!"
  },
  {
   "id": "1120186",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "待ちなさい、影山零士！[nl]ジョニーの仇、[nl]今、ここで討たせてもらうわ！",
-  "en": ""
+  "en": "Stop right there, Reiji Kageyama! I will avenge Johnny, here and now!"
  },
  {
   "id": "11201CE",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ジュンさん？",
-  "en": ""
+  "en": "June-san?"
  },
  {
   "id": "11201EA",
   "kind": "message",
   "speaker": "影山零士",
   "jp": "やってみろ、出来るものなら。",
-  "en": ""
+  "en": "Go ahead and try. If you can."
  },
  {
   "id": "1120216",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "逃げるつもり！？",
-  "en": ""
+  "en": "Are you running away!?"
  },
  {
   "id": "1120246",
   "kind": "message",
   "speaker": "影山零士",
   "jp": "くっくっくっくっく……。",
-  "en": ""
+  "en": "Heh heh heh heh heh..."
  },
  {
   "id": "1120264",
   "kind": "message",
   "speaker": "影山零士",
   "jp": "さらばだ、ゲートキーパーズ！",
-  "en": ""
+  "en": "Farewell, Gate Keepers!"
  },
  {
   "id": "1120289",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "消えた……か……。影山……。",
-  "en": ""
+  "en": "He's gone... Kageyama..."
  },
  {
   "id": "11202BE",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "ええええーーーーーーーーーっ！？",
-  "en": ""
+  "en": "Whaaaaaaaaat!?"
  },
  {
   "id": "11202EE",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "あややややーーーーー！？",
-  "en": ""
+  "en": "Ayayayayaaaaa!?"
  },
  {
   "id": "1120316",
   "kind": "message",
   "speaker": "朝霧麗子",
   "jp": "驚いちゃいましたぁぁぁぁぁぁ！？",
-  "en": ""
+  "en": "Oh myyy, what a surpriiiiise!?"
  },
  {
   "id": "112033D",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あの月の石、ニセ物だったんですか！？",
-  "en": ""
+  "en": "That moon rock was a fake!?"
  },
  {
   "id": "1120371",
   "kind": "message",
   "speaker": "秘書",
   "jp": "はい。そうなんですよ。",
-  "en": ""
+  "en": "Yes. That's right."
  },
  {
   "id": "112038F",
   "kind": "message",
   "speaker": "秘書",
   "jp": "司令の指示で、輸送車の中の月の石は、[nl]あらかじめ、[nl]ニセ物にすりかえてあったんです。",
-  "en": ""
+  "en": "On the Commander's orders, the moon rock in the truck was switched for a fake ahead of time."
  },
  {
   "id": "11203E9",
   "kind": "message",
   "speaker": "秘書",
   "jp": "えっと、それでですね、どうやら、[nl]国立科学博物館に展示するのも、[nl]その、ニセ物の月の石らしいんです。",
-  "en": ""
+  "en": "Umm, and so, you see, it seems the moon rock they'll show at the National Science Museum is, well, the fake one too."
  },
  {
   "id": "1120451",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "なんかズッコケちゃったなぁ。[nl]せっかく、必死に守り通したのに。",
-  "en": ""
+  "en": "Boy, talk about a letdown. And after we fought like crazy to protect it."
  },
  {
   "id": "1120499",
   "kind": "message",
   "speaker": "秘書",
   "jp": "でも、敵を欺き、おのれを知れば、[nl]百戦危うからずって、[nl]司令も、おっしゃってましたから。",
-  "en": ""
+  "en": "But the Commander said so, too: \"Fool the enemy and know yourself, and you need not fear a hundred battles.\""
  },
  {
   "id": "11204F5",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "秘書さん、それ、もしかして、[nl]敵を欺くには、[nl]まず味方から……の間違いじゃ？",
-  "en": ""
+  "en": "Secretary-san, don't you maybe mean, \"To fool your enemies, first fool your friends\"?"
  },
  {
   "id": "112054B",
   "kind": "message",
   "speaker": "秘書",
   "jp": "え？　あ、えっと、そうでした！",
-  "en": ""
+  "en": "Huh? Oh, umm, yes, that was it!"
  },
  {
   "id": "1120579",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "でも、さっき影山が言っていた、[nl]全ての準備って、[nl]いったい、何のことかしら？",
-  "en": ""
+  "en": "But what did Kageyama mean just now, about all the preparations?"
  },
  {
   "id": "11205CB",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "とにかく、今日はもう寝よ寝よ。",
-  "en": ""
+  "en": "Anyway, let's call it a day and hit the sack."
  },
  {
   "id": "11205F9",
   "kind": "message",
   "speaker": "秘書",
   "jp": "はい、どうもお疲れさまでした。",
-  "en": ""
+  "en": "Yes, thank you all for your hard work."
  },
  {
   "id": "1120634",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（もう１２月、すっかり寒くなったなぁ）",
-  "en": ""
+  "en": "(December already. It's gotten really cold.)"
  },
  {
   "id": "112067C",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（二人ともどうしてるかな）",
-  "en": ""
+  "en": "(I wonder how the two of them are doing.)"
  },
  {
   "id": "11206A7",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（あれ？）",
-  "en": ""
+  "en": "(Huh?)"
  },
  {
   "id": "11206DB",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（ん？　かおるちゃん、いないぞ？[nl]と言うより、フランシーヌも、[nl]他のクラスの子もいないけど……？）",
-  "en": ""
+  "en": "(Hm? Kaoru-chan's not here. Come to think of it, neither is Francine, or anybody else in the class...)"
  },
  {
   "id": "112074A",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（そうか、次、体育の授業なんだな）",
-  "en": ""
+  "en": "(Oh, I see. They've got P.E. next.)"
  },
  {
   "id": "1120773",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（そう言えば、このクラス全員、[nl]体育の授業に行ったんだっけ……）",
-  "en": ""
+  "en": "(Oh, right, this whole class went off to P.E....)"
  },
  {
   "id": "11207BE",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（ということは、校庭かな？）",
-  "en": ""
+  "en": "(So that means the school grounds, huh?)"
  },
  {
   "id": "11207E1",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（おっと、オレ、何やってるんだ？[nl]かおるちゃん達、[nl]体育の授業に行ったんだっけ……）",
-  "en": ""
+  "en": "(Whoops, what am I doing? Kaoru-chan and the others went to P.E. class...)"
  },
  {
   "id": "1120837",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（てことは、校庭だよな、多分）",
-  "en": ""
+  "en": "(So they're on the school grounds, probably.)"
  },
  {
   "id": "112087E",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（かおるちゃん、いるかな？）",
-  "en": ""
+  "en": "(I wonder if Kaoru-chan's here.)"
  },
  {
   "id": "112089C",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（おっ、かおるちゃん、あんな所で、[nl]走り高跳びをやってるぞ？[nl]それにしても、すごいジャンプ力だな）",
-  "en": ""
+  "en": "(Oh, there's Kaoru-chan over there, doing the high jump. Boy, can she ever jump!)"
  },
  {
   "id": "1120900",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（あの高飛びの棒、１７０センチは、[nl]あるんじゃないのか？[nl]かおるちゃんって、スゴイんだな）",
-  "en": ""
+  "en": "(That bar's gotta be at least 170 centimeters. Kaoru-chan's really something.)"
  },
  {
   "id": "112095C",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "かおるちゃーん！",
-  "en": ""
+  "en": "Kaoru-chaaan!"
  },
  {
   "id": "112097B",
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "あ、[family]先輩じゃないですか？[nl]もしかして、[nl]私が飛ぶところ、見てたんですか？",
-  "en": ""
+  "en": "Oh, isn't that [family]-senpai? Were you watching me jump, by any chance?"
  },
  {
   "id": "11209C9",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "うん。かおるちゃん、スゴイんだね。[nl]あんな高い棒、[nl]楽々クリアしちゃうだなんてさ。",
-  "en": ""
+  "en": "Yeah. You're really something, Kaoru-chan. Clearing a bar that high like it was nothing."
  },
  {
   "id": "1120A25",
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "いえ、私なんか、まだまだですよ！[nl]この学校には、私なんかより、[nl]ずっと高く跳べる男子もいますから！",
-  "en": ""
+  "en": "No, I've still got a long way to go! There are boys at this school who can jump much higher than me!"
  },
  {
   "id": "1120A8D",
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "もっともっと、頑張らなくちゃ！",
-  "en": ""
+  "en": "I have to try much, much harder!"
  },
  {
   "id": "1120AB1",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そんなに頑張って、もしかして、[nl]オリンピックでも目指してるの？",
-  "en": ""
+  "en": "With all that hard work, don't tell me you're going for the Olympics?"
  },
  {
   "id": "1120AF7",
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "あ、そういう訳じゃないんですけど。[nl]ただ私、勉強はともかく、[nl]体を動かすことでは、負けたくないから。",
-  "en": ""
+  "en": "Oh, no, it's not that. It's just that, schoolwork aside, I don't want to lose to anyone when it comes to sports."
  },
  {
   "id": "1120B61",
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "それが、たとえ男子でも！",
-  "en": ""
+  "en": "Not even to a boy!"
  },
  {
   "id": "1120B7D",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "でも、あまり無茶しない方がいいよ。",
-  "en": ""
+  "en": "But you'd better not push yourself too hard."
  },
  {
   "id": "1120BA9",
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "どうしてですか？",
-  "en": ""
+  "en": "Why not?"
  },
  {
   "id": "1120BBD",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "それは……。",
-  "en": ""
+  "en": "Well, that's..."
  },
  {
   "id": "1120BCB",
   "kind": "choice",
   "jp": "任務に影響が出るから[opt]かおるちゃんが心配だから",
-  "en": ""
+  "en": "It'd affect our missions.[opt]I'm worried about you, Kaoru-chan."
  },
  {
   "id": "1120C06",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "地球防衛の任務に、影響が出るからね。[nl]かおるちゃんは、[nl]ぼくらの大事な戦力なんだから……。",
-  "en": ""
+  "en": "It'd affect our Earth defense missions. You're an important part of our fighting force, Kaoru-chan..."
  },
  {
   "id": "1120C68",
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "そうですか……。",
-  "en": ""
+  "en": "Oh, I see..."
  },
  {
   "id": "1120C82",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "かおるちゃんがケガしないかって、[nl]オレ、心配だからさ。[nl]あまり、無茶はしないで欲しいんだ。",
-  "en": ""
+  "en": "I'm worried you might get hurt, Kaoru-chan. So I don't want you to push yourself too hard."
  },
  {
   "id": "1120CE6",
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "はい、ありがとうございます！",
-  "en": ""
+  "en": "Yes, Senpai! Thank you very much!"
  },
  {
   "id": "1120D10",
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "でも先輩。私、大丈夫です。[nl]体が丈夫なだけが、取り柄ですから。",
-  "en": ""
+  "en": "But I'll be fine, Senpai. Being tough is the only thing I've got going for me."
  },
  {
   "id": "1120D54",
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "こんなことで、負けたりしません！",
-  "en": ""
+  "en": "I won't lose to a little thing like this!"
  },
  {
   "id": "1120D78",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "負けたりしない……か。",
-  "en": ""
+  "en": "You won't lose, huh...?"
  },
  {
   "id": "1120D90",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "それ、かおるちゃんの口グセだね。[nl]別にライバルがいる訳でもないのに、[nl]いったい、誰に負けたくないの？",
-  "en": ""
+  "en": "You're always saying that, Kaoru-chan. It's not like you've got a rival. Just who is it you don't want to lose to?"
  },
  {
   "id": "1120DFE",
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "あ、いつか教えてあげます。",
-  "en": ""
+  "en": "Oh, I'll tell you someday."
  },
  {
   "id": "1120E1E",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "判かった、それじゃね。",
-  "en": ""
+  "en": "Okay. See ya, then."
  },
  {
   "id": "1120E45",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（あれ？　かおるちゃん、いないぞ？）",
-  "en": ""
+  "en": "(Huh? Kaoru-chan's not here.)"
  },
  {
   "id": "1120E71",
   "kind": "message",
   "speaker": "クラスメイト",
   "jp": "近衛さんたち、次の体育の準備で、[nl]体力測定の道具とかを、[nl]取りに行ってる所なんですけど。",
-  "en": ""
+  "en": "Konoe-san and the others are getting ready for P.E. They just went to fetch the things for the fitness test."
  },
  {
   "id": "1120ECD",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あ、そうなんだ。それじゃ仕方ないな。",
-  "en": ""
+  "en": "Oh, is that so? Guess it can't be helped, then."
  },
  {
   "id": "1120F14",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（あれ？）",
-  "en": ""
+  "en": "(Huh?)"
  },
  {
   "id": "1120F35",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（ん？　フランシーヌ、いないぞ？[nl]と言うより、かおるちゃんも、[nl]他のクラスの子もいないけど……？）",
-  "en": ""
+  "en": "(Hm? Francine's not here. Come to think of it, neither is Kaoru-chan, or anybody else in the class...)"
  },
  {
   "id": "1120FA4",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（そうか、次、体育の授業なんだな）",
-  "en": ""
+  "en": "(Oh, I see. They've got P.E. next.)"
  },
  {
   "id": "1120FCD",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（そう言えば、このクラス全員、[nl]体育の授業に行ったんだっけ……）",
-  "en": ""
+  "en": "(Oh, right, this whole class went off to P.E....)"
  },
  {
   "id": "1121013",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（ということは、校庭かな？）",
-  "en": ""
+  "en": "(So that means the school grounds, huh?)"
  },
  {
   "id": "1121039",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（おっと、オレ、何やってるんだ？[nl]かおるちゃん達、[nl]体育の授業に行ったんだっけ……）",
-  "en": ""
+  "en": "(Whoops, what am I doing? Kaoru-chan and the others went to P.E. class...)"
  },
  {
   "id": "112108F",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（てことは、校庭だよな、多分）",
-  "en": ""
+  "en": "(So they're on the school grounds, probably.)"
  },
  {
   "id": "11210CD",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "えっと、フランシ－ヌはいるかな？",
-  "en": ""
+  "en": "Let's see, is Francine here?"
  },
  {
   "id": "11210FC",
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "ハイ！　リーダー、ここでーす！",
-  "en": ""
+  "en": "Hi! Leader, I am over here!"
  },
  {
   "id": "112111E",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あれ？　次、体育の授業なのに、[nl]どうしたの？　着替えてないね？",
-  "en": ""
+  "en": "Huh? You've got P.E. next. What's up? You haven't changed."
  },
  {
   "id": "1121166",
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "オゥ、今日の体育、見学ですから！[nl]それともリーダー、[nl]私の体操服姿、見たかったですか？",
-  "en": ""
+  "en": "Oh, today in P.E. I only sit and watch! Or maybe, Leader, you wanted to see me in my gym suit?"
  },
  {
   "id": "11211C2",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（う……）",
-  "en": ""
+  "en": "(Ulp...)"
  },
  {
   "id": "11211CE",
   "kind": "choice",
   "jp": "見たかった[opt]そんなことはない",
-  "en": ""
+  "en": "I wanted to see it.[opt]No, not at all."
  },
  {
   "id": "11211F7",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "まぁ、見れるものなら……。",
-  "en": ""
+  "en": "Well, if there's a chance to see it..."
  },
  {
   "id": "112121B",
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "オゥ・ジーザス！　ビックリしたです！[nl]ジョークのつもりだったのに、[nl]まさかリーダー、本気だったデスか！？",
-  "en": ""
+  "en": "Oh, Jesus! What a surprise! I only meant it as a joke, but Leader, you were serious!?"
  },
  {
   "id": "1121287",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あ、いや、その、あの、いや！",
-  "en": ""
+  "en": "Oh, no, I mean, uh, well, no!"
  },
  {
   "id": "11212AD",
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "リーダー、意外にＨなんですねぇ？",
-  "en": ""
+  "en": "Leader, you are naughtier than I thought, no?"
  },
  {
   "id": "11212D1",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（トホホ……言わなきゃ良かった）",
-  "en": ""
+  "en": "(Aw, man... I shouldn't have said that.)"
  },
  {
   "id": "11212F8",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そ、そんなことはないぞ、うん！",
-  "en": ""
+  "en": "N-no, not at all! Nope!"
  },
  {
   "id": "1121320",
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "あはは、真剣に考えなくていいデス！[nl]イッツ・ジョーク！[nl]今の、単なるジョーダンですから！",
-  "en": ""
+  "en": "Ha ha ha, no need to take it so seriously! It's a joke! I am only pulling your lasso!"
  },
  {
   "id": "112137C",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（危ない所だった……）",
-  "en": ""
+  "en": "(That was a close one...)"
  },
  {
   "id": "112139A",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "でも、見学だなんて、どこか、[nl]体の調子でも悪いのかい？",
-  "en": ""
+  "en": "But if you're sitting out, are you feeling sick or something?"
  },
  {
   "id": "11213DC",
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "いいんです……。",
-  "en": ""
+  "en": "It's all right..."
  },
  {
   "id": "11213F0",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "いいって、何が？",
-  "en": ""
+  "en": "What's all right?"
  },
  {
   "id": "112140C",
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "体育は、かおーるにおまかせデス。[nl]わざわざ、私が出なくても、[nl]みんなハッピーな顔、してますから。",
-  "en": ""
+  "en": "P.E., I leave to Kaooooru. Even if I do not go out there, everybody has a happy face."
  },
  {
   "id": "1121470",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "かおーるって、かおるちゃんの事？",
-  "en": ""
+  "en": "Kaooooru? You mean Kaoru-chan?"
  },
  {
   "id": "112149A",
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "イエス。さっきも走り高跳びで、[nl]男子も飛べない高さクリアして、[nl]クラスのみんな、喜ばせていました。",
-  "en": ""
+  "en": "Yes. Just now in ze high jump, she cleared a height even the boys cannot jump. She made the whole class happy."
  },
  {
   "id": "1121500",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ま、かおるちゃんは特別だよな。[nl]でも、それと見学と、[nl]どういう関係があるんだい……？",
-  "en": ""
+  "en": "Well, Kaoru-chan's in a class by herself. But what's that got to do with you sitting out...?"
  },
  {
   "id": "112155E",
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "私も……たまには休みたいんです……。",
-  "en": ""
+  "en": "I too... sometimes I want to take a rest..."
  },
  {
   "id": "1121586",
@@ -646,642 +646,642 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（フランシーヌは……っと）",
-  "en": ""
+  "en": "(Let's see, Francine is...)"
  },
  {
   "id": "11215B4",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（あれ、何かタメ息ついてるぞ？[nl]体の調子が悪いのかな？[nl]うーん、ちょっと心配だな……）",
-  "en": ""
+  "en": "(Huh, she's sighing about something. Is she feeling sick? Hmmm, I'm a little worried...)"
  },
  {
   "id": "1121631",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（やっぱり、自分の教室は落ち着くな）",
-  "en": ""
+  "en": "(Nothing like your own classroom to relax in.)"
  },
  {
   "id": "1121688",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（ルリっぺ、ちゃんと教室にいるな）",
-  "en": ""
+  "en": "(Rurippe's in the classroom, all right.)"
  },
  {
   "id": "11216B9",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "あら？　どうしたの、隊長？",
-  "en": ""
+  "en": "Oh? What is it, Captain?"
  },
  {
   "id": "11216D7",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あ、いや、ルリっぺってさ。ほら、[nl]いつも教室にいてくれるから、[nl]見つけやすくていいな、なんて思って。",
-  "en": ""
+  "en": "Oh, nothing. I was just thinking, you're always here in the classroom, Rurippe, so it's nice and easy to find you."
  },
  {
   "id": "1121745",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "教室にいるの、当たり前じゃない？",
-  "en": ""
+  "en": "Well, of course I'm in the classroom. Where else?"
  },
  {
   "id": "112176D",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "あ、それより隊長、昨日出た宿題、[nl]ちゃんとやって来た？[nl]英語の和訳に、数学の練習問題！",
-  "en": ""
+  "en": "Oh, never mind that, Captain. Did you do yesterday's homework? The English translation and the math problems!"
  },
  {
   "id": "11217C7",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あ……いや……その……。",
-  "en": ""
+  "en": "Uh... no... well..."
  },
  {
   "id": "11217E1",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そうだ、他のクラスに行って来よっと！",
-  "en": ""
+  "en": "I know! I think I'll go visit another class!"
  },
  {
   "id": "112180F",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "あ、こら！　ちょっと待ちなさい！？",
-  "en": ""
+  "en": "Hey! Hold on just a minute!"
  },
  {
   "id": "1121838",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（危ない所だった……）",
-  "en": ""
+  "en": "(That was a close one...)"
  },
  {
   "id": "1121850",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（でもルリっぺ、オレの顔を見ると、[nl]いつも怒ってばかりだよな。[nl]もしかして、嫌われてるのかな？）",
-  "en": ""
+  "en": "(But Rurippe's always angry when she sees my face. I wonder if she hates me.)"
  },
  {
   "id": "11218BC",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "よう、ルリっぺ。",
-  "en": ""
+  "en": "Hi, Rurippe."
  },
  {
   "id": "11218DB",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "あ、ちょうどいい所に来たわね。[nl]ハイ。これ隊長の分。[nl]あとでクラスのみんなにも配るから。",
-  "en": ""
+  "en": "Oh, you came at just the right time. Here. This one's yours, Captain. I'm passing them out to the whole class later."
  },
  {
   "id": "1121939",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "これ……進路指導のアンケートぉ？",
-  "en": ""
+  "en": "What's this...? A career guidance surveyyy?"
  },
  {
   "id": "1121961",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "だって、来年は私たちも３年生よ？[nl]そろそろ真剣に、[nl]将来の進路を決める時期なんだから。",
-  "en": ""
+  "en": "Well, we'll be third-years next year, you know. It's about time we got serious and decided on our futures."
  },
  {
   "id": "11219BB",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "将来の進路……って言われてもなぁ。[nl]明日のことも判んないのに、[nl]そんな未来のこと、決められないよ。",
-  "en": ""
+  "en": "Our futures...? Easy for you to say. I don't even know about tomorrow. I can't decide something that far off."
  },
  {
   "id": "1121A25",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "じゃ隊長は、卒業したらどうするの？",
-  "en": ""
+  "en": "Then what are you going to do after you graduate, Captain?"
  },
  {
   "id": "1121A4B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そうだなぁ……。",
-  "en": ""
+  "en": "Good question..."
  },
  {
   "id": "1121A5D",
   "kind": "choice",
   "jp": "進学[opt]就職[opt]判らない",
-  "en": ""
+  "en": "Go to college.[opt]Get a job.[opt]I don't know."
  },
  {
   "id": "1121A80",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "やっぱ、進学かなぁ。",
-  "en": ""
+  "en": "I guess I'll go to college."
  },
  {
   "id": "1121A9C",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "ふーん、私と同じね。",
-  "en": ""
+  "en": "Hmm, same as me, then."
  },
  {
   "id": "1121AB4",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "え？　どんな大学に行くの？",
-  "en": ""
+  "en": "Huh? What college are you going to?"
  },
  {
   "id": "1121AD6",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "そんなの秘密に決まってるでしょ。",
-  "en": ""
+  "en": "That's a secret, of course."
  },
  {
   "id": "1121AFC",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "それより隊長、本当に大丈夫なの？[nl]今のままの成績じゃ、[nl]バカダ大学くらいしか入れないわよ？",
-  "en": ""
+  "en": "Never mind me, Captain, will you really be all right? With your grades, only Bakada University for Boneheads would take you!"
  },
  {
   "id": "1121B5D",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "やっぱ、就職かなぁ。",
-  "en": ""
+  "en": "I guess I'll get a job."
  },
  {
   "id": "1121B79",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "ふーん、それじゃ私と違うんだ。",
-  "en": ""
+  "en": "Hmm, then you're not the same as me."
  },
  {
   "id": "1121B9B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "え？　ルリっぺは大学に行くの？",
-  "en": ""
+  "en": "Huh? Are you going to college, Rurippe?"
  },
  {
   "id": "1121BC3",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "入れれば、の話よ。",
-  "en": ""
+  "en": "If I can get in, that is."
  },
  {
   "id": "1121BDD",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "それより隊長、本当に大丈夫なの？[nl]いくら景気が良くて人手不足でも、[nl]会社だって、選ぶ権利はあるんだから。",
-  "en": ""
+  "en": "Never mind me, Captain, will you really be all right? Times are good and they need workers, but companies can be choosy too!"
  },
  {
   "id": "1121C4F",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "正直、まだ判らないってのが本音だな。",
-  "en": ""
+  "en": "To be honest, I just don't know yet."
  },
  {
   "id": "1121C7D",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "あっきれた。本当に何も考えてないの？[nl]そんないいかげんな気持ちじゃ、[nl]就職も進学も、絶対に無理なんだから。",
-  "en": ""
+  "en": "I give up. You really haven't thought about it at all? With that sloppy attitude, you'll never get a job or into college."
  },
  {
   "id": "1121CEF",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "あ、それともゲートの力を使って、[nl]大道芸でもやるつもり？[nl]ヒッピーみたいで、意外とイイかも。",
-  "en": ""
+  "en": "Oh, or are you going to be a street performer with your Gate powers? Like a hippie. That might actually suit you."
  },
  {
   "id": "1121D53",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（トホホ……ひどい言われよう……）",
-  "en": ""
+  "en": "(Sigh... She sure doesn't pull her punches...)"
  },
  {
   "id": "1121D84",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "おーい、ルリっぺ。",
-  "en": ""
+  "en": "Heyyy, Rurippe."
  },
  {
   "id": "1121DA5",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "あ、今はダメよ。進路指導のアンケート、[nl]みんなに配る準備してるんだから。[nl]遊びたいんなら、お外で遊んでなさい。",
-  "en": ""
+  "en": "Oh, not now. I'm getting the career survey ready to hand out to everybody. If you want to play, go play outside."
  },
  {
   "id": "1121E17",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（オレは幼稚園児か……）",
-  "en": ""
+  "en": "(What am I, a kindergartner...?)"
  },
  {
   "id": "1121E3B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "おーい、ルリっぺ。",
-  "en": ""
+  "en": "Heyyy, Rurippe."
  },
  {
   "id": "1121E5C",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "あ、今はダメよ。進路指導のアンケート、[nl]みんなに配る準備してるんだから。[nl]遊びたいんなら、お外で遊んでなさい。",
-  "en": ""
+  "en": "Oh, not now. I'm getting the career survey ready to hand out to everybody. If you want to play, go play outside."
  },
  {
   "id": "1121ECE",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（オレは幼稚園児か……）",
-  "en": ""
+  "en": "(What am I, a kindergartner...?)"
  },
  {
   "id": "1121F13",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あれ、操ちゃんは？",
-  "en": ""
+  "en": "Huh? Where's Misao-chan?"
  },
  {
   "id": "1121F2D",
   "kind": "message",
   "speaker": "クラスメイト",
   "jp": "[family]君、防人さんを捜してるの？[nl]ん。そう言われてみれば、[nl]さっきから、姿が見えないけど……？",
-  "en": ""
+  "en": "[family]-kun, you looking for Sakimori-san? Hm. Now that you mention it, I haven't seen her for a while..."
  },
  {
   "id": "1121F8B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（どこに行ったんだろう？）",
-  "en": ""
+  "en": "(Where could she have gone?)"
  },
  {
   "id": "1121FB1",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（操ちゃん、まだ帰って来てない？[nl]いったい、どこ行っちゃったんだ？）",
-  "en": ""
+  "en": "(Misao-chan's still not back? Where in the heck did she go?)"
  },
  {
   "id": "1121FFE",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（操ちゃん、まだ保健室か）",
-  "en": ""
+  "en": "(Misao-chan's still in the infirmary, huh?)"
  },
  {
   "id": "112202F",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "操ちゃん、何かあったの！？",
-  "en": ""
+  "en": "Misao-chan, did something happen!?"
  },
  {
   "id": "1122058",
   "kind": "message",
   "speaker": "防人操",
   "jp": "隊長……どうしてここに……？",
-  "en": ""
+  "en": "Captain... Why are you... here...?"
  },
  {
   "id": "1122078",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "いや、麗子さんから話を聞いてさ、[nl]慌てて来たんだよ。[nl]で、どうしたの？　ケガ？　病気？",
-  "en": ""
+  "en": "Well, Reiko-san told me about it, so I came running. So what's wrong? Are you hurt? Sick?"
  },
  {
   "id": "11220DE",
   "kind": "message",
   "speaker": "秘書",
   "jp": "ああ、心配しなくても大丈夫ですよ。[nl]寝不足から来る貧血で、[nl]少し、立ち眩みがした程度ですから。",
-  "en": ""
+  "en": "Oh, there's no need to worry. She's anemic from lack of sleep and got a teeny bit dizzy, that's all."
  },
  {
   "id": "112214C",
   "kind": "message",
   "speaker": "防人操",
   "jp": "済みません……すぐ戻りますから。",
-  "en": ""
+  "en": "I'm sorry... I'll be back... very soon..."
  },
  {
   "id": "1122170",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "寝不足か。なら、いいんだけど。",
-  "en": ""
+  "en": "Lack of sleep, huh? Well, that's a relief."
  },
  {
   "id": "1122190",
   "kind": "choice",
   "jp": "その理由を聞く。[opt]聞かない",
-  "en": ""
+  "en": "Ask her why.[opt]Don't ask."
  },
  {
   "id": "11221BA",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "でも期末試験まで、まだ間はあるし、[nl]こんな時期に、[nl]どうして寝不足になったんだい？",
-  "en": ""
+  "en": "But finals are still a ways off. How come you're not getting any sleep at a time like this?"
  },
  {
   "id": "1122214",
   "kind": "message",
   "speaker": "防人操",
   "jp": "本……読みすぎて……。",
-  "en": ""
+  "en": "Books... I read... too many..."
  },
  {
   "id": "112222E",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "寝不足で、貧血になるまで？",
-  "en": ""
+  "en": "So many that you got anemic from no sleep?"
  },
  {
   "id": "112224A",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "それ、少し行きすぎだと思うよ。[nl]少し読書の量、[nl]減らした方がイイんじゃないかな？",
-  "en": ""
+  "en": "I think that's going a little too far. Maybe you oughta cut down on the reading some?"
  },
  {
   "id": "11222A4",
   "kind": "message",
   "speaker": "防人操",
   "jp": "いいんです……私の体だし……。[nl]誰にも……命令されたくないから。[nl]読みたい時に……私は読みます……。",
-  "en": ""
+  "en": "It's fine... It's my body... I won't take orders... from anyone. I read... when I want to read..."
  },
  {
   "id": "112230C",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "で、でもさ！？",
-  "en": ""
+  "en": "B-But listen!"
  },
  {
   "id": "112232A",
   "kind": "message",
   "speaker": "秘書",
   "jp": "まぁまぁ、やめておきなさい。",
-  "en": ""
+  "en": "Now, now, better leave it at that."
  },
  {
   "id": "112234E",
   "kind": "message",
   "speaker": "秘書",
   "jp": "それより隊長さん、ちょっと。",
-  "en": ""
+  "en": "Oh, and Captain-san, could I have a word?"
  },
  {
   "id": "112236E",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "え？　何ですか？",
-  "en": ""
+  "en": "Huh? What is it?"
  },
  {
   "id": "112238F",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "どうしたんですか、秘書さん？",
-  "en": ""
+  "en": "What's the matter, Secretary-san?"
  },
  {
   "id": "11223B5",
   "kind": "message",
   "speaker": "秘書",
   "jp": "あ、いえ、防人さんなんですけどね。[nl]どうも見たところ、[nl]何か思い詰めている感じなんですよ。",
-  "en": ""
+  "en": "Oh, umm, it's about Sakimori-san. From what I can see, she seems to be brooding over something."
  },
  {
   "id": "1122415",
   "kind": "message",
   "speaker": "秘書",
   "jp": "本を読むことで現実から目をそむけ、[nl]イヤな物から、[nl]必死に遠ざかろうとしてるみたいで。",
-  "en": ""
+  "en": "It's as if she reads to look away from reality, and to get as far as she can from anything unpleasant."
  },
  {
   "id": "1122471",
   "kind": "message",
   "speaker": "秘書",
   "jp": "まぁ、一種の現実逃避ですね。",
-  "en": ""
+  "en": "Well, it's a kind of escapism, you see."
  },
  {
   "id": "1122491",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そうなんですか……。",
-  "en": ""
+  "en": "Is that right..."
  },
  {
   "id": "11224AF",
   "kind": "message",
   "speaker": "秘書",
   "jp": "だから隊長さんも、時間があれば、[nl]出来るだけ防人さんと、[nl]お話するようにしてあげて下さいね。",
-  "en": ""
+  "en": "So, Captain-san, whenever you have the time, please try to talk with Sakimori-san as much as you can, okay?"
  },
  {
   "id": "112250F",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "はぁ、そうは思っているんですけど。[nl]どうも操ちゃんとは、[nl]なかなか会話がかみ合わなくて……。",
-  "en": ""
+  "en": "Yeah, I've been meaning to. But Misao-chan and I never quite seem to be having the same conversation..."
  },
  {
   "id": "1122575",
   "kind": "message",
   "speaker": "秘書",
   "jp": "うふ。大丈夫ですよ、隊長さんなら。[nl]その優しさ、いつか、[nl]きっと防人さんにも伝わりますから。",
-  "en": ""
+  "en": "Teehee. You'll do just fine, Captain-san. One day that kindness of yours is sure to reach Sakimori-san, too."
  },
  {
   "id": "11225D5",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "だといいんですけど……。",
-  "en": ""
+  "en": "I sure hope so..."
  },
  {
   "id": "11225F7",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "とにかく、ゆっくり休んだ方がいいよ。[nl]保健室に操ちゃんがいること、[nl]オレの方から、先生に伝えておくから。",
-  "en": ""
+  "en": "Anyway, you'd better take a good rest. I'll let your teacher know you're here in the infirmary."
  },
  {
   "id": "1122667",
   "kind": "message",
   "speaker": "防人操",
   "jp": "ありがとう……ございます……。",
-  "en": ""
+  "en": "Thank you... very much..."
  },
  {
   "id": "1122689",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "それじゃ、これで。",
-  "en": ""
+  "en": "Well, I'll be going, then."
  },
  {
   "id": "11226AB",
   "kind": "message",
   "speaker": "秘書",
   "jp": "あ、もう行かれちゃうんですか？",
-  "en": ""
+  "en": "Oh, are you leaving already?"
  },
  {
   "id": "11226CD",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "はい。秘書さん、後はお願いします。",
-  "en": ""
+  "en": "Yes. Take good care of her, Secretary-san."
  },
  {
   "id": "112271B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（麗子さんにジュンさん、いるかな？）",
-  "en": ""
+  "en": "(I wonder if Reiko-san and June-san are in?)"
  },
  {
   "id": "1122772",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "こんにちはぁ、麗子さん。",
-  "en": ""
+  "en": "Hello there, Reiko-san."
  },
  {
   "id": "1122799",
   "kind": "message",
   "speaker": "朝霧麗子",
   "jp": "あら、隊長さんじゃないですかぁ？[nl]そう言えばですねぇ、さっきまで、[nl]私、保健室にいたんですけどぉ……。",
-  "en": ""
+  "en": "Oh my, if it isn't Captain-san! That reminds meee, I was in the infirmary until just now, and..."
  },
  {
   "id": "1122805",
   "kind": "message",
   "speaker": "朝霧麗子",
   "jp": "私と入れ替わりに、２年生の、[nl]防人さんがやって来られたんですよぉ。",
-  "en": ""
+  "en": "Just as I was leaving, that second-year girl, Sakimori-san, came in to take my plaaace."
  },
  {
   "id": "112284B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（え？　操ちゃんが保健室に？[nl]いったい、どうしたんだろう……？）",
-  "en": ""
+  "en": "(Huh? Misao-chan's in the infirmary? What the heck happened to her...?)"
  },
  {
   "id": "11228A8",
   "kind": "message",
   "speaker": "朝霧麗子",
   "jp": "あ、どうもですぅ、隊長さん。",
-  "en": ""
+  "en": "Oh, hellooo, Captain-san."
  },
  {
   "id": "11228C8",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "さっき麗子さん、保健室に行ってた、[nl]……って言われてましたけど、[nl]また、どこか体の調子が悪いんですか？",
-  "en": ""
+  "en": "Reiko-san, you said you were just in the infirmary... Are you feeling sick again?"
  },
  {
   "id": "1122936",
   "kind": "message",
   "speaker": "朝霧麗子",
   "jp": "いいえぇ、気になさらないで下さい。",
-  "en": ""
+  "en": "Oh nooo, please don't mind me."
  },
  {
   "id": "112295C",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そう言われても、気にしますよ。[nl]麗子さん、[nl]いつも保健室に行ってるし……。",
-  "en": ""
+  "en": "How can I not worry about it? You're always going to the infirmary, Reiko-san..."
  },
  {
   "id": "11229B0",
   "kind": "message",
   "speaker": "朝霧麗子",
   "jp": "あそこにいると落ち着くんですよぉ。[nl]私にとっては、[nl]避難所みたいな物ですからぁ……。",
-  "en": ""
+  "en": "I feel so calm when I'm there. To me, it's something like a shelterrr..."
  },
  {
   "id": "1122A0C",
   "kind": "message",
   "speaker": "朝霧麗子",
   "jp": "それより、せっかく来て頂いたんだし、[nl]もっと楽しいお話しませんか？[nl]たとえば、お正月、どうするかとかぁ。",
-  "en": ""
+  "en": "But since you came all this way, won't you talk about something nicer? Like what to do for New Year'sss?"
  },
  {
   "id": "1122A78",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ええ、そうですね。",
-  "en": ""
+  "en": "Yeah, good idea."
  },
  {
   "id": "1122A8C",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（でも避難所って、どういう意味だ？）",
-  "en": ""
+  "en": "(But what does she mean by a shelter?)"
  },
  {
   "id": "1122ABC",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（麗子さん……いるかな？）",
-  "en": ""
+  "en": "(I wonder... is Reiko-san in?)"
  },
  {
   "id": "1122AD8",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（あれ？　クラスの女子と一緒に、[nl]おしゃべりしてるみたいだ？[nl]今してるのは、音楽の話題かな？）",
-  "en": ""
+  "en": "(Huh? Looks like she's chatting with some girls from her class. Are they talking about music?)"
  },
  {
   "id": "1122B38",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（でも、やっぱり麗子さんだな。[nl]いつもの、あの調子だから、[nl]みんなと話題がかみ合ってないぞ？）",
-  "en": ""
+  "en": "(But that's Reiko-san for you. She's the same as ever, so she and the others keep talking past each other.)"
  },
  {
   "id": "1122B98",
@@ -1295,139 +1295,139 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（何か覗き見してるみたいだし、帰ろ）",
-  "en": ""
+  "en": "(I feel like I'm spying on her. Better go.)"
  },
  {
   "id": "1122BD6",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（麗子さん、まだ友達と話してる）",
-  "en": ""
+  "en": "(Reiko-san's still talking to her friends.)"
  },
  {
   "id": "1122BF8",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（うーん、年上の女性ばかりだし、[nl]どうも声をかけにくいな。[nl]仕方ない、ほかの場所に行くか……）",
-  "en": ""
+  "en": "(Hmm, they're all older girls. Kinda hard to butt in. Oh well, guess I'll go someplace else...)"
  },
  {
   "id": "1122C79",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ジュンさん、いらっしゃいますか？",
-  "en": ""
+  "en": "June-san, are you there?"
  },
  {
   "id": "1122CA8",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "マヌケな隊長さんが、何の用事？",
-  "en": ""
+  "en": "What does our dimwit Captain-san want?"
  },
  {
   "id": "1122CCA",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "マヌケ？　オレがですか？",
-  "en": ""
+  "en": "Dimwit? You mean me?"
  },
  {
   "id": "1122CEA",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "そう、あなたの事よ。",
-  "en": ""
+  "en": "Yes. I mean you."
  },
  {
   "id": "1122D06",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "悪のゲートキーパーと戦いながら、[nl]まんまと逃げられてしまった。[nl]それがマヌケでなくて、何なの？",
-  "en": ""
+  "en": "You fought the evil Gate Keeper, and you let him slip right through your fingers. If that isn't dimwitted, what is?"
  },
  {
   "id": "1122D68",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "う……。",
-  "en": ""
+  "en": "Urk..."
  },
  {
   "id": "1122D72",
   "kind": "choice",
   "jp": "怒る[opt]謝る",
-  "en": ""
+  "en": "Get angry[opt]Apologize"
  },
  {
   "id": "1122D8B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "いくら何でも、ヒドすぎますよ！[nl]月の石を守ろうと、[nl]みんなと必死になって戦ったのに！",
-  "en": ""
+  "en": "Come on, that's just too mean! We all fought like crazy to protect the moon rock!"
  },
  {
   "id": "1122DE7",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "必死なんて、言い訳にすぎないわ！[nl]結果だけが全てよ！[nl]苦労しなくても、敵に勝てばいいの！",
-  "en": ""
+  "en": "Trying hard is just an excuse! Results are everything! Effort is irrelevant, as long as you beat the enemy!"
  },
  {
   "id": "1122E45",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "月の石を守ろうとしたですって？[nl]そんなこと、どうでもいいわ！[nl]影山を倒せれば、それでいいのよ！",
-  "en": ""
+  "en": "To protect the moon rock, you say? I couldn't care less about that! All that matters is taking down Kageyama!"
  },
  {
   "id": "1122EA7",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "月の石より、影山を？",
-  "en": ""
+  "en": "Kageyama matters more than the moon rock?"
  },
  {
   "id": "1122EBD",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "どうしてジュンさんは、影山を、[nl]そんな目の仇にするんです！？[nl]理由があるんなら、教えて下さい！",
-  "en": ""
+  "en": "Why do you hate Kageyama so much, June-san!? If you've got a reason, please tell me!"
  },
  {
   "id": "1122F25",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "あなたには、関係のないことよ！",
-  "en": ""
+  "en": "That is no concern of yours!"
  },
  {
   "id": "1122F4F",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "たしかにジュンさんの言う通りです。[nl]オレの力不足でした。[nl]済みません。でも、次は必ず……。",
-  "en": ""
+  "en": "You're absolutely right, June-san. I wasn't good enough. I'm sorry. But next time, I swear..."
  },
  {
   "id": "1122FB1",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "は？　あきれた！　次ですって！？[nl]それは生きてたから言えるセリフね！[nl]戦場に、決して次はないのよ！？",
-  "en": ""
+  "en": "What? Unbelievable! Next time!? You can only say that because you lived! On a battlefield, there is no next time!"
  },
  {
   "id": "112301B",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "それに、何ですぐ謝ったりするの！？[nl]本当に必死で戦ったんなら、[nl]もっと自分に自信が持てるはずよ！？",
-  "en": ""
+  "en": "And why do you apologize so quickly!? If you truly fought with all you had, you'd have more faith in yourself!"
  },
  {
   "id": "1123083",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "あなたのこと、見損なったわ！",
-  "en": ""
+  "en": "I thought better of you than this!"
  },
  {
   "id": "11230A9",
@@ -1441,739 +1441,739 @@
   "kind": "message",
   "speaker": "ジュン",
   "jp": "もう行きなさい。私、機嫌が悪いの。",
-  "en": ""
+  "en": "Now leave. I'm in a bad mood."
  },
  {
   "id": "11230E4",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "判りました……失礼します……。",
-  "en": ""
+  "en": "All right... Excuse me..."
  },
  {
   "id": "112310B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（ジュンさん、機嫌が悪いみたいだし、[nl]また怒られてもイヤだしな。[nl]今日はもう、話しかけずにおくか……）",
-  "en": ""
+  "en": "(June-san seems to be in a bad mood, and I don't wanna get yelled at again. I'll leave her alone for today...)"
  },
  {
   "id": "1123173",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（でも最近のジュンさん、変だよな。[nl]最初に会った頃よりも、[nl]インベーダーに敵対心を燃やしてて）",
-  "en": ""
+  "en": "(June-san's been acting strange lately, though. She's way more fired up against the Invaders than when we met.)"
  },
  {
   "id": "11231F7",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（さてと、ここは特別コースだな）",
-  "en": ""
+  "en": "(Now then, this is the Special Course.)"
  },
  {
   "id": "112324B",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "あ、タイチョさんじゃないか！",
-  "en": ""
+  "en": "Oh, it's Cap'n-san!"
  },
  {
   "id": "112326B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あれ？　何かいいニオイがするぞ？",
-  "en": ""
+  "en": "Huh? Something sure smells good in here."
  },
  {
   "id": "1123295",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "うん、だいぶ寒くなってきたからネ！[nl]クラスのみんなのために、[nl]特製のブタまんを作ってたとこヨ！",
-  "en": ""
+  "en": "Yup, it getting pretty cold now! So Fei making special pork buns for everybody in class!"
  },
  {
   "id": "11232F9",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "へぇ、ブタまんかぁ。",
-  "en": ""
+  "en": "Wow, pork buns, huh?"
  },
  {
   "id": "112330F",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（しかし、教室でブタまんとは……）",
-  "en": ""
+  "en": "(But who makes pork buns in a classroom...?)"
  },
  {
   "id": "112333B",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "タイチョさんも食べて行くか！？[nl]最初の一個目、[nl]そろそろ、おいしくなった頃ヨ！",
-  "en": ""
+  "en": "Cap'n-san want some too? Very first one should be nice and yummy right about now!"
  },
  {
   "id": "112338F",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "いいね、いただこうかな。",
-  "en": ""
+  "en": "Sounds great. Don't mind if I do."
  },
  {
   "id": "11233A9",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（ん？）",
-  "en": ""
+  "en": "(Hm?)"
  },
  {
   "id": "11233B3",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（クラスの女生徒の視線が、オレに！？）",
-  "en": ""
+  "en": "(All the girls in class are staring at me!)"
  },
  {
   "id": "11233E1",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "どしたの、タイチョさん？",
-  "en": ""
+  "en": "What wrong, Cap'n-san?"
  },
  {
   "id": "11233FD",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あ、うん。",
-  "en": ""
+  "en": "Oh, yeah."
  },
  {
   "id": "1123409",
   "kind": "choice",
   "jp": "食べる[opt]遠慮しておく",
-  "en": ""
+  "en": "Eat it[opt]Pass it up"
  },
  {
   "id": "1123427",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "せっかくだし、一つ、もらおうかな。",
-  "en": ""
+  "en": "Well, since you're offering, I'll have one."
  },
  {
   "id": "1123453",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "はいな！　熱いから気を付けてネ！",
-  "en": ""
+  "en": "Okey-doke! It hot, so you be careful!"
  },
  {
   "id": "1123479",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "おっ？　たしかに熱いな、こりゃ？",
-  "en": ""
+  "en": "Whoa! It sure is hot, all right!"
  },
  {
   "id": "112349B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "もぐもぐ……。",
-  "en": ""
+  "en": "Munch, munch..."
  },
  {
   "id": "11234AB",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "おっ？　こりゃ温かくてウマイや！？[nl]中がトロッとしてて、[nl]街で売ってるのと、ぜんぜん違うぞ！？",
-  "en": ""
+  "en": "Hey! It's nice and warm, and it's delicious! The filling's all gooey. Nothing like the ones they sell in town!"
  },
  {
   "id": "1123513",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "そりゃそうだよ、フェイの特製だもん！",
-  "en": ""
+  "en": "Of course! It Fei's own special recipe!"
  },
  {
   "id": "112353D",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ふぅ、うまかったぁ。",
-  "en": ""
+  "en": "Whew, that hit the spot."
  },
  {
   "id": "1123553",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（う？　クラスの子から睨まれてる？[nl]最初の一個を、[nl]オレが横取りしちゃったんだもんな）",
-  "en": ""
+  "en": "(Ugh! Are her classmates glaring at me? Well, I did go and swipe the very first one...)"
  },
  {
   "id": "11235AB",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（何か……悪いことしたな……）",
-  "en": ""
+  "en": "(Now I feel kinda bad...)"
  },
  {
   "id": "11235D3",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "いや、クラスのみんなに配って、[nl]数が余ったら、[nl]オレ、食べさせてもらうからさ。",
-  "en": ""
+  "en": "Nah, hand 'em out to your class first. If there are any left over, then I'll have one."
  },
  {
   "id": "1123629",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "そっか、タイチョさん、優しいネ！[nl]みんなのこと考えて、[nl]最初の一個目、遠慮したんだネ！？",
-  "en": ""
+  "en": "Oh, Cap'n-san so nice! You think of everybody, so you leave very first one for them, right!?"
  },
  {
   "id": "1123685",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "うん、まあね。",
-  "en": ""
+  "en": "Yeah, something like that."
  },
  {
   "id": "112369D",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "あややー！　さすがオトナだネ！[nl]フェイ、タイチョさんのこと、[nl]ますます好きになっちゃったヨ！",
-  "en": ""
+  "en": "Ayayaaa! Cap'n-san real grown-up! Now Fei like Cap'n-san even more and more!"
  },
  {
   "id": "11236FD",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "フェイにそう言われると、嬉しいな。",
-  "en": ""
+  "en": "I'm happy to hear that from you, Fei."
  },
  {
   "id": "1123729",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "それじゃオレ、そろそろ帰るから。[nl]フェイ、肉マン作るので忙しそうだし。",
-  "en": ""
+  "en": "Well, I'd better get going. You look pretty busy making those meat buns, Fei."
  },
  {
   "id": "1123777",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "あややー、ごめんね、タイチョさん？",
-  "en": ""
+  "en": "Ayayaaa, Fei sorry, Cap'n-san."
  },
  {
   "id": "112379D",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "気にしなくてもいいよ、それじゃ。",
-  "en": ""
+  "en": "Don't worry about it. See you."
  },
  {
   "id": "11237D2",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "あやや、タイチョさんじゃないか？",
-  "en": ""
+  "en": "Ayaya, that you, Cap'n-san?"
  },
  {
   "id": "11237F6",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あれ、ブタまんの残りなんか持って、[nl]どこに行くつもりなんだい？[nl]もうすぐ授業、始まっちゃうだろ？",
-  "en": ""
+  "en": "Hey, where are you going with those leftover pork buns? Class is gonna start any minute, you know."
  },
  {
   "id": "1123860",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "あ、あのネ、そのネ、えっと。",
-  "en": ""
+  "en": "Uh, um, well, you see, um..."
  },
  {
   "id": "1123896",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あ、なるほど。判ったぞフェイ。[nl]体育館の裏で飼ってる、[nl]犬や猫に食べさせに行くんだな？",
-  "en": ""
+  "en": "Oh, I get it. I've got you figured out, Fei. You're gonna feed the dogs and cats you keep behind the gym, right?"
  },
  {
   "id": "11238F6",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "あややー、バレちゃったか？",
-  "en": ""
+  "en": "Ayayaaa, you find out, huh?"
  },
  {
   "id": "1123916",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "ほら、冬になって冷えて来たから、[nl]犬さんや猫さんにも、[nl]温かい物、食べてもらおう思って。",
-  "en": ""
+  "en": "See, now it's winter and getting cold, so Fei want Mr. Dog and Mr. Cat to eat something warm too."
  },
  {
   "id": "1123972",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "朝とかは、かなり冷え込むもんな。[nl]でも犬とか猫とか、[nl]こんなに寒いのに、大丈夫かい？",
-  "en": ""
+  "en": "Yeah, it gets pretty chilly in the mornings. But will the dogs and cats be all right in this cold?"
  },
  {
   "id": "11239CE",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "大丈夫だよ。ボロっちい毛布とか、[nl]段ボールの箱とか、[nl]フェイ、たくさん探して来たからネ。",
-  "en": ""
+  "en": "They okay! Fei go looking and find lots of ratty old blankets and cardboard boxes for them."
  },
  {
   "id": "1123A2A",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "フェイは、動物たちのお母さんだな。",
-  "en": ""
+  "en": "You're like a mother to those animals, Fei."
  },
  {
   "id": "1123A56",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "あややー、それ、とても嬉しいヨ。[nl]それじゃタイチョさん、[nl]ブタまん冷えるから、そろそろ行くネ。",
-  "en": ""
+  "en": "Ayayaaa, that make Fei real happy! Well, Cap'n-san, pork buns get cold, so Fei go now."
  },
  {
   "id": "1123AB8",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ああ、それじゃな。",
-  "en": ""
+  "en": "Yeah, see you later."
  },
  {
   "id": "1123AD7",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "何でもない！　何でもないヨ！",
-  "en": ""
+  "en": "It nothing! Nothing at all!"
  },
  {
   "id": "1123AF7",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（フェイの奴、慌ててるぞ？）",
-  "en": ""
+  "en": "(Fei sure is flustered.)"
  },
  {
   "id": "1123B1D",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "それじゃ、そろそろ行くヨ！",
-  "en": ""
+  "en": "Okay, Fei gotta go now!"
  },
  {
   "id": "1123B3E",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あ、フェイ！？",
-  "en": ""
+  "en": "Hey, Fei!?"
  },
  {
   "id": "1123B4E",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（いったい、何だったんだろう？[nl]まるで逃げるように、[nl]ピューッって行っちゃったぞ？）",
-  "en": ""
+  "en": "(What in the world was that about? She zipped right outta here like she was running away.)"
  },
  {
   "id": "1123BB1",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（フェイは、まだ戻って来てないか。[nl]待ってても仕方ないし、[nl]別の子の所にでも、行ってみるか）",
-  "en": ""
+  "en": "(Fei's not back yet, huh? No use waiting around. Maybe I'll go see one of the other girls.)"
  },
  {
   "id": "1123C35",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あれ？　雪乃ちゃんは？",
-  "en": ""
+  "en": "Huh? Where's Yukino-chan?"
  },
  {
   "id": "1123C53",
   "kind": "message",
   "speaker": "クラスメイト",
   "jp": "あ、北条さんはねぇ、さっきねぇ、[nl]プールの方に行ったみたいだよ。",
-  "en": ""
+  "en": "Oh, Hojo-san? Um, a little while ago, um, I think she went to the pool."
  },
  {
   "id": "1123C97",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そっか、ありがとう、お嬢ちゃん。",
-  "en": ""
+  "en": "I see. Thanks, little lady."
  },
  {
   "id": "1123CB9",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（でも、この寒いのにプール？）",
-  "en": ""
+  "en": "(But the pool, in this cold?)"
  },
  {
   "id": "1123CE8",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（雪乃ちゃんはプールか……[nl]うーん……寒そうだなぁ……）",
-  "en": ""
+  "en": "(So Yukino-chan's at the pool... Hmm... Sounds freezing...)"
  },
  {
   "id": "1123D3A",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ええっと、雪乃ちゃんは？",
-  "en": ""
+  "en": "Let's see, where's Yukino-chan?"
  },
  {
   "id": "1123D61",
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "私はここ。",
-  "en": ""
+  "en": "I am here."
  },
  {
   "id": "1123D6F",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "どうしたの、プールなんかに来て？[nl]もう１２月なんだから、[nl]こんな所にいると、カゼひいちゃうよ？",
-  "en": ""
+  "en": "What are you doing out at the pool? It's December already. You'll catch cold in a place like this."
  },
  {
   "id": "1123DD5",
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "いいの、私、カゼなんかひかない。",
-  "en": ""
+  "en": "It is fine. I do not catch colds."
  },
  {
   "id": "1123DF9",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そ、そうなの？",
-  "en": ""
+  "en": "Y-You don't?"
  },
  {
   "id": "1123E0F",
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "寒いの好き。池に氷が張るの好き。",
-  "en": ""
+  "en": "I like the cold. I like ice on the pond."
  },
  {
   "id": "1123E35",
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "寒いと、私の涙も凍り付く。",
-  "en": ""
+  "en": "In the cold, my tears freeze too."
  },
  {
   "id": "1123E55",
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "泣かなくてもいいから、寒いの好き。",
-  "en": ""
+  "en": "Then I need not weep. So I like the cold."
  },
  {
   "id": "1123E7B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "雪乃ちゃん……。",
-  "en": ""
+  "en": "Yukino-chan..."
  },
  {
   "id": "1123E95",
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "「わが背子を、今か今かと、[nl]い出見れば、[nl]沫雪ふれり、庭もほどろに……」",
-  "en": ""
+  "en": "\"Is he come? Is he come? I go out to look for my love.[nl]Light snow has fallen, thin upon the garden...\""
  },
  {
   "id": "1123EE3",
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "ずーっと、ずーっと昔の話。[nl]私、待っていたのに、[nl]いつの間にか、雪が降っていた。",
-  "en": ""
+  "en": "A tale of long, long ago. I was waiting, yet before I knew it, snow was falling."
  },
  {
   "id": "1123F39",
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "でも今は、雪の方を待っている。",
-  "en": ""
+  "en": "But now, it is the snow I wait for."
  },
  {
   "id": "1123F5D",
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "悲しいの、もうイヤだから。",
-  "en": ""
+  "en": "I want no more sorrow."
  },
  {
   "id": "1123F7B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "その時、誰を待っていたんだい？",
-  "en": ""
+  "en": "Who were you waiting for back then?"
  },
  {
   "id": "1123FA1",
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "……もう行く。",
-  "en": ""
+  "en": "...I go now."
  },
  {
   "id": "1123FB6",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "雪乃ちゃん？",
-  "en": ""
+  "en": "Yukino-chan?"
  },
  {
   "id": "1123FC6",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（うーん、どうも気になるよな。[nl]雪乃ちゃんの身に、[nl]昔、どんなことがあったんだろう？）",
-  "en": ""
+  "en": "(Hmm, that really bugs me. I wonder what happened to Yukino-chan way back when?)"
  },
  {
   "id": "1124033",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ちッ、また敵が現れたか！？",
-  "en": ""
+  "en": "Shoot, has the enemy shown up again!?"
  },
  {
   "id": "1124055",
   "kind": "message",
   "speaker": "秘書",
   "jp": "職員室から、特別委員の人に連絡します。",
-  "en": ""
+  "en": "This is the staff room, with a message for the special committee members."
  },
  {
   "id": "1124081",
   "kind": "message",
   "speaker": "秘書",
   "jp": "えー、特別委員の人たちは、大至急、[nl]指定の場所に集合して下さい。[nl]繰り返します。特別委員の人たちは……。",
-  "en": ""
+  "en": "Umm, special committee members, please gather at the designated place at once. I repeat. Special committee members..."
  },
  {
   "id": "11240FB",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "司令、今度はどんな事件です！？",
-  "en": ""
+  "en": "Commander, what's happened this time!?"
  },
  {
   "id": "1124126",
   "kind": "message",
   "speaker": "司令",
   "jp": "うむ。イージス諜報部の報告によると、[nl]都内を中心に、現在、[nl]気になる事件が二つ起こっている……。",
-  "en": ""
+  "en": "Hm. According to A.E.G.I.S. Intelligence, two troubling cases are now unfolding in and around Tokyo..."
  },
  {
   "id": "112418A",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "二つも？",
-  "en": ""
+  "en": "Two of them?"
  },
  {
   "id": "112419A",
   "kind": "message",
   "speaker": "司令",
   "jp": "まず一つは、首都高速道路だ。",
-  "en": ""
+  "en": "The first concerns the Metropolitan Expressway."
  },
  {
   "id": "11241C1",
   "kind": "message",
   "speaker": "司令",
   "jp": "この数週間、首都高速道路において、[nl]トラック、タクシーなど、[nl]数多くの車が謎の消失を遂げている。",
-  "en": ""
+  "en": "These past few weeks, a great many trucks, taxis and other vehicles have mysteriously vanished from the Expressway."
  },
  {
   "id": "1124225",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "首都高で！？",
-  "en": ""
+  "en": "From the Expressway!?"
  },
  {
   "id": "1124241",
   "kind": "message",
   "speaker": "朝霧麗子",
   "jp": "あらまぁ、大変ですぅ。",
-  "en": ""
+  "en": "Oh myyy, that's just awful."
  },
  {
   "id": "112425B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "どうしました、麗子さん？",
-  "en": ""
+  "en": "What's wrong, Reiko-san?"
  },
  {
   "id": "112427B",
   "kind": "message",
   "speaker": "朝霧麗子",
   "jp": "うちの父、会社の重役なんですけど、[nl]毎朝の通勤に、[nl]首都高を良く利用してるんですよぉ。",
-  "en": ""
+  "en": "My father is a company director, you see, and he takes the Expressway to work just about every mooorning."
  },
  {
   "id": "11242D5",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "麗子さんのお父さんが？",
-  "en": ""
+  "en": "Your father does, Reiko-san?"
  },
  {
   "id": "11242FB",
   "kind": "message",
   "speaker": "司令",
   "jp": "そしてもう一つ。",
-  "en": ""
+  "en": "And now the other."
  },
  {
   "id": "1124311",
   "kind": "message",
   "speaker": "司令",
   "jp": "丸の内のビル街に、謎の黒い影が現れ、[nl]財界人の乗った車が、[nl]次々に破壊される事件が発生している。",
-  "en": ""
+  "en": "A mysterious black shadow has appeared in the Marunouchi business district, destroying one tycoon's car after another."
  },
  {
   "id": "1124377",
   "kind": "message",
   "speaker": "司令",
   "jp": "警察はテロ事件と見ているが……。",
-  "en": ""
+  "en": "The police regard it as terrorism, but..."
  },
  {
   "id": "11243A7",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "謎の黒い影？",
-  "en": ""
+  "en": "A mysterious black shadow?"
  },
  {
   "id": "11243B9",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "間違いない、あいつよ、影山だわ！",
-  "en": ""
+  "en": "There's no mistake. It's him. It's Kageyama!"
  },
  {
   "id": "11243DF",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "司令、この任務、私にやらせて下さい！",
-  "en": ""
+  "en": "Commander, please assign this mission to me!"
  },
  {
   "id": "1124413",
   "kind": "message",
   "speaker": "司令",
   "jp": "いや、全ては隊長が決めることだ。",
-  "en": ""
+  "en": "No. That is entirely for the captain to decide."
  },
  {
   "id": "1124439",
   "kind": "message",
   "speaker": "司令",
   "jp": "[family]隊長。判断は君にまかせる。[nl]首都高と、丸の内。[nl]どちらに向かうか、選んでくれたまえ。",
-  "en": ""
+  "en": "Captain [family], I leave the decision to you. The Expressway or Marunouchi. Choose where you will go."
  },
  {
   "id": "1124491",
   "kind": "choice",
   "jp": "首都高[opt]丸の内",
-  "en": ""
+  "en": "The Expressway[opt]Marunouchi"
  },
  {
   "id": "11244AF",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "判りました！　隊長以下３名は、[nl]直ちに首都高へと向かい、[nl]謎の自動車消失事件を調査します！",
-  "en": ""
+  "en": "Yes, sir! The Captain's team of three will head straight for the Expressway and look into the vanishing cars!"
  },
  {
   "id": "1124519",
   "kind": "message",
   "speaker": "朝霧麗子",
   "jp": "ありがとうございます、隊長さん。",
-  "en": ""
+  "en": "Thank you so much, Captain-san."
  },
  {
   "id": "1124541",
   "kind": "message",
   "speaker": "朝霧麗子",
   "jp": "でも、あまり無茶はしないで下さいね。[nl]もし出来ることなら、[nl]私も付いて行きたい所ですけどぉ……。",
-  "en": ""
+  "en": "But please don't do anything too reckless. If only I could, I'd looove to come along with you..."
  },
  {
   "id": "11245A7",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "いえ、気にしなくてもいいですよ。",
-  "en": ""
+  "en": "It's okay, don't worry about it."
  },
  {
   "id": "11245D7",
   "kind": "message",
   "speaker": "司令",
   "jp": "よし、本隊は直ちに首都高に急行！[nl]残るメンバーは丸の内へ！[nl]事件の全容を、徹底的に調査するのだ！",
-  "en": ""
+  "en": "Very well. Main team, to the Expressway at once! The rest of you, to Marunouchi! Get to the bottom of this affair!"
  },
  {
   "id": "1124644",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "判りました！　隊長以下３名は、[nl]直ちに丸の内へ向かい、[nl]謎の爆破事件の調査を進めます！",
-  "en": ""
+  "en": "Yes, sir! The Captain's team of three will head straight for Marunouchi and look into the mystery bombings!"
  },
  {
   "id": "11246AA",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "少しは気がきくのね、隊長さん。",
-  "en": ""
+  "en": "So you do have some sense, Captain-san."
  },
  {
   "id": "11246D0",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "後は、この私をメンバーに加えなさい。[nl]あなたや他の子じゃ、[nl]ヤツは、影山は決して倒せない……。",
-  "en": ""
+  "en": "Now add me to your team. Neither you nor the other girls could ever defeat him. Not Kageyama..."
  },
  {
   "id": "1124734",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そう言われても……。",
-  "en": ""
+  "en": "Well, even if you say so..."
  },
  {
   "id": "1124758",
   "kind": "message",
   "speaker": "司令",
   "jp": "よし、本隊は直ちに丸の内へ急行！[nl]残るメンバーは首都高へ！[nl]事件の全容を、徹底的に調査するのだ！",
-  "en": ""
+  "en": "Very well. Main team, to Marunouchi at once! The rest of you, to the Expressway! Get to the bottom of this affair!"
  },
  {
   "id": "11247C5",
   "kind": "message",
   "speaker": "司令",
   "jp": "出撃せよ、ゲートキーパーズ！",
-  "en": ""
+  "en": "Move out, Gate Keepers!"
  }
 ]

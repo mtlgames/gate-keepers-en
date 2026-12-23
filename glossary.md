@@ -27,7 +27,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 近衛 | Konoe | - | - | Konoye |
 | かおる | Kaoru | - | - | - |
 | 防人 | Sakimori | - | the word is also an old "border guard" | - |
-| 操 | Misao | - | - | - |
+| 操ちゃん / 操さん | Misao | - | 操る is a verb: to control | - |
 | 朝霧 | Asagiri | - | - | - |
 | 麗子 | Reiko | - | - | - |
 | ジュン | June | - | June Thunders (D17) | Jun, Sanders |
@@ -53,6 +53,35 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 地獄パンツァ | Hell Panzer | - | Kaiser Kikai's last form | - |
 | サタンガンマ | Satan Gamma | - | Count Akuma's last form | - |
 | 光子脳 | Photon Brain | - | 結晶光子脳: the living moon rock; "crystal Photon Brain" where there is room | - |
+| アリュマージュ | Allumage | - | Francine Allumage | - |
+| 空中母艦 | airborne carrier | flying aircraft carrier | - | - |
+| 国立科学博物館 | National Science Museum | - | - | - |
+| 国立競技場 | National Stadium / Main Stadium | - | Main Stadium: only the map plate, for its width | - |
+| 万葉集 | Man'yoshu | - | - | - |
+| 週番 | class duty | - | - | - |
+| 洗脳ビールス | brainwashing virus | - | - | - |
+| ニュータウン | New Town | - | デーモンタウン = Demon Town | - |
+| サンジェルマン | Saint-Germain | - | - | - |
+| 宇宙魔人 | Space Fiend | - | - | - |
+| 日本グランプリ | Japan Grand Prix | - | - | - |
+| 諜報部 | Intelligence / intelligence division | - | A.E.G.I.S. Intelligence | - |
+| 隊長以下３名 | the Captain's team of three | - | - | - |
+| 凰妃玲 | Feng Feiling | Feiling Feng | the Chinese order stays, as she says it herself | - |
+| 大熊猫 | big bear-cat | giant panda | Fei's word, which Shun doesn't know; パンダ is panda | - |
+| 日焼け | tan / tanned | sunburn, sunburned | Kaoru, from training outdoors | - |
+| アームストロング船長 | Commander Armstrong | Captain Armstrong | - | - |
+| 契約者 | pact-holder | contractor | the prophecy about the Gates | - |
+| 殺人電波 | killer radio wave / killer wave | - | - | - |
+| 悪魔軍団 | Demon Corps | - | - | - |
+| 上海支部 | Shanghai Branch | - | - | - |
+| 補習授業 | make-up class | - | - | - |
+| 職員室 | staff room / Staff Room | faculty office, faculty room, teachers' room | as on the school map | - |
+| 氷雪の門 | Portal of Ice and Snow | - | Yukino's own old word for her Gate | - |
+| 大雪山監視所 | Daisetsuzan observation post | - | - | - |
+| 幹部 | executive / Executive | - | one of the Invaders' four executives | - |
+| 水爆 | H-bomb | - | - | - |
+| クソ虫 | maggot | - | Kageyama's insult | - |
+| 杏仁豆腐 | annin tofu | - | almond jelly | - |
 | ウサ次郎 | Usajiro | - | Reiko's rabbit puppet | - |
 | ウサ子 | Usako | - | Reiko's rabbit puppet | - |
 
@@ -60,7 +89,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | タイチョさん | Cap'n-san | - | Fei only | - |
-| 隊長 | Captain | - | captain of the Gate Keepers | Commander |
+| 隊長 | Captain | - | captain of the Gate Keepers; never "Commander", who is 司令 | - |
 | 先輩 | Senpai | - | capital S; 生沢先輩 = Ikusawa-senpai | Sempai |
 | しぇんぱい / しぇんぱーい | Shenpai / Shenpaaai / Shenpaai | - | Specs' lisp | - |
 | リーダー | Leader | - | Francine only | - |

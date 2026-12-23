@@ -118,256 +118,256 @@
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "くッ、出やがったな、インベーダーども！[nl]それにしても、何て早わざだ！[nl]もう駅の構内にまで入り込んでるなんて！",
-  "en": ""
+  "en": "Tch, there you are, Invaders! Man, they work fast, though! They've already gotten right inside the station!"
  },
  {
   "id": "2030001",
   "kind": "talk",
   "speaker": "近衛かおる",
   "jp": "気を付けてください、[family]先輩！[nl]いつ敵の増援が現れるか判りませんから！",
-  "en": ""
+  "en": "Please be careful, [family]-senpai! There's no telling when enemy reinforcements will show up!"
  },
  {
   "id": "2030002",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "あんまりカッカしちゃダメよ！[nl]ゲートは１回の戦いで、[nl]１回しか開けないんだから！",
-  "en": ""
+  "en": "Don't get so worked up! You can only open your Gate once in each battle, you know!"
  },
  {
   "id": "2030003",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "とにかく慎重に使うこと！　いいわね！？",
-  "en": ""
+  "en": "Just think before you use it! Got that!?"
  },
  {
   "id": "2030004",
   "kind": "talk",
   "speaker": "防人操",
   "jp": "インベーダー……まだまだどこかに……、[nl]戦力を隠しているかも……。[nl]最初は……力を温存しておかないと……。",
-  "en": ""
+  "en": "The Invaders... may still be hiding... more forces somewhere... At first... we should save our strength..."
  },
  {
   "id": "2030005",
   "kind": "talk",
   "speaker": "朝霧麗子",
   "jp": "あらまぁ、普通の敵さんだけですねぇ。[nl]まだ新幹線ロボさんって、[nl]完成していないんでしょうかぁぁ？",
-  "en": ""
+  "en": "Oh myyy, it's only the ordinary enemies. I wonder, is Bullet Robo-san not finished yeeet?"
  },
  {
   "id": "2030006",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "まあいいさ、新幹線にも負けない、[nl]超特急のスピードで、[nl]全ての敵を叩きつぶしてみせるぜ！",
-  "en": ""
+  "en": "Who cares! I'm gonna smash every last one of 'em at super-express speed, faster than the Shinkansen!"
  },
  {
   "id": "2030007",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ふぅ、何とか敵を倒せたみたいだな。",
-  "en": ""
+  "en": "Phew, looks like we managed to beat them."
  },
  {
   "id": "2030008",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "こ、これは！？　何の音だ！？[nl]まるで地球が震えているみたいだ！？",
-  "en": ""
+  "en": "Wh-What's this!? What's that noise!? It's like the whole Earth is shaking!?"
  },
  {
   "id": "2030009",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "こ、これがインベーダーの作り上げた、[nl]大都市破壊兵器「新幹線ロボ」か！？",
-  "en": ""
+  "en": "I-Is this the city-smashing weapon the Invaders built, the \"Bullet Robo\"!?"
  },
  {
   "id": "203000A",
   "kind": "talk",
   "speaker": "近衛かおる",
   "jp": "何て大きいの！？",
-  "en": ""
+  "en": "It's so huge!?"
  },
  {
   "id": "203000B",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "気を付けて、隊長！",
-  "en": ""
+  "en": "Be careful, Captain!"
  },
  {
   "id": "203000C",
   "kind": "talk",
   "speaker": "防人操",
   "jp": "まさに……恐怖の象徴のごとく……。",
-  "en": ""
+  "en": "It's like... the very symbol... of terror..."
  },
  {
   "id": "203000D",
   "kind": "talk",
   "speaker": "朝霧麗子",
   "jp": "あらぁ、象さんより大きいですねぇ。",
-  "en": ""
+  "en": "Oh myyy, it's bigger than an elephant, isn't it?"
  },
  {
   "id": "203000E",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "こんなヤツを野放しにしたら、日本中が、[nl]メチャクチャになってしまう！[nl]この東京駅で、ヤツを破壊しないと！",
-  "en": ""
+  "en": "If we let this thing run loose, it'll make a mess of all Japan! We've gotta destroy it right here in Tokyo Station!"
  },
  {
   "id": "203000F",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "くッ、あんな武器まで持ってるのか！",
-  "en": ""
+  "en": "Tch, it's even got a weapon like that!?"
  },
  {
   "id": "2030010",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ふぅ……危ない所だったぜ……。",
-  "en": ""
+  "en": "Phew... That was a close one..."
  },
  {
   "id": "2030011",
   "kind": "talk",
   "speaker": "機械将軍",
   "jp": "ふふン、たかが試作品のロボマシンに、[nl]これだけ手こずるとはな。[nl]しょせん、その程度の実力に過ぎぬか。",
-  "en": ""
+  "en": "Hmph! So much trouble with a mere prototype robo-machine! Then that is all your strength amounts to."
  },
  {
   "id": "2030012",
   "kind": "talk",
   "speaker": "機械将軍",
   "jp": "ゲートキーパーズ隊、恐るるに足らず。",
-  "en": ""
+  "en": "The Gate Keepers squad is nothing to fear."
  },
  {
   "id": "2030013",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "何者だ！？",
-  "en": ""
+  "en": "Who are you!?"
  },
  {
   "id": "2030014",
   "kind": "talk",
   "speaker": "機械将軍",
   "jp": "ハイル・ベーダー！",
-  "en": ""
+  "en": "Heil Invader!"
  },
  {
   "id": "2030015",
   "kind": "talk",
   "speaker": "機械将軍",
   "jp": "我が輩の名は、機械将軍！[nl]インベーダー機械化部隊を指揮する、[nl]最強にして、最高の幹部なり！",
-  "en": ""
+  "en": "I am Kaiser Kikai! Commander of the Invaders' mechanized forces, the mightiest and greatest executive of them all!"
  },
  {
   "id": "2030016",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "機械将軍……！？",
-  "en": ""
+  "en": "Kaiser Kikai...!?"
  },
  {
   "id": "2030017",
   "kind": "talk",
   "speaker": "機械将軍",
   "jp": "お前たちの実力、とくと見せてもらった。[nl]この次に会う時こそが、[nl]お前たち、ゲートキーパーズ最後の日。",
-  "en": ""
+  "en": "I have seen quite enough of your strength. The next time we meet shall be the last day of you Gate Keepers!"
  },
  {
   "id": "2030018",
   "kind": "talk",
   "speaker": "機械将軍",
   "jp": "そのことだけ、覚えておくがいい。",
-  "en": ""
+  "en": "That much, you would do well to remember."
  },
  {
   "id": "2030019",
   "kind": "talk",
   "speaker": "機械将軍",
   "jp": "ハイル・ベーダー！",
-  "en": ""
+  "en": "Heil Invader!"
  },
  {
   "id": "203001A",
   "kind": "retreat",
   "speaker": "浮矢瞬",
   "jp": "ま……まさか……ここまで来て、[nl]地球防衛に……失敗しちまうなんて！[nl]オ……オレは……隊長……失格……。",
-  "en": ""
+  "en": "N-No way... To come this far... and then fail at Earth defense! I... I'm... no good... as a captain..."
  },
  {
   "id": "203001B",
   "kind": "retreat",
   "speaker": "生沢ルリ子",
   "jp": "もうダメ！　あまりに傷が深すぎる！[nl]後はまかせたわ、隊長！[nl]あなたなら、きっと出来るはずよ！",
-  "en": ""
+  "en": "I can't go on! I'm hurt too badly! I'm leaving the rest to you, Captain! I know you can do it!"
  },
  {
   "id": "203001C",
   "kind": "retreat",
   "speaker": "近衛かおる",
   "jp": "そんな、私が負けちゃうなんて！？[nl]す、すみません隊長！[nl]地球防衛任務から、離脱します！",
-  "en": ""
+  "en": "No way, I can't have lost!? I-I'm sorry, Captain! Withdrawing from Earth defense duty!"
  },
  {
   "id": "203001D",
   "kind": "retreat",
   "speaker": "防人操",
   "jp": "言論統制……暴力による支配……。[nl]力に……負けました……。[nl]ひとまず……本部に帰還します……。",
-  "en": ""
+  "en": "Censorship... rule by violence... I lost... to brute force... Returning... to base for now..."
  },
  {
   "id": "203001E",
   "kind": "retreat",
   "speaker": "朝霧麗子",
   "jp": "あらまぁ、やられちゃいましたぁ？[nl]ちょっと目まいもしますのでぇ、[nl]後ろの方で、休んでいますねぇぇぇ。",
-  "en": ""
+  "en": "Oh myyy, did they get me? I feel a bit dizzy, so I'll just go and rest in the baaack, all right?"
  },
  {
   "id": "203001F",
   "kind": "retreat",
   "speaker": "ジュン",
   "jp": "くッ、この私が、何てザマなの！？[nl]悪いけど、後は頼んだわよ！[nl]隊長らしい所、見せてちょうだい！",
-  "en": ""
+  "en": "Tch! Me, in this sorry state!? I'm leaving the rest to you. Show me you can act like a captain!"
  },
  {
   "id": "2030020",
   "kind": "retreat",
   "speaker": "フェイ",
   "jp": "あやややややや！？　もうダメ！[nl]体ボロボロになっちゃたヨ！[nl]タイチョさん、後は頼んだからネ！",
-  "en": ""
+  "en": "Ayayaya!? No more! Fei is all beat up! Cap'n-san, you do the rest, okay?"
  },
  {
   "id": "2030021",
   "kind": "retreat",
   "speaker": "北条雪乃",
   "jp": "あ。",
-  "en": ""
+  "en": "Ah."
  },
  {
   "id": "2030022",
   "kind": "retreat",
   "speaker": "フランシーヌ",
   "jp": "アイムソーリー、リーダー！[nl]あまりにダメージ大きすぎマス！[nl]戦闘から、離脱させて下さい！",
-  "en": ""
+  "en": "I'm sorry, Leader! Ze damage, it is too big! Please, let me ride off from zis battle!"
  },
  {
   "id": "2030023",
   "kind": "objective",
   "jp": "本作戦の目的は、[nl]「全ての敵を撃破せよ！」[nl]です。頑張ってください。",
-  "en": ""
+  "en": "Mission objective: \"Defeat all the enemies!\" Good luck out there."
  },
  {
   "id": "2030024",
   "kind": "objective",
   "jp": "本作戦の新たな目的は、[nl]「新幹線ロボを破壊せよ！」[nl]です。頑張ってください。",
-  "en": ""
+  "en": "New mission objective: \"Destroy the Bullet Robo!\" Good luck out there."
  }
 ]

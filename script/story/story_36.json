@@ -4,90 +4,90 @@
   "kind": "message",
   "speaker": "秘書",
   "jp": "ここでは、[family]隊長が乗る、[nl]トヨタスポーツ８００について、[nl]詳しく解説していきましょう。",
-  "en": ""
+  "en": "Here I'd like to tell you all about the Toyota Sports 800, the car that Captain [family] drives."
  },
  {
   "id": "1230071",
   "kind": "message",
   "speaker": "秘書",
   "jp": "トヨタスポーツ８００は、[nl]昭和４０年（１９６５年）４月に、[nl]トヨタ自動車から発売されました。",
-  "en": ""
+  "en": "The Toyota Sports 800 was put on sale by Toyota in April 1965."
  },
  {
   "id": "12300CF",
   "kind": "message",
   "speaker": "秘書",
   "jp": "当時はマイカーブームまっさかり。[nl]今では聞きなれない「マイカー」とは、[nl]ＭＹ・ＣＡＲ、つまり自家用車のこと。",
-  "en": ""
+  "en": "The \"my car\" boom was at its height. You don't hear that phrase much now, but \"my car\" meant a car of your own."
  },
  {
   "id": "123013D",
   "kind": "message",
   "speaker": "秘書",
   "jp": "今では当たり前の自家用車ですが、[nl]当時、車を持つことは、[nl]多くの家庭での「夢」だったのです。",
-  "en": ""
+  "en": "Owning a car is nothing special today, but back then it was the \"dream\" of a great many families."
  },
  {
   "id": "123019B",
   "kind": "message",
   "speaker": "秘書",
   "jp": "そして日本の自動車メーカーは、[nl]各社、その独自性を打ち出し、[nl]多くのスポーツカーを生み出しました。",
-  "en": ""
+  "en": "And Japan's car makers, each showing off a style of its own, brought out sports car after sports car."
  },
  {
   "id": "1230204",
   "kind": "message",
   "speaker": "秘書",
   "jp": "ホンダが、ＤＯＨＣエンジンを搭載した、[nl]「Ｓ５００」を発売したのが、[nl]昭和３８年（１９６３年）のこと。",
-  "en": ""
+  "en": "Honda put its S500, with a DOHC engine, on sale in 1963."
  },
  {
   "id": "123026C",
   "kind": "message",
   "speaker": "秘書",
   "jp": "マツダは昭和４２年（１９６７年）に、[nl]ロータリーエンジンを積む最初の国産車、[nl]「コスモスポーツ」を発売します。",
-  "en": ""
+  "en": "In 1967, Mazda released the Cosmo Sport, the first Japanese car with a rotary engine."
  },
  {
   "id": "12302DC",
   "kind": "message",
   "speaker": "秘書",
   "jp": "また日産は、昭和４４年（１９６９年）、[nl]人気のモデル、スカイラインに、[nl]高性能版の「ＧＴ－Ｒ」を追加しました。",
-  "en": ""
+  "en": "And in 1969, Nissan added a high-performance version, the GT-R, to its popular Skyline."
  },
  {
   "id": "123034C",
   "kind": "message",
   "speaker": "秘書",
   "jp": "そんな中、トヨタスポーツ８００は、[nl]同社の「パブリカ」のエンジンを流用した、言ってみれば低価格スポーツカーで……、",
-  "en": ""
+  "en": "Among these, the Toyota Sports 800 was, so to speak, a budget sports car, with an engine from Toyota's Publica..."
  },
  {
   "id": "12303C2",
   "kind": "message",
   "speaker": "秘書",
   "jp": "性能的には、同時期のライバルたちに、[nl]いささか劣っていた部分もあります。",
-  "en": ""
+  "en": "So in performance, it did fall a little short of its rivals of the time."
  },
  {
   "id": "123040C",
   "kind": "message",
   "speaker": "秘書",
   "jp": "しかし６００キロを切る超軽量ボディと、[nl]優れた空力デザインを武器に、[nl]多くのレースで優れた成績を残しました。",
-  "en": ""
+  "en": "But with a superlight body of under 600 kilos and fine aerodynamic design, it did splendidly in a great many races."
  },
  {
   "id": "123047F",
   "kind": "message",
   "speaker": "秘書",
   "jp": "スポーツカーはエンジン性能ではなく、[nl]バランスが大事、ということですね。",
-  "en": ""
+  "en": "In other words, what matters in a sports car isn't engine power, it's balance!"
  },
  {
   "id": "12304CB",
   "kind": "message",
   "speaker": "秘書",
   "jp": "また同じ時期、トヨタ自動車は、[nl]当時の日本の技術水準の頂点を極めた、[nl]トヨタ２０００ＧＴを送り出しています。",
-  "en": ""
+  "en": "In the same period, Toyota also brought out the Toyota 2000GT, the very peak of Japanese technology at the time."
  }
 ]

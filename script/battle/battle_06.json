@@ -88,172 +88,172 @@
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "これは、ただの事故じゃない！？[nl]何か強力な武器で、[nl]一瞬のもとに破壊されたみたいだ！？",
-  "en": ""
+  "en": "This is no ordinary accident!? It's like some powerful weapon wiped them out in a split second!?"
  },
  {
   "id": "2060001",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "やはり、インベーダーの仕業か！",
-  "en": ""
+  "en": "So it was the Invaders!"
  },
  {
   "id": "2060002",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "よし、全ての敵を倒したみたいだな！[nl]この程度の数の敵なら、[nl]朝飯前の、チョチョイのチョイだぜ！",
-  "en": ""
+  "en": "All right, looks like we got every last enemy! This many? Heck, I could do that before breakfast! Easy as pie!"
  },
  {
   "id": "2060003",
   "kind": "talk",
   "speaker": "機械将軍",
   "jp": "ハイル・ベーダー！",
-  "en": ""
+  "en": "Heil Invader!"
  },
  {
   "id": "2060004",
   "kind": "talk",
   "speaker": "機械将軍",
   "jp": "ふッふッふッ、いい気な物だな！？",
-  "en": ""
+  "en": "Heh heh heh, quite pleased with yourself, are you!?"
  },
  {
   "id": "2060005",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "キサマは、機械将軍！？",
-  "en": ""
+  "en": "You! Kaiser Kikai!?"
  },
  {
   "id": "2060006",
   "kind": "talk",
   "speaker": "機械将軍",
   "jp": "愚かなゲートキーパーどもよ！[nl]この東名高速道路が、[nl]お前たちの、墓場となるのだ！",
-  "en": ""
+  "en": "Foolish Gate Keepers! This Tomei Expressway shall be your graveyard!"
  },
  {
   "id": "2060007",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "どういうことだ！？",
-  "en": ""
+  "en": "What do you mean by that!?"
  },
  {
   "id": "2060008",
   "kind": "talk",
   "speaker": "機械将軍",
   "jp": "知りたければ、ついて来るが良い！",
-  "en": ""
+  "en": "If you wish to know, then follow me!"
  },
  {
   "id": "2060009",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "逃げたな、機械将軍め！？",
-  "en": ""
+  "en": "Kaiser Kikai's running away!?"
  },
  {
   "id": "206000A",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "こちら[family]、聞こえますか！？[nl]これよりインベーダーの幹部、[nl]機械将軍の追跡行に移ります！",
-  "en": ""
+  "en": "This is [family], do you read me!? I'm going after Kaiser Kikai, the Invader executive!"
  },
  {
   "id": "206000B",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "こちら極東支部、了解しました！[nl]でも、十分に気を付けて下さいね！[nl]罠の可能性もありますから！",
-  "en": ""
+  "en": "This is the Far East Branch, roger that! But please, please be careful! It might be a trap!"
  },
  {
   "id": "206000C",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "大丈夫ですよ、秘書さん！",
-  "en": ""
+  "en": "I'll be fine, Secretary-san!"
  },
  {
   "id": "206000D",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "何があろうと、負けたりしません！[nl]オレ達は、地球防衛の切り札、[nl]ゲートキーパーズなんですから！",
-  "en": ""
+  "en": "No matter what happens, we won't lose! 'Cause we're Earth defense's ace in the hole, the Gate Keepers!"
  },
  {
   "id": "206000E",
   "kind": "retreat",
   "speaker": "浮矢瞬",
   "jp": "ま……まさか……ここまで来て、[nl]地球防衛に……失敗しちまうなんて！[nl]オ……オレは……隊長……失格……。",
-  "en": ""
+  "en": "N-No way... To come this far... and then fail at Earth defense! I... I'm... no good... as a captain..."
  },
  {
   "id": "206000F",
   "kind": "retreat",
   "speaker": "生沢ルリ子",
   "jp": "もうダメ！　あまりに傷が深すぎる！[nl]後はまかせたわ、隊長！[nl]あなたなら、きっと出来るはずよ！",
-  "en": ""
+  "en": "I can't go on! I'm hurt too badly! I'm leaving the rest to you, Captain! I know you can do it!"
  },
  {
   "id": "2060010",
   "kind": "retreat",
   "speaker": "近衛かおる",
   "jp": "そんな、私が負けちゃうなんて！？[nl]す、すみません隊長！[nl]地球防衛任務から、離脱します！",
-  "en": ""
+  "en": "No way, I can't have lost!? I-I'm sorry, Captain! Withdrawing from Earth defense duty!"
  },
  {
   "id": "2060011",
   "kind": "retreat",
   "speaker": "防人操",
   "jp": "言論統制……暴力による支配……。[nl]力に……負けました……。[nl]ひとまず……本部に帰還します……。",
-  "en": ""
+  "en": "Censorship... rule by violence... I lost... to brute force... Returning... to base for now..."
  },
  {
   "id": "2060012",
   "kind": "retreat",
   "speaker": "朝霧麗子",
   "jp": "あらまぁ、やられちゃいましたぁ？[nl]ちょっと目まいもしますのでぇ、[nl]後ろの方で、休んでいますねぇぇぇ。",
-  "en": ""
+  "en": "Oh myyy, did they get me? I feel a bit dizzy, so I'll just go and rest in the baaack, all right?"
  },
  {
   "id": "2060013",
   "kind": "retreat",
   "speaker": "ジュン",
   "jp": "くッ、この私が、何てザマなの！？[nl]悪いけど、後は頼んだわよ！[nl]隊長らしい所、見せてちょうだい！",
-  "en": ""
+  "en": "Tch! Me, in this sorry state!? I'm leaving the rest to you. Show me you can act like a captain!"
  },
  {
   "id": "2060014",
   "kind": "retreat",
   "speaker": "フェイ",
   "jp": "あやややややや！？　もうダメ！[nl]体ボロボロになっちゃたヨ！[nl]タイチョさん、後は頼んだからネ！",
-  "en": ""
+  "en": "Ayayaya!? No more! Fei is all beat up! Cap'n-san, you do the rest, okay?"
  },
  {
   "id": "2060015",
   "kind": "retreat",
   "speaker": "北条雪乃",
   "jp": "あ。",
-  "en": ""
+  "en": "Ah."
  },
  {
   "id": "2060016",
   "kind": "retreat",
   "speaker": "フランシーヌ",
   "jp": "アイムソーリー、リーダー！[nl]あまりにダメージ大きすぎマス！[nl]戦闘から、離脱させて下さい！",
-  "en": ""
+  "en": "I'm sorry, Leader! Ze damage, it is too big! Please, let me ride off from zis battle!"
  },
  {
   "id": "2060017",
   "kind": "objective",
   "jp": "本作戦の目的は、[nl]「全ての敵を撃破せよ！」[nl]です。頑張ってください。",
-  "en": ""
+  "en": "Mission objective: \"Defeat all the enemies!\" Good luck out there."
  },
  {
   "id": "2060018",
   "kind": "objective",
   "jp": "変更無し",
-  "en": ""
+  "en": "No change"
  }
 ]

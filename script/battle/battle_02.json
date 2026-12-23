@@ -142,105 +142,105 @@
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "行くぜ、ルリっぺ！",
-  "en": ""
+  "en": "Let's go, Rurippe!"
  },
  {
   "id": "2020001",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "気を付けて、敵の数は多いわ！[nl]いつ増援が現れるかどうか判らない！[nl]ゲートを使う時は、慎重にね！",
-  "en": ""
+  "en": "Be careful, there are a lot of them! And there's no telling when reinforcements will come! Think before you use your Gate!"
  },
  {
   "id": "2020002",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ぞうえん……って！？",
-  "en": ""
+  "en": "Rein-force-whats!?"
  },
  {
   "id": "2020003",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "増援！　新しい敵が現れることよ！",
-  "en": ""
+  "en": "Reinforcements! It means new enemies showing up!"
  },
  {
   "id": "2020004",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "とにかく、行くわよ！",
-  "en": ""
+  "en": "Anyway, let's go!"
  },
  {
   "id": "2020005",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "何だぁ！？　まさか新しい敵か！？[nl]これがルリっぺの言ってた増援かよ！？",
-  "en": ""
+  "en": "What the!? Don't tell me it's new enemies!? Are these the reinforcements you talked about, Rurippe!?"
  },
  {
   "id": "2020006",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "気を付けて、まだまだ来るわ！",
-  "en": ""
+  "en": "Be careful, there are more on the way!"
  },
  {
   "id": "2020007",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ちッ、また増援が現れやがった！？[nl]いくら倒しても、これじゃキリがないぜ！",
-  "en": ""
+  "en": "Tch, more reinforcements!? No matter how many we beat, there's no end to 'em!"
  },
  {
   "id": "2020008",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "くそっ、また出やがった！？",
-  "en": ""
+  "en": "Darn it, more of them!?"
  },
  {
   "id": "2020009",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "違うわ……あれは！？",
-  "en": ""
+  "en": "No... Those are...!?"
  },
  {
   "id": "202000A",
   "kind": "talk",
   "speaker": "朝霧麗子",
   "jp": "すみませんでしたぁ。裏門にいる、[nl]別の敵さんに、手間取っちゃってぇ。",
-  "en": ""
+  "en": "We're sorryyy. Some other enemies at the back gate kept us ever so busyyy."
  },
  {
   "id": "202000B",
   "kind": "talk",
   "speaker": "近衛かおる",
   "jp": "でも、もう安心です！",
-  "en": ""
+  "en": "But you can relax now!"
  },
  {
   "id": "202000C",
   "kind": "talk",
   "speaker": "近衛かおる",
   "jp": "残るインベーダーは、ここにいる、[nl]５体だけです！[nl]さあ、一気にやっつけましょう！",
-  "en": ""
+  "en": "The only Invaders left are the 5 right here! Come on, let's finish them off all at once!"
  },
  {
   "id": "202000D",
   "kind": "talk",
   "speaker": "防人操",
   "jp": "もう……逃げ道はないから……。",
-  "en": ""
+  "en": "There's... no escape for you now..."
  },
  {
   "id": "202000E",
   "kind": "talk",
   "speaker": "朝霧麗子",
   "jp": "さあ、最初にやられたいのは、[nl]どこの誰でしょうかぁぁぁぁ？",
-  "en": ""
+  "en": "Now then, who would like to be beaten firrrst?"
  },
  {
   "id": "202000F",
@@ -254,123 +254,123 @@
   "kind": "talk",
   "speaker": "ブラックマン",
   "jp": "敵戦力増大。戦闘レベル上昇。[nl]任務達成確率、０．３パーセント以下。[nl]これより、戦線より強制離脱する。",
-  "en": ""
+  "en": "Enemy strength increased. Combat level rising. Probability of mission success: under 0.3 percent. Commencing forced withdrawal."
  },
  {
   "id": "2020011",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "何だ？　連中、シッポを巻いて、[nl]いちもくさんに逃げて行ったぞ？",
-  "en": ""
+  "en": "What the? Those guys just turned tail and ran for it, fast as they could go!"
  },
  {
   "id": "2020012",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "敵ながら、見事な引き際だわ。[nl]勝てないと知るやいなや、[nl]すぐに、戦場から離脱するなんて。",
-  "en": ""
+  "en": "They're the enemy, but that was a splendid retreat. The moment they knew they couldn't win, they pulled right out."
  },
  {
   "id": "2020013",
   "kind": "talk",
   "speaker": "司令",
   "jp": "聞こえるかね、[family]君。[nl]ありがとう。君たちのおかげで、[nl]全ての敵を撃退することが出来た。",
-  "en": ""
+  "en": "Can you hear me, [family]-kun? Thank you. Because of all of you, we were able to drive off every last enemy."
  },
  {
   "id": "2020014",
   "kind": "talk",
   "speaker": "司令",
   "jp": "任務完了だ。",
-  "en": ""
+  "en": "Mission accomplished."
  },
  {
   "id": "2020015",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "はい、判りました！",
-  "en": ""
+  "en": "Yes, sir! Got it!"
  },
  {
   "id": "2020016",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "（でも……あの３人の女の子は……？）",
-  "en": ""
+  "en": "(But... who are those three girls...?)"
  },
  {
   "id": "2020017",
   "kind": "retreat",
   "speaker": "浮矢瞬",
   "jp": "何だかよく判らないうちに……[nl]オレ、やられちまったのか……[nl]なんで……こんな……め……に……",
-  "en": ""
+  "en": "I don't even know what happened... Did they... get me...? Why... did this... have to..."
  },
  {
   "id": "2020018",
   "kind": "retreat",
   "speaker": "生沢ルリ子",
   "jp": "この程度の敵に負けるなんて！？[nl]ゴメンなさい[family]くん。後はお願い。[nl]頑張ってね。あなたの力、信じてるから！",
-  "en": ""
+  "en": "I lost to enemies like these!? I'm sorry, [family]-kun. Take over for me. Good luck. I believe in your power!"
  },
  {
   "id": "2020019",
   "kind": "retreat",
   "speaker": "近衛かおる",
   "jp": "そんな、私が負けちゃうなんて！？[nl]す、すみません隊長！[nl]地球防衛任務から、離脱します！",
-  "en": ""
+  "en": "No way, I can't have lost!? I-I'm sorry, Captain! Withdrawing from Earth defense duty!"
  },
  {
   "id": "202001A",
   "kind": "retreat",
   "speaker": "防人操",
   "jp": "言論統制……暴力による支配……。[nl]力に……負けました……。[nl]ひとまず……本部に帰還します……。",
-  "en": ""
+  "en": "Censorship... rule by violence... I lost... to brute force... Returning... to base for now..."
  },
  {
   "id": "202001B",
   "kind": "retreat",
   "speaker": "朝霧麗子",
   "jp": "あらまぁ、やられちゃいましたぁ？[nl]ちょっと目まいもしますのでぇ、[nl]後ろの方で、休んでいますねぇぇぇ。",
-  "en": ""
+  "en": "Oh myyy, did they get me? I feel a bit dizzy, so I'll just go and rest in the baaack, all right?"
  },
  {
   "id": "202001C",
   "kind": "retreat",
   "speaker": "ジュン",
   "jp": "くッ、この私が、何てザマなの！？[nl]悪いけど、後は頼んだわよ！[nl]隊長らしい所、見せてちょうだい！",
-  "en": ""
+  "en": "Tch! Me, in this sorry state!? I'm leaving the rest to you. Show me you can act like a captain!"
  },
  {
   "id": "202001D",
   "kind": "retreat",
   "speaker": "フェイ",
   "jp": "あやややややや！？　もうダメ！[nl]体ボロボロになっちゃたヨ！[nl]タイチョさん、後は頼んだからネ！",
-  "en": ""
+  "en": "Ayayaya!? No more! Fei is all beat up! Cap'n-san, you do the rest, okay?"
  },
  {
   "id": "202001E",
   "kind": "retreat",
   "speaker": "北条雪乃",
   "jp": "あ。",
-  "en": ""
+  "en": "Ah."
  },
  {
   "id": "202001F",
   "kind": "retreat",
   "speaker": "フランシーヌ",
   "jp": "アイムソーリー、リーダー！[nl]あまりにダメージ大きすぎマス！[nl]戦闘から、離脱させて下さい！",
-  "en": ""
+  "en": "I'm sorry, Leader! Ze damage, it is too big! Please, let me ride off from zis battle!"
  },
  {
   "id": "2020020",
   "kind": "objective",
   "jp": "本作戦の目的は、[nl]「全ての敵を撃破せよ！」[nl]です。頑張ってください。",
-  "en": ""
+  "en": "Mission objective: \"Defeat all the enemies!\" Good luck out there."
  },
  {
   "id": "2020021",
   "kind": "objective",
   "jp": "作戦変更なし",
-  "en": ""
+  "en": "No change of plan"
  }
 ]

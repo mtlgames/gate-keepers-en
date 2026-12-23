@@ -196,214 +196,214 @@
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "よし、これより暗黒の塔に突入する！",
-  "en": ""
+  "en": "All right, we're going into the Dark Tower!"
  },
  {
   "id": "21A0001",
   "kind": "talk",
   "speaker": "幽霊少女",
   "jp": "うふふ。そう上手くいくかしら？",
-  "en": ""
+  "en": "Teehee. You think it'll be that easy?"
  },
  {
   "id": "21A0002",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "お前は、幽霊少女！？",
-  "en": ""
+  "en": "You're... Ghost Girl!?"
  },
  {
   "id": "21A0003",
   "kind": "talk",
   "speaker": "幽霊少女",
   "jp": "うふふ、楽しい楽しい最後の遊び。[nl]人類かインベーダーか。[nl]それぞれの、未来と命を賭けて……。",
-  "en": ""
+  "en": "Teehee, it's the last game, and it's so much fun! Humans or Invaders? We're all betting our futures and our lives..."
  },
  {
   "id": "21A0004",
   "kind": "talk",
   "speaker": "幽霊少女",
   "jp": "さあ！　楽しい、楽しい、[nl]殺し合いの始まりよ！[nl]みんな、一緒に遊びましょ！",
-  "en": ""
+  "en": "Come on! The fun, fun killing is about to start! Let's all play together!"
  },
  {
   "id": "21A0005",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ここで足止めを喰うわけにはいかない！[nl]全員、最大のゲート能力で応戦！[nl]例の攻撃を使われる前に、一気に叩く！",
-  "en": ""
+  "en": "We can't get held up here! Everybody, fight back with your Gates at full power! Hit her fast, before she uses that attack!"
  },
  {
   "id": "21A0006",
   "kind": "talk",
   "speaker": "近衛かおる",
   "jp": "了解です、先輩！",
-  "en": ""
+  "en": "Roger, Senpai!"
  },
  {
   "id": "21A0007",
   "kind": "talk",
   "speaker": "フランシーヌ",
   "jp": "判りましたデース！",
-  "en": ""
+  "en": "Yes sirree, I understand!"
  },
  {
   "id": "21A0008",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "行きましょう、隊長！",
-  "en": ""
+  "en": "Let's go, Captain!"
  },
  {
   "id": "21A0009",
   "kind": "talk",
   "speaker": "防人操",
   "jp": "頑張ります……。",
-  "en": ""
+  "en": "I'll... do my best..."
  },
  {
   "id": "21A000A",
   "kind": "talk",
   "speaker": "朝霧麗子",
   "jp": "はぃぃ、まかせてくださいぃぃ。",
-  "en": ""
+  "en": "Yesss, please leave it to meee."
  },
  {
   "id": "21A000B",
   "kind": "talk",
   "speaker": "ジュン",
   "jp": "隊長こそ、遅れないでよ！",
-  "en": ""
+  "en": "Just see that you keep up, Captain!"
  },
  {
   "id": "21A000C",
   "kind": "talk",
   "speaker": "フェイ",
   "jp": "イケイケのハレハレだヨ！",
-  "en": ""
+  "en": "Go, go, go! Hip hip hooray!"
  },
  {
   "id": "21A000D",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "生き死にを、遊びにするの、[nl]許せないから。[nl]私も、ヒサメも、力尽きるまで戦う。",
-  "en": ""
+  "en": "You make a game of life and death. I cannot forgive that. Hisame and I will fight until our strength is gone."
  },
  {
   "id": "21A000E",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "行くぞ、地球防衛開始だ！",
-  "en": ""
+  "en": "Let's go! Commence Earth defense!"
  },
  {
   "id": "21A000F",
   "kind": "talk",
   "speaker": "幽霊少女",
   "jp": "あら？　私、やられちゃったの？[nl]そんなの、おかしいわ？[nl]どうして？　どうしてなの？",
-  "en": ""
+  "en": "Huh? Did I get beaten? But that's not right. Why? Why did I?"
  },
  {
   "id": "21A0010",
   "kind": "talk",
   "speaker": "幽霊少女",
   "jp": "こんなの、ぜんぜん楽しくない。[nl]遊びなんかじゃない。[nl]だって、とっても痛いじゃない？",
-  "en": ""
+  "en": "This isn't any fun at all. This isn't a game. I mean, it hurts so much!"
  },
  {
   "id": "21A0011",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "当たり前だ！　人の生き死にが、[nl]遊びであってたまるものか！",
-  "en": ""
+  "en": "Of course it does! People's lives and deaths aren't some kind of game!"
  },
  {
   "id": "21A0012",
   "kind": "talk",
   "speaker": "幽霊少女",
   "jp": "そんなの、誰も、教えて、くれなかった。",
-  "en": ""
+  "en": "Nobody... ever... told me... that."
  },
  {
   "id": "21A0013",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "く……何とか倒せたか……。",
-  "en": ""
+  "en": "Tch... We managed to beat her somehow..."
  },
  {
   "id": "21A0014",
   "kind": "retreat",
   "speaker": "浮矢瞬",
   "jp": "ゲートロボの力を……手に入れながら……、[nl]こんな所で……やられちまうなんて。[nl]やはり……オレは……隊長……失格……。",
-  "en": ""
+  "en": "I finally get... the power of a Gate Robo... and I go down... in a place like this. I guess... I'm no good... as a captain..."
  },
  {
   "id": "21A0015",
   "kind": "retreat",
   "speaker": "生沢ルリ子",
   "jp": "ご……ごめんね……[family]隊長……。[nl]あなたのそばに……いたかったけど。[nl]一足先に……本部に帰還……するわ……。",
-  "en": ""
+  "en": "I-I'm sorry... Captain [family]... I wanted... to stay by your side... I'll head back... to base... ahead of you..."
  },
  {
   "id": "21A0016",
   "kind": "retreat",
   "speaker": "近衛かおる",
   "jp": "く……絶対に負けたくなかったのに……、[nl]何で……これくらいのことで？[nl]すみません……ひとまず脱出します……。",
-  "en": ""
+  "en": "Ngh... I didn't want to lose, no matter what... Why... from just this...? I'm sorry... I'm pulling out for now..."
  },
  {
   "id": "21A0017",
   "kind": "retreat",
   "speaker": "防人操",
   "jp": "あ……なぜ私が……私だけが……。[nl]……こんな……目に合わなきゃ。[nl]どうせ……私は……誰から……も……。",
-  "en": ""
+  "en": "Ah... Why me... Why am I the only one... who has to go through this...? Nobody... would... anyway..."
  },
  {
   "id": "21A0018",
   "kind": "retreat",
   "speaker": "朝霧麗子",
   "jp": "あらまぁ……傷を負いすぎましたぁ……？[nl]離脱しても……いいですよねぇ……。[nl]私なんかがいても……皆さんの迷惑に……。",
-  "en": ""
+  "en": "Oh myyy... Am I hurt too badly...? I may withdraw... mayn't I...? I'd only be... in everyone's way..."
  },
  {
   "id": "21A0019",
   "kind": "retreat",
   "speaker": "ジュン",
   "jp": "く……たかが……この程度の攻撃で……、[nl]戦場を……離脱するようじゃ……、[nl]ジョニーのかたきは……討てない……。",
-  "en": ""
+  "en": "Ngh... If a mere attack like this... drives me from the battlefield... I can never... avenge Johnny..."
  },
  {
   "id": "21A001A",
   "kind": "retreat",
   "speaker": "フェイ",
   "jp": "ご……ごめんネ……お兄ちゃん……。[nl]ちょっと……やられすぎちゃった。[nl]先にお家に……帰てる……から……。",
-  "en": ""
+  "en": "S-Sorry... Big Brother... Fei get beat up... little too much. Fei go home... first... okay...?"
  },
  {
   "id": "21A001B",
   "kind": "retreat",
   "speaker": "北条雪乃",
   "jp": "さよなら。",
-  "en": ""
+  "en": "Farewell."
  },
  {
   "id": "21A001C",
   "kind": "retreat",
   "speaker": "フランシーヌ",
   "jp": "オゥ！　ミステイクです、リーダー！[nl]デンジャラスな状態になりました！[nl]本部に、ゴーホームしますデスから！",
-  "en": ""
+  "en": "Oh! I make ze mistake, Leader! It has become very dangerous! I go home to headquarters now!"
  },
  {
   "id": "21A001D",
   "kind": "objective",
   "jp": "本作戦の目的、[nl]「幽霊少女を倒せ！」[nl]です。頑張ってください。",
-  "en": ""
+  "en": "Mission objective: \"Defeat Ghost Girl!\" Good luck out there."
  },
  {
   "id": "21A001E",
   "kind": "objective",
   "jp": "変更後の作戦",
-  "en": ""
+  "en": "Revised mission"
  }
 ]

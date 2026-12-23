@@ -160,396 +160,396 @@
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "どこだ、ルリっぺは！？",
-  "en": ""
+  "en": "Where is she!? Where's Rurippe!?"
  },
  {
   "id": "2170001",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "まずい、すでに敵に囲まれている！？",
-  "en": ""
+  "en": "Oh no, they've already got her surrounded!?"
  },
  {
   "id": "2170002",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "聞こえますか、[family]隊長！？",
-  "en": ""
+  "en": "Can you hear me, Captain [family]!?"
  },
  {
   "id": "2170003",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "はい、秘書さん！　いえ、司令代理！",
-  "en": ""
+  "en": "Yes, Secretary-san! I mean, Acting Commander!"
  },
  {
   "id": "2170004",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "インベーダーの狙いは生沢隊員です！[nl]敵の囲みを強行突破して、[nl]何としてでも、救出して下さい！",
-  "en": ""
+  "en": "The Invaders are after Ikusawa-san! Break through the enemy ring and rescue her, no matter what it takes!"
  },
  {
   "id": "2170005",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "もちろんですよ、司令代理！",
-  "en": ""
+  "en": "You bet I will, Acting Commander!"
  },
  {
   "id": "2170006",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ル、ルリっぺーーーーーっ！？",
-  "en": ""
+  "en": "R-Rurippeeeeee!?"
  },
  {
   "id": "2170007",
   "kind": "talk",
   "speaker": "近衛かおる",
   "jp": "早くしないと、生沢先輩が！？",
-  "en": ""
+  "en": "If we don't hurry, Ikusawa-senpai will be...!"
  },
  {
   "id": "2170008",
   "kind": "talk",
   "speaker": "フランシーヌ",
   "jp": "オゥ、ジーザス！？[nl]このままじゃルリ子、危ないデス！",
-  "en": ""
+  "en": "Oh, Jesus!? If zis goes on, Ruriko is in big danger!"
  },
  {
   "id": "2170009",
   "kind": "talk",
   "speaker": "防人操",
   "jp": "生沢さん……危ないから……。[nl]早く何とかしてあげないと……。",
-  "en": ""
+  "en": "Ikusawa-san... is in danger... We have to do something... quickly..."
  },
  {
   "id": "217000A",
   "kind": "talk",
   "speaker": "朝霧麗子",
   "jp": "急いでくださいぃぃ、隊長さん！[nl]生沢さんの身が危ないですぅぅぅ！",
-  "en": ""
+  "en": "Please hurryyy, Captain-san! Ikusawa-san is in terrible dangerrr!"
  },
  {
   "id": "217000B",
   "kind": "talk",
   "speaker": "ジュン",
   "jp": "あなた、何グズグズしてるの！？[nl]仲間ひとり助け出せないようじゃ、[nl]ゲートキーパーズ隊の隊長失格よ！",
-  "en": ""
+  "en": "What are you dawdling for!? If you can't rescue even one comrade, you're not fit to be captain of the Gate Keepers!"
  },
  {
   "id": "217000C",
   "kind": "talk",
   "speaker": "フェイ",
   "jp": "あやややー！？　大変だヨ！[nl]このままじゃルリ、大ピンチだヨ！",
-  "en": ""
+  "en": "Ayayaya!? This is terrible! If it goes on like this, Ruri is in super big trouble!"
  },
  {
   "id": "217000D",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "あ？",
-  "en": ""
+  "en": "Ah?"
  },
  {
   "id": "217000E",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "気絶している相手を攻撃するなんて！？[nl]インベーダーども、絶対に許さないぞ！",
-  "en": ""
+  "en": "Attacking somebody who's out cold!? I'll never forgive you for this, Invaders!"
  },
  {
   "id": "217000F",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "う……ん……隊長……。",
-  "en": ""
+  "en": "Ngh... mm... Captain..."
  },
  {
   "id": "2170010",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "[family]……くん……。",
-  "en": ""
+  "en": "[family]... kun..."
  },
  {
   "id": "2170011",
   "kind": "talk",
   "speaker": "近衛かおる",
   "jp": "ダメみたいです、[family]先輩！[nl]生沢先輩は眠ったままです！[nl]やっぱり、先輩が起こしてあげないと！",
-  "en": ""
+  "en": "It's no use, [family]-senpai! Ikusawa-senpai is still asleep! I think you have to be the one to wake her!"
  },
  {
   "id": "2170012",
   "kind": "talk",
   "speaker": "フランシーヌ",
   "jp": "オゥ、ルリ子、目を覚まさないネ！？[nl]リーダー、あなたの力で、[nl]ルリ子、起こしてあげなきゃダメ！",
-  "en": ""
+  "en": "Oh, Ruriko, she does not wake up!? Leader, it must be your power zat wakes her!"
  },
  {
   "id": "2170013",
   "kind": "talk",
   "speaker": "防人操",
   "jp": "あの……私じゃ声が小さくて……、[nl]生沢さん……目を覚まさないみたいです。[nl]隊長が起こして……あげないと……。",
-  "en": ""
+  "en": "Um... my voice is too quiet... Ikusawa-san... isn't waking up. Captain, you have to... wake her..."
  },
  {
   "id": "2170014",
   "kind": "talk",
   "speaker": "朝霧麗子",
   "jp": "ダメみたいですぅぅぅ。生沢さん、[nl]目を覚ましてくれませぇぇん。[nl]ここは、隊長さんの出番みたいですぅ。",
-  "en": ""
+  "en": "It's no uuuse. Ikusawa-san simply won't wake up. I believe this is your big moment, Captain-san."
  },
  {
   "id": "2170015",
   "kind": "talk",
   "speaker": "ジュン",
   "jp": "ダメだわ。深い眠りにおちている？[nl]早く来なさい、[family]！[nl]あなたが彼女を起こしてあげるのよ！",
-  "en": ""
+  "en": "No good. Is she in a deep sleep? Get over here, [family]! You're the one who has to wake her!"
  },
  {
   "id": "2170016",
   "kind": "talk",
   "speaker": "フェイ",
   "jp": "あややー！？　ぜんぜんダメみたい！[nl]ルリ、ちっとも起きてくれないネ！[nl]タイチョさん、早くこっちに来るヨ！",
-  "en": ""
+  "en": "Ayayaa!? No good at all! Ruri won't wake up one little bit! Cap'n-san, come over here quick!"
  },
  {
   "id": "2170017",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "深い眠りについている。[nl]私の力じゃ無理。[nl]あなたが起こしてあげないと。",
-  "en": ""
+  "en": "She is in a deep sleep. My power is not enough. You must wake her."
  },
  {
   "id": "2170018",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "判った、今そっちに行く！[nl]それまで、ルリっぺを頼む！",
-  "en": ""
+  "en": "Got it, I'm on my way! Look after Rurippe till I get there!"
  },
  {
   "id": "2170019",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ルリっぺ！　しっかりするんだ！[nl]早く目を覚ますんだ！[nl]なあ、ルリっぺ！　ルリっぺ！？",
-  "en": ""
+  "en": "Rurippe! Hang in there! Come on, wake up! Hey, Rurippe! Rurippe!?"
  },
  {
   "id": "217001A",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "あ……んん……ん……。",
-  "en": ""
+  "en": "Ah... mmm... mm..."
  },
  {
   "id": "217001B",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ルリっぺーーーーーーーっ！",
-  "en": ""
+  "en": "Rurippeeeeeeee!"
  },
  {
   "id": "217001C",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "そんな耳元で……怒鳴らないでよ……。",
-  "en": ""
+  "en": "Don't yell... right in my ear..."
  },
  {
   "id": "217001D",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ルリっぺ！？",
-  "en": ""
+  "en": "Rurippe!?"
  },
  {
   "id": "217001E",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "良かった、目を覚ましてくれたんだな！",
-  "en": ""
+  "en": "Thank goodness, you're awake!"
  },
  {
   "id": "217001F",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "もう、やっと来てくれたのね、隊長。",
-  "en": ""
+  "en": "Honestly! You finally came for me, Captain."
  },
  {
   "id": "2170020",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "悪い。ちょっと手間取っちまってさ。",
-  "en": ""
+  "en": "Sorry. I got a little held up."
  },
  {
   "id": "2170021",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "くそッ、増援部隊か！？",
-  "en": ""
+  "en": "Shoot, are those reinforcements!?"
  },
  {
   "id": "2170022",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "大丈夫よ、隊長！　私も戦うわ！",
-  "en": ""
+  "en": "I'm fine, Captain! I'll fight too!"
  },
  {
   "id": "2170023",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "体はいいのか！？",
-  "en": ""
+  "en": "Are you well enough!?"
  },
  {
   "id": "2170024",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "私のゲートは、命のゲートよ！[nl]意識を取り戻しさえすれば、[nl]少しくらいのケガ、何ともないわ！",
-  "en": ""
+  "en": "Mine is the Gate of Life, remember! Now that I'm awake again, a few little injuries are nothing!"
  },
  {
   "id": "2170025",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "よし、それじゃ反撃開始だ！",
-  "en": ""
+  "en": "All right, then it's time to strike back!"
  },
  {
   "id": "2170026",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "あ……[family]……隊長……。",
-  "en": ""
+  "en": "Ah... Captain... [family]..."
  },
  {
   "id": "2170027",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "そ、そんな！？",
-  "en": ""
+  "en": "N-No way!?"
  },
  {
   "id": "2170028",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ウソだろ！？　ルリっぺ！？",
-  "en": ""
+  "en": "This can't be happening!? Rurippe!?"
  },
  {
   "id": "2170029",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ルリっぺーーーーーーーーーっ！？",
-  "en": ""
+  "en": "Rurippeeeeeeeeee!?"
  },
  {
   "id": "217002A",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ざまあみろ、インベーダーども！[nl]悔しかったら、おととい来やがれ！",
-  "en": ""
+  "en": "Serves you right, Invaders! If you don't like it, tough! Now scram, and don't ever come back!"
  },
  {
   "id": "217002B",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "やったわね、[family]隊長！",
-  "en": ""
+  "en": "We did it, Captain [family]!"
  },
  {
   "id": "217002C",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ま、これくらい、お茶の子サイサイさ！",
-  "en": ""
+  "en": "Heh, that was a piece of cake!"
  },
  {
   "id": "217002D",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "んもぅ、すぐ調子に乗るんだから！",
-  "en": ""
+  "en": "Honestly! You always let it go straight to your head!"
  },
  {
   "id": "217002E",
   "kind": "retreat",
   "speaker": "浮矢瞬",
   "jp": "ゲートロボの力を……手に入れながら……、[nl]こんな所で……やられちまうなんて。[nl]やはり……オレは……隊長……失格……。",
-  "en": ""
+  "en": "I finally get... the power of a Gate Robo... and I go down... in a place like this. I guess... I'm no good... as a captain..."
  },
  {
   "id": "217002F",
   "kind": "retreat",
   "speaker": "生沢ルリ子",
   "jp": "ご……ごめんね……[family]隊長……。[nl]あなたのそばに……いたかったけど。[nl]一足先に……本部に帰還……するわ……。",
-  "en": ""
+  "en": "I-I'm sorry... Captain [family]... I wanted... to stay by your side... I'll head back... to base... ahead of you..."
  },
  {
   "id": "2170030",
   "kind": "retreat",
   "speaker": "近衛かおる",
   "jp": "く……絶対に負けたくなかったのに……、[nl]何で……これくらいのことで？[nl]すみません……ひとまず脱出します……。",
-  "en": ""
+  "en": "Ngh... I didn't want to lose, no matter what... Why... from just this...? I'm sorry... I'm pulling out for now..."
  },
  {
   "id": "2170031",
   "kind": "retreat",
   "speaker": "防人操",
   "jp": "あ……なぜ私が……私だけが……。[nl]……こんな……目に合わなきゃ。[nl]どうせ……私は……誰から……も……。",
-  "en": ""
+  "en": "Ah... Why me... Why am I the only one... who has to go through this...? Nobody... would... anyway..."
  },
  {
   "id": "2170032",
   "kind": "retreat",
   "speaker": "朝霧麗子",
   "jp": "あらまぁ……傷を負いすぎましたぁ……？[nl]離脱しても……いいですよねぇ……。[nl]私なんかがいても……皆さんの迷惑に……。",
-  "en": ""
+  "en": "Oh myyy... Am I hurt too badly...? I may withdraw... mayn't I...? I'd only be... in everyone's way..."
  },
  {
   "id": "2170033",
   "kind": "retreat",
   "speaker": "ジュン",
   "jp": "く……たかが……この程度の攻撃で……、[nl]戦場を……離脱するようじゃ……、[nl]ジョニーのかたきは……討てない……。",
-  "en": ""
+  "en": "Ngh... If a mere attack like this... drives me from the battlefield... I can never... avenge Johnny..."
  },
  {
   "id": "2170034",
   "kind": "retreat",
   "speaker": "フェイ",
   "jp": "ご……ごめんネ……お兄ちゃん……。[nl]ちょっと……やられすぎちゃった。[nl]先にお家に……帰てる……から……。",
-  "en": ""
+  "en": "S-Sorry... Big Brother... Fei get beat up... little too much. Fei go home... first... okay...?"
  },
  {
   "id": "2170035",
   "kind": "retreat",
   "speaker": "北条雪乃",
   "jp": "さよなら。",
-  "en": ""
+  "en": "Farewell."
  },
  {
   "id": "2170036",
   "kind": "retreat",
   "speaker": "フランシーヌ",
   "jp": "オゥ！　ミステイクです、リーダー！[nl]デンジャラスな状態になりました！[nl]本部に、ゴーホームしますデスから！",
-  "en": ""
+  "en": "Oh! I make ze mistake, Leader! It has become very dangerous! I go home to headquarters now!"
  },
  {
   "id": "2170037",
   "kind": "objective",
   "jp": "本作戦の目的は、[nl]「生沢ルリ子を救出せよ！」[nl]です。頑張ってください。",
-  "en": ""
+  "en": "Mission objective: \"Rescue Ruriko Ikusawa!\" Good luck out there."
  },
  {
   "id": "2170038",
   "kind": "objective",
   "jp": "本作戦の目的は、[nl]「全ての敵を撃破せよ！」[nl]です。頑張ってください。",
-  "en": ""
+  "en": "Mission objective: \"Defeat all the enemies!\" Good luck out there."
  }
 ]

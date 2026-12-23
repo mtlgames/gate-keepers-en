@@ -1,0 +1,302 @@
+"""Text drawn as graphics, in English. The groups are gfx/*.py; each draws on the images of the dump when the disc is built.
+
+    python -X utf8 tools/gfx.py                      # every group: draw, compare with docs/re/graphics-text.tsv, exit 1 on a miss
+    python -X utf8 tools/gfx.py show 0/8 [CLUT] [--zoom 3] [--crop x,y,w,h] [--out FILE]   original | English
+    python -X utf8 tools/gfx.py where 0/8 x,y,w,h    # how often each palette index stands in a rectangle
+build.py calls edits() -> {(group, index): file}.
+
+A group module has ROWS = the ids of graphics-text.tsv it covers and draw(open) -> None; open(group, index) gives a Pic. Every
+call with the same numbers gives the same Pic, so two groups can draw on one image. Colours are palette indices: look
+them up with `where`. No original art is stored in the repo.
+"""
+import argparse
+import csv
+import functools
+import hashlib
+import importlib.util
+import os
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+import arc
+import entext
+import lzss
+import tim
+
+ROOT = Path(__file__).resolve().parent.parent
+GFX, FONTS, SURVEY = ROOT / "gfx", ROOT / "fonts", ROOT / "docs/re/graphics-text.tsv"
+KEPT = {"none", "company-logo", "movie", "copy"}  # kinds of the survey without a redraw here (movies: phase 7)
+
+
+@functools.cache
+def loaded():
+    exe, main, ents = arc.load()
+    return exe, main, {(g, i): (s, n) for g, i, _, s, n in ents}
+
+
+@functools.cache
+def font(name, size):
+    return ImageFont.truetype(str(FONTS / f"{name}.ttf"), size)
+
+
+def packed(parts, group):
+    """lzss.join, remembered in work/gfx/lzss: the packer is slow."""
+    kept = ROOT / "work/gfx/lzss" / hashlib.sha1(b"%d" % group + b"|".join(parts)).hexdigest()
+    if not kept.exists():
+        kept.parent.mkdir(parents=True, exist_ok=True)
+        new = kept.with_suffix(f".{os.getpid()}")
+        new.write_bytes(lzss.join(list(parts), group))
+        new.replace(kept)
+    return kept.read_bytes()
+
+
+class Pic:
+    """The first image of an archive file (or the TIM number `n`), as palette indices in .px[y, x]."""
+
+    def __init__(self, g, i, n=0):
+        _, main, where = loaded()
+        self.key = g, i
+        d = arc.payload(main, *where[g, i])
+        self.parts = [u for _, u in lzss.blocks(d, g)]  # [] when the file isn't packed
+        self.block = next((k for k, u in enumerate(self.parts) if tim.scan(u)), 0)
+        self.file = bytearray(self.parts[self.block] if self.parts else d)
+        self.at, t = tim.scan(bytes(self.file))[n]
+        end, self.mode, self.cluts, self.vx, self.vy, self.w, self.h, px = t
+        self.data_at = end - len(px)
+        while bytes(self.file[self.data_at:self.data_at + len(px)]) != px:  # the block may end in filling
+            self.data_at -= 1
+        raw = np.frombuffer(px, np.uint8)
+        if self.mode == 0:
+            raw = np.stack((raw & 15, raw >> 4), 1).ravel()
+        self.px = raw[:self.w * self.h].reshape(self.h, self.w).copy()
+        self.jp = self.px.copy()
+
+    def bytes(self):
+        """The whole archive file with the new pixels."""
+        flat = self.px.ravel()
+        raw = (flat[::2] | flat[1::2] << 4).astype(np.uint8).tobytes() if self.mode == 0 else flat.tobytes()
+        out = bytearray(self.file)
+        out[self.data_at:self.data_at + len(raw)] = raw
+        if self.parts:
+            return packed((*self.parts[:self.block], bytes(out), *self.parts[self.block + 1:]), self.key[0])
+        return bytes(out)
+
+    def rgb(self, clut=0, px=None):
+        pal = np.array([tim.rgb(c) for c in self.cluts[clut]] + [(255, 0, 255)] * 256, np.uint8)
+        return pal[self.px if px is None else px]
+
+    # -- drawing: boxes are (x, y, w, h)
+    def fill(self, box, index):
+        x, y, w, h = box
+        self.px[y:y + h, x:x + w] = index
+
+    def copy(self, box, x, y):
+        """The original pixels of a box to another place."""
+        bx, by, w, h = box
+        self.px[y:y + h, x:x + w] = self.jp[by:by + h, bx:bx + w]
+
+    def tile(self, box, source):
+        """Fill a box with repeats of a piece of the original (paper, metal)."""
+        x, y, w, h = box
+        sx, sy, sw, sh = source
+        piece = self.jp[sy:sy + sh, sx:sx + sw]
+        self.px[y:y + h, x:x + w] = np.tile(piece, (-(-h // sh), -(-w // sw)))[:h, :w]
+
+    def smear(self, box, ink):
+        """Take writing off a background that changes from left to right: every pixel of the indices `ink` and its
+        neighbours gets the pixel of the nearest clean row in the same column."""
+        x, y, w, h = box
+        part = self.px[y:y + h, x:x + w]
+        bad = np.isin(part, list(ink))
+        for k in range(w):
+            clean = np.flatnonzero(~bad[:, k])
+            if len(clean):
+                for r in np.flatnonzero(bad[:, k]):
+                    part[r, k] = part[clean[np.abs(clean - r).argmin()], k]
+
+    def mask(self, m, x, y, index):
+        """Set the pixels of a True/False picture; what lies outside the image is cut off."""
+        h, w = m.shape
+        x0, y0 = max(0, -x), max(0, -y)
+        part = self.px[y + y0:y + h, x + x0:x + w]
+        part[m[y0:y0 + part.shape[0], x0:x0 + part.shape[1]]] = index
+
+    def put(self, m, box, index, align="center", valign="middle", outline=None, shadow=None):
+        """A picture of letters into a box, one index; outline = index all round it, shadow = (dx, dy, index)."""
+        x, y, w, h = box
+        mh, mw = m.shape
+        if mw > w or mh > h:
+            raise ValueError(f"{self.key}: {mw}x{mh} pixels in a box of {w}x{h}")
+        x += {"left": 0, "center": (w - mw) // 2, "right": w - mw}[align]
+        y += {"top": 0, "middle": (h - mh) // 2, "bottom": h - mh}[valign]
+        if outline is not None:
+            for dx in (-1, 0, 1):
+                for dy in (-1, 0, 1):
+                    self.mask(m, x + dx, y + dy, outline)
+        if shadow:
+            self.mask(m, x + shadow[0], y + shadow[1], shadow[2])
+        self.mask(m, x, y, index)
+        return x, y
+
+    def shades(self, text, box, name, size, ramp, align="center", valign="middle", **how):
+        """Smooth letters: ramp = palette indices from the faintest edge to full ink."""
+        grey = letters(text, name, size, smooth=True, **how)
+        x, y, w, h = box
+        gh, gw = grey.shape
+        if gw > w or gh > h:
+            raise ValueError(f"{self.key}: {text!r} has {gw}x{gh} pixels in a box of {w}x{h}")
+        x += {"left": 0, "center": (w - gw) // 2, "right": w - gw}[align]
+        y += {"top": 0, "middle": (h - gh) // 2, "bottom": h - gh}[valign]
+        step = 256 / (len(ramp) + 1)
+        for k, index in enumerate(ramp):
+            self.mask((grey >= step * (k + 1)) & (grey < (step * (k + 2) if k < len(ramp) - 1 else 257)), x, y, index)
+
+    def paint(self, image, x, y, clut=0, allowed=None):
+        """An RGB picture, each pixel in the nearest colour of a palette (of the indices `allowed`)."""
+        a = np.asarray(image.convert("RGB")).astype(int)
+        pick = list(allowed) if allowed is not None else list(range(len(self.cluts[clut])))
+        pal = np.array([tim.rgb(self.cluts[clut][k]) for k in pick], int)
+        near = ((a[:, :, None] - pal) ** 2).sum(3).argmin(2)
+        self.px[y:y + a.shape[0], x:x + a.shape[1]] = np.array(pick)[near]
+
+
+def pixel(text):
+    """The game's own English letters (fonts/gk_letters.txt) as a True/False picture, 11 rows."""
+    out, pen = np.zeros((11, 2000), bool), 0
+    for c in entext.codes(text):
+        advance, rows = entext.font()[c]
+        for y, bits in enumerate(rows):
+            for x in range(8):
+                out[y, pen + x] |= bool(bits >> x & 1)
+        pen += advance
+    return out[:, :max(pen - 1, 1)]
+
+
+def bold(m):
+    """One pixel wider strokes."""
+    out = np.zeros((m.shape[0], m.shape[1] + 1), bool)
+    out[:, :-1] |= m
+    out[:, 1:] |= m
+    return out
+
+
+def letters(text, name, size, xscale=1.0, slant=0.0, smooth=False, spacing=0, width=None):
+    """Letters of a TrueType font of fonts/, cut to their ink. width: narrow them until they fit. slant: pixels a row."""
+    f, big = font(name, size * 4), 0
+    widths = [f.getlength(ch) for ch in text]
+    im = Image.new("L", (int(sum(widths) + spacing * 4 * len(text)) + 40 * 4, size * 8), 0)
+    d, pen = ImageDraw.Draw(im), 80
+    if spacing:
+        for ch, w in zip(text, widths):
+            d.text((pen, size), ch, font=f, fill=255)
+            pen += w + spacing * 4
+    else:
+        d.text((pen, size), text, font=f, fill=255)
+    if slant:
+        h = im.height
+        im = im.transform((im.width + int(slant * h), h), Image.AFFINE, (1, slant, -slant * h, 0, 1, 0), Image.BICUBIC)
+    box = im.getbbox()
+    top = f.getbbox("H")[1] + size  # keep the line's own height, so words without tails stand on the same line
+    low = f.getbbox("H")[3] + size
+    im = im.crop((box[0], min(box[1], top), box[2], max(box[3], low)))
+    w = im.width / 4 * xscale
+    if width and w > width:
+        w = width
+    im = im.resize((max(1, round(w)), max(1, round(im.height / 4))), Image.LANCZOS if smooth else Image.BOX)
+    a = np.asarray(im)
+    return a if smooth else a >= 112
+
+
+@functools.cache
+def groups():
+    out = {}
+    for p in sorted(GFX.glob("*.py")):
+        spec = importlib.util.spec_from_file_location(f"gfx_{p.stem}", p)
+        out[p.stem] = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(out[p.stem])
+    return out
+
+
+def draw(only=None):
+    """{(group, index, tim): Pic} after every group has drawn."""
+    pics = {}
+
+    def open_(g, i, n=0):
+        if (g, i, n) not in pics:
+            pics[g, i, n] = Pic(g, i, n)
+        return pics[g, i, n]
+
+    for name, m in groups().items():
+        if not only or name in only:
+            m.draw(open_)
+    return pics
+
+
+def edits(program=None):
+    """{(group, index): file}. Groups with a patch(program) change tables of the program that go with their images."""
+    out = {}
+    for (g, i, n), p in draw().items():
+        if (g, i) in out:
+            raise ValueError(f"{g}/{i}: two images of one file were redrawn")
+        out[g, i] = p.bytes()
+    for m in groups().values():
+        if program is not None and hasattr(m, "patch"):
+            m.patch(program)
+    return out
+
+
+def survey():
+    with open(SURVEY, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
+
+
+def side_by_side(p, clut, crop=None, zoom=3):
+    out = [p.rgb(clut, px) for px in (p.jp, p.px)]
+    if crop:
+        x, y, w, h = crop
+        out = [a[y:y + h, x:x + w] for a in out]
+    gap = np.full((out[0].shape[0], 2, 3), (255, 0, 255), np.uint8)
+    im = Image.fromarray(np.concatenate((out[0], gap, out[1]), 1))
+    return im.resize((im.width * zoom, im.height * zoom), Image.NEAREST)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("what", nargs="*")
+    ap.add_argument("--zoom", type=int, default=3)
+    ap.add_argument("--crop")
+    ap.add_argument("--out", default=str(ROOT / "work/gfx/show.png"))
+    a = ap.parse_args()
+    crop = [int(x) for x in a.crop.split(",")] if a.crop else None
+    if a.what[:1] == ["where"]:
+        p = Pic(*map(int, a.what[1].split("/")))
+        x, y, w, h = map(int, a.what[2].split(","))
+        n = np.bincount(p.px[y:y + h, x:x + w].ravel())
+        print(" ".join(f"{k}:{c}{[tim.rgb(cl[k]) for cl in p.cluts[:3]] if len(p.cluts) <= 3 else ''}" for k, c in enumerate(n) if c))
+        return 0
+    if a.what[:1] == ["show"]:
+        g, i = map(int, a.what[1].split("/"))
+        p = draw().get((g, i, 0)) or Pic(g, i)
+        Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+        im = side_by_side(p, int(a.what[2]) if len(a.what) > 2 else 0, crop, a.zoom)
+        im.save(a.out)
+        print(a.out, im.size)
+        return 0
+    pics = draw()
+    rows = survey()
+    done = {r for m in groups().values() for r in m.ROWS}
+    bad = [f"unknown row {r}" for r in sorted(done - {r["id"] for r in rows})]
+    kept = {k for m in groups().values() for k in getattr(m, "KEPT", {})}
+    bad += [f"{r['id']} ({r['files']}): not redrawn: {r['japanese'][:60]}" for r in rows
+            if r["kind"] not in KEPT and r["id"] not in done | kept]
+    bad += [f"{g}/{i}: opened but not changed" for (g, i, _), p in pics.items() if (p.px == p.jp).all()]
+    print(f"{len(pics)} images redrawn, {len(done)} rows of the survey, {len(kept)} kept with a reason")
+    print("\n".join(bad) or "gfx: ok")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

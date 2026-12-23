@@ -4,63 +4,63 @@
   "kind": "message",
   "speaker": "機械将軍",
   "jp": "う……ぐぐぐ……キサマら……、[nl]これで勝ったと思うなよ……。[nl]すでに最終計画は……発動している。",
-  "en": ""
+  "en": "Ugh... grrr... You wretches... Do not think you have won... Already our final plan... is in motion."
  },
  {
   "id": "118007E",
   "kind": "message",
   "speaker": "機械将軍",
   "jp": "あらゆる有機物を……無機物に……。[nl]暗黒の塔が……我らの悲願を、[nl]必ずや……叶えてくれるはずだ……。",
-  "en": ""
+  "en": "To turn all that is organic... into the inorganic... The Dark Tower... shall surely grant... our dearest wish..."
  },
  {
   "id": "11800F2",
   "kind": "message",
   "speaker": "悪魔伯爵",
   "jp": "もはや……誰にも止められん……。",
-  "en": ""
+  "en": "No one... can stop it now..."
  },
  {
   "id": "1180118",
   "kind": "message",
   "speaker": "悪魔伯爵",
   "jp": "開祖の作りし……月に封印された……、[nl]結晶光子細胞を触媒として……、[nl]暗黒の塔は……ついに動き出した……。",
-  "en": ""
+  "en": "With the crystal photon cells our founder made... and sealed in the moon... the Dark Tower... moves at last..."
  },
  {
   "id": "1180192",
   "kind": "message",
   "speaker": "機械将軍",
   "jp": "お前ら有機物に……未来はない……。[nl]この世界にふさわしいのは……、[nl]我ら……秩序ある無機物のみ……。",
-  "en": ""
+  "en": "You organic things... have no future... Only we are worthy of this world... we, the inorganic... in perfect order..."
  },
  {
   "id": "11801FC",
   "kind": "message",
   "speaker": "機械将軍",
   "jp": "う……ぐぐ……ぐぐぐぐ……。",
-  "en": ""
+  "en": "Ugh... grr... grrrr..."
  },
  {
   "id": "118022B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "くッ！？　消えただと！？",
-  "en": ""
+  "en": "Tch!? He vanished!?"
  },
  {
   "id": "1180253",
   "kind": "message",
   "speaker": "悪魔伯爵",
   "jp": "よく聞け……ゲートの番兵どもよ……。[nl]我々は……お前たちに敗れたのではない。[nl]仮の器が壊れただけに……過ぎん……。",
-  "en": ""
+  "en": "Hear me well... sentries of the Gate... It is not that you defeated us. Only our borrowed vessels... are broken..."
  },
  {
   "id": "11802CB",
   "kind": "message",
   "speaker": "悪魔伯爵",
   "jp": "いつかまた……我々は……。",
-  "en": ""
+  "en": "Someday... we shall again..."
  },
  {
   "id": "11802E7",
@@ -74,238 +74,238 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "消えてしまった……？",
-  "en": ""
+  "en": "He's gone...?"
  },
  {
   "id": "118031A",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "けど、奴らの言っていた最終計画って？[nl]暗黒の塔？　有機物を無機物に？[nl]いったい、何が始まるっていうんだ！？",
-  "en": ""
+  "en": "But what's this final plan of theirs? A Dark Tower? Organic into inorganic? What the heck is about to start!?"
  },
  {
   "id": "1180386",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "くッ、ともかく、本部に連絡を！",
-  "en": ""
+  "en": "Tch! Anyway, I've gotta contact headquarters!"
  },
  {
   "id": "11803A6",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "聞こえますか本部！　応答願います！[nl]こちら、[family]！[nl]万博会場での敵の撃退に成功しました！",
-  "en": ""
+  "en": "Headquarters, do you read me!? Please respond! This is [family]! We've driven off the enemy at the Expo site!"
  },
  {
   "id": "11803FE",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "応答願います！　秘書さん！？[nl]どうしたんですか？[nl]こちら[family]、応答願います！？",
-  "en": ""
+  "en": "Please respond! Secretary-san!? What's wrong? This is [family]! Please respond!"
  },
  {
   "id": "11814AA",
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "オゥ、どうかしましたか！？",
-  "en": ""
+  "en": "Oh, is something ze matter!?"
  },
  {
   "id": "11814EA",
   "kind": "message",
   "speaker": "北条雪乃",
   "jp": "なに？",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "1181516",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "どうしたのヨ、タイチョさん！？",
-  "en": ""
+  "en": "What's wrong, Cap'n-san!?"
  },
  {
   "id": "118155A",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "何があったの！？",
-  "en": ""
+  "en": "What happened!?"
  },
  {
   "id": "1181590",
   "kind": "message",
   "speaker": "朝霧麗子",
   "jp": "あのぅ、どうしましたかぁ？",
-  "en": ""
+  "en": "Ummm, is something the maaatter?"
  },
  {
   "id": "11815D0",
   "kind": "message",
   "speaker": "防人操",
   "jp": "あの……どうかしたんですか……？",
-  "en": ""
+  "en": "Um... is something... wrong...?"
  },
  {
   "id": "1181616",
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "どうしたんです！？",
-  "en": ""
+  "en": "What's the matter!?"
  },
  {
   "id": "118164E",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "どうしたの、隊長！？",
-  "en": ""
+  "en": "What's wrong, Captain!?"
  },
  {
   "id": "1181671",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ダメだ、本部と全く連絡が取れない？[nl]妨害電波って訳でもないし、[nl]いったい、何が起こってるんだ！？",
-  "en": ""
+  "en": "It's no good, I can't raise headquarters at all. It's not like we're being jammed, so what the heck's going on!?"
  },
  {
   "id": "11816D3",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "まさか……。",
-  "en": ""
+  "en": "It can't be..."
  },
  {
   "id": "11816F8",
   "kind": "message",
   "speaker": "秘書",
   "jp": "司令！　急いで脱出を！",
-  "en": ""
+  "en": "Commander! Please hurry and evacuate!"
  },
  {
   "id": "118171E",
   "kind": "message",
   "speaker": "司令",
   "jp": "私はいい。２５年前に捨てた命だ。[nl]ここで、最後まで脱出の指揮を取ろう。",
-  "en": ""
+  "en": "Never mind me. I threw this life away 25 years ago. I shall stay here and direct the evacuation to the end."
  },
  {
   "id": "1181774",
   "kind": "message",
   "speaker": "秘書",
   "jp": "だったら私も残ります！",
-  "en": ""
+  "en": "Then I'm staying, too!"
  },
  {
   "id": "118179A",
   "kind": "message",
   "speaker": "司令",
   "jp": "ダメだ。",
-  "en": ""
+  "en": "No."
  },
  {
   "id": "11817AA",
   "kind": "message",
   "speaker": "司令",
   "jp": "君たち若者には、未来がある。[nl]それが、どのような物になるのか、[nl]今はまだ、誰にも判らないが……。",
-  "en": ""
+  "en": "You young people have a future. What it will be like, no one can tell as yet..."
  },
  {
   "id": "1181810",
   "kind": "message",
   "speaker": "司令",
   "jp": "生きている限り、君たちは明日を目指し、[nl]時代をつなぐ努力をしなければならない。",
-  "en": ""
+  "en": "But as long as you live, you must strive toward tomorrow, and carry this age on into the next."
  },
  {
   "id": "1181864",
   "kind": "message",
   "speaker": "司令",
   "jp": "志なかばで散っていった、[nl]先人たちのためにも……。",
-  "en": ""
+  "en": "For the sake, too, of those before us who fell with their hopes unfulfilled..."
  },
  {
   "id": "118189C",
   "kind": "message",
   "speaker": "司令",
   "jp": "違うかね？",
-  "en": ""
+  "en": "Am I wrong?"
  },
  {
   "id": "11818B6",
   "kind": "message",
   "speaker": "秘書",
   "jp": "司令……。",
-  "en": ""
+  "en": "Commander..."
  },
  {
   "id": "11818D0",
   "kind": "message",
   "speaker": "司令",
   "jp": "彼らを頼んだよ、落合くん。",
-  "en": ""
+  "en": "Take care of them for me, Ochiai-kun."
  },
  {
   "id": "11818F2",
   "kind": "message",
   "speaker": "司令",
   "jp": "地球防衛機構イージス・極東支部、[nl]司令長官として最後の命令を与える！",
-  "en": ""
+  "en": "As Commander of the Far East Branch of A.E.G.I.S., the Earth Defense Organization, I give you my final order!"
  },
  {
   "id": "118193E",
   "kind": "message",
   "speaker": "司令",
   "jp": "生き残った隊員たちに非常召集を！[nl]行動可能な機体の全てを投入し、[nl]極東支部から、速やかに脱出せよ！",
-  "en": ""
+  "en": "Call up every surviving member! Launch every craft that can still move, and evacuate the Far East Branch at once!"
  },
  {
   "id": "11819B0",
   "kind": "message",
   "speaker": "秘書",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "11819D6",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そ……そんな……！？",
-  "en": ""
+  "en": "N... No way...!?"
  },
  {
   "id": "11819EC",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ウ、ウソでしょ！？　ね、秘書さん！？[nl]イージス極東支部が壊滅なんて、[nl]また、いつもの間違いなんですよね！？",
-  "en": ""
+  "en": "Y-You're kidding, Secretary-san!? The A.E.G.I.S. Far East Branch, wiped out? It's just another of your mix-ups, right!?"
  },
  {
   "id": "1181A58",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "お願いだから、ウソだと言って下さいよ！",
-  "en": ""
+  "en": "I'm begging you, please say it isn't true!"
  },
  {
   "id": "1181A90",
   "kind": "message",
   "speaker": "秘書",
   "jp": "残念ながら……事実です……。",
-  "en": ""
+  "en": "I'm sorry to say... it is true..."
  },
  {
   "id": "1181AB2",
   "kind": "message",
   "speaker": "秘書",
   "jp": "極東支部は、地上の盾神高校もろとも、[nl]インベーダー空爆部隊の猛攻を受け、[nl]つい８時間ほど前、機能を停止しました。",
-  "en": ""
+  "en": "Invader bombers struck with all their might. The Far East Branch and Tategami High above it went dead 8 hours ago."
  },
  {
   "id": "1181B28",
   "kind": "message",
   "speaker": "秘書",
   "jp": "そして司令は……基地と一緒に……。",
-  "en": ""
+  "en": "And the Commander... together with the base..."
  },
  {
   "id": "1181B4C",
@@ -319,35 +319,35 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "まさか……！？",
-  "en": ""
+  "en": "You don't mean...!?"
  },
  {
   "id": "1181B78",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "本当なんですか、秘書さん！？[nl]司令が、亡くなられたなんて！？",
-  "en": ""
+  "en": "Is it true, Secretary-san!? The Commander is dead!?"
  },
  {
   "id": "1181BC4",
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "そんなの、ウソに決まってます！",
-  "en": ""
+  "en": "That has to be a lie!"
  },
  {
   "id": "1181BF2",
   "kind": "message",
   "speaker": "秘書",
   "jp": "いいえ……間違いありません……。",
-  "en": ""
+  "en": "No... There is no mistake..."
  },
  {
   "id": "1181C18",
   "kind": "message",
   "speaker": "秘書",
   "jp": "司令は……最後の最後まで……、[nl]生き残った隊員の救出にあたられ……、[nl]皆の脱出を……見届けたあと……。",
-  "en": ""
+  "en": "To the very last... the Commander was rescuing the survivors... and once he had seen everyone get away..."
  },
  {
   "id": "1181C80",
@@ -361,125 +361,125 @@
   "kind": "message",
   "speaker": "秘書",
   "jp": "司令は……こうなることを予期して、[nl]ゲートキーパーズ隊の皆さんを、[nl]この機体に乗せたんだと思います……。",
-  "en": ""
+  "en": "I think the Commander... knew this might happen, and that's why he put all you Gate Keepers on this plane..."
  },
  {
   "id": "1181CFE",
   "kind": "message",
   "speaker": "秘書",
   "jp": "皆さんを……最後の希望と信じて……。",
-  "en": ""
+  "en": "Because he believed... you're our last hope..."
  },
  {
   "id": "1181D2E",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "オレたちが……！？",
-  "en": ""
+  "en": "We are...!?"
  },
  {
   "id": "1181D4F",
   "kind": "message",
   "speaker": "メガネ",
   "jp": "しぇんぱい、大変です！",
-  "en": ""
+  "en": "Shenpai, it's terrible!"
  },
  {
   "id": "1181D69",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "どうした、メガネ！？",
-  "en": ""
+  "en": "What's up, Specs!?"
  },
  {
   "id": "1181D87",
   "kind": "message",
   "speaker": "メガネ",
   "jp": "富士のイージス観測基地から、[nl]緊急通信が届いています！",
-  "en": ""
+  "en": "We've got an emergency message comin' in from the A.E.G.I.S. observation base at Mt. Fuji!"
  },
  {
   "id": "1181DC3",
   "kind": "message",
   "speaker": "メガネ",
   "jp": "数時間ほど前、神奈川県・北西部に、[nl]全高７０メートルのロボット兵器が出現！[nl]都心に向かって移動中だそうです！",
-  "en": ""
+  "en": "A few hours ago, a robot weapon 70 meters tall popped up in northwest Kanagawa! They say it's headin' for central Tokyo!"
  },
  {
   "id": "1181E37",
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "ロボット兵器ですって！？",
-  "en": ""
+  "en": "A robot weapon!?"
  },
  {
   "id": "1181E57",
   "kind": "message",
   "speaker": "ジュン",
   "jp": "全高７０メートルって、まさか！？",
-  "en": ""
+  "en": "70 meters tall? It couldn't be...!?"
  },
  {
   "id": "1181E7B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "消えた万博のシンボルタワーか！？",
-  "en": ""
+  "en": "The Symbol Tower that vanished from the Expo!?"
  },
  {
   "id": "1181EB5",
   "kind": "message",
   "speaker": "メガネ",
   "jp": "巨大ロボット兵器は、なおも健在！[nl]都内への侵入を果たし、[nl]現在、都心部に向かって移動中っス！",
-  "en": ""
+  "en": "That giant robot weapon's still goin' strong! It's broken into Tokyo, and it's headin' for the heart of the city!"
  },
  {
   "id": "1181F1D",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "これがヤツらの言った暗黒の塔か……。",
-  "en": ""
+  "en": "So this is the Dark Tower they were talking about..."
  },
  {
   "id": "1181F51",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "どうするの、[family]隊長！？",
-  "en": ""
+  "en": "What do we do, Captain [family]!?"
  },
  {
   "id": "1181F73",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "どうするも、こうするもないさ。",
-  "en": ""
+  "en": "What do we do? There's only one thing to do."
  },
  {
   "id": "1181F93",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "オレたちは、ゲートキーパーズ隊だ。[nl]暗黒の塔が平和を砕く者なら、[nl]全戦力をもって、粉砕するまでさ。",
-  "en": ""
+  "en": "We're the Gate Keepers. If the Dark Tower's out to shatter the peace, we'll smash it with everything we've got."
  },
  {
   "id": "1181FF7",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "メガネ！　最大速度で飛ばせ！[nl]都心に侵入する前に、[nl]ヤツを内部から、完全に破壊する！",
-  "en": ""
+  "en": "Specs! Full speed ahead! Before it gets to the heart of the city, we'll wreck it completely, from the inside!"
  },
  {
   "id": "118205B",
   "kind": "message",
   "speaker": "メガネ",
   "jp": "了解でヤンス！",
-  "en": ""
+  "en": "Yessiree, roger!"
  },
  {
   "id": "118207E",
   "kind": "message",
   "speaker": "秘書",
   "jp": "頼みます……[family]隊長……。[nl]司令の最後の言葉……。[nl]時代をつないで行くためにも……。",
-  "en": ""
+  "en": "Please, Captain [family]... For the Commander's last words, too... So that we can carry this age on into the next..."
  }
 ]

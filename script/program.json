@@ -173,7 +173,7 @@
   "id": "800100EC",
   "kind": "technique help",
   "jp": "二丁の拳銃を使い[nl]範囲内の敵すべてに[nl]ダメージを与える！[nl]（射程：無限大）",
-  "en": "Fires twin pistols and damages every enemy in range! (Range: unlimited)",
+  "en": "Fires twin pistols and damages every enemy in the area![nl](Range: unlimited)",
   "ptr": [
    "800C1940"
   ],
@@ -183,7 +183,7 @@
   "id": "8001013C",
   "kind": "technique help",
   "jp": "二丁の拳銃を使い[nl]すべての敵に[nl]ダメージを与える！[nl]（射程：無限大）",
-  "en": "",
+  "en": "Fires twin pistols and damages every enemy![nl](Range: unlimited)",
   "ptr": [
    "800C1880"
   ],
@@ -193,7 +193,7 @@
   "id": "80010184",
   "kind": "technique help",
   "jp": "超絶の抜き撃ちで[nl]射程距離内の敵１体に[nl]大ダメージを与える！[nl]（射程：４）",
-  "en": "",
+  "en": "A dazzling quick draw deals heavy damage to one enemy in range![nl](Range: 4)",
   "ptr": [
    "800C187C",
    "800C193C"
@@ -204,7 +204,7 @@
   "id": "800101D4",
   "kind": "technique help",
   "jp": "特殊な弾薬により[nl]範囲内の敵すべてに[nl]ダメージを与える！[nl]（射程：５）",
-  "en": "",
+  "en": "Special ammunition damages every enemy in the area![nl](Range: 5)",
   "ptr": [
    "800C1878",
    "800C1938"
@@ -215,7 +215,7 @@
   "id": "80010220",
   "kind": "technique help",
   "jp": "はるか遠くの敵へも[nl]攻撃を加えられる[nl]距離無制限の攻撃技！[nl]（射程：無限大）",
-  "en": "",
+  "en": "An attack with no distance limit hits even faraway enemies![nl](Range: unlimited)",
   "ptr": [
    "800C1874",
    "800C1934"
@@ -226,7 +226,7 @@
   "id": "80010270",
   "kind": "technique help",
   "jp": "強力な弾丸の威力で[nl]射程範囲内の敵１体を[nl]後ろに吹き飛ばす！[nl]（射程：４）",
-  "en": "",
+  "en": "A mighty bullet blows one enemy in range backward![nl](Range: 4)",
   "ptr": [
    "800C1870",
    "800C1930"
@@ -237,7 +237,7 @@
   "id": "800102C0",
   "kind": "technique help",
   "jp": "すばやい抜き撃ちで[nl]射程距離内の敵１体に[nl]ダメージを与える！[nl]（射程：４）",
-  "en": "",
+  "en": "A lightning-fast draw damages one enemy in range![nl](Range: 4)",
   "ptr": [
    "800C186C",
    "800C192C"
@@ -248,7 +248,7 @@
   "id": "80010310",
   "kind": "technique help",
   "jp": "冷たい津波を呼び[nl]すべての敵に[nl]ダメージを与える[nl]（射程：無限大）",
-  "en": "",
+  "en": "Calls an icy tidal wave that damages every enemy.[nl](Range: unlimited)",
   "ptr": [
    "800C1864"
   ],
@@ -258,7 +258,7 @@
   "id": "80010358",
   "kind": "technique help",
   "jp": "すさまじい寒波により[nl]すべての敵を[nl]一時的に行動不能に[nl]（射程：無限大）",
-  "en": "",
+  "en": "A fierce cold wave stops every enemy from acting for a while.[nl](Range: unlimited)",
   "ptr": [
    "800C1860",
    "800C1924"
@@ -269,7 +269,7 @@
   "id": "800103A4",
   "kind": "technique help",
   "jp": "射程距離内の敵１体に[nl]ダメージを与え[nl]さらには行動不能に！[nl]（射程：５）",
-  "en": "",
+  "en": "Damages one enemy in range and leaves it unable to act, too![nl](Range: 5)",
   "ptr": [
    "800C185C",
    "800C1918"
@@ -280,7 +280,7 @@
   "id": "800103F0",
   "kind": "technique help",
   "jp": "いつくしみの心で[nl]味方１人のＨＰを[nl]完全に回復させる[nl]（射程：１）",
-  "en": "",
+  "en": "A loving heart fully restores one ally's HP.[nl](Range: 1)",
   "ptr": [
    "800C1858"
   ],
@@ -290,7 +290,7 @@
   "id": "80010438",
   "kind": "technique help",
   "jp": "氷の刃を降らせて[nl]すべての敵に[nl]ダメージを与える！[nl]（射程：無限大）",
-  "en": "",
+  "en": "Rains down blades of ice that damage every enemy![nl](Range: unlimited)",
   "ptr": [
    "800C1854",
    "800C1914"
@@ -301,7 +301,7 @@
   "id": "80010480",
   "kind": "technique help",
   "jp": "２ターンの間のみ[nl]味方全員の移動力を[nl]アップさせる！！[nl]（射程：無限大）",
-  "en": "",
+  "en": "Raises the movement of all allies for just 2 turns!![nl](Range: unlimited)",
   "ptr": [
    "800C1850"
   ],
@@ -311,7 +311,7 @@
   "id": "800104CC",
   "kind": "technique help",
   "jp": "伝説の白虎が現れ[nl]敵味方関係なく[nl]攻撃力をアップする！[nl]（射程：無限大）",
-  "en": "",
+  "en": "The White Tiger of legend raises attack for friend and foe![nl](Range: unlimited)",
   "ptr": [
    "800C184C",
    "800C1908"
@@ -322,7 +322,7 @@
   "id": "80010518",
   "kind": "technique help",
   "jp": "オトリの子ヤギが[nl]敵の攻撃を[nl]一時的に引き付ける[nl]（射程：１）",
-  "en": "",
+  "en": "A decoy baby goat draws enemy attacks for a while.[nl](Range: 1)",
   "ptr": [
    "800C1848"
   ],
@@ -332,7 +332,7 @@
   "id": "8001055C",
   "kind": "technique help",
   "jp": "伝説の鳳凰が現れ[nl]敵味方関係なく[nl]ＨＰを完全回復する！[nl]（射程：無限大）",
-  "en": "",
+  "en": "The Phoenix of legend fully restores HP for friend and foe![nl](Range: unlimited)",
   "ptr": [
    "800C1844"
   ],
@@ -342,7 +342,7 @@
   "id": "800105A8",
   "kind": "technique help",
   "jp": "破れかぶれの連続攻撃[nl]攻撃力の大小は[nl]あくまで運まかせ！[nl]（射程：１）",
-  "en": "",
+  "en": "A wild flurry of blows! How hard they hit is all up to luck![nl](Range: 1)",
   "ptr": [
    "800C1840",
    "800C1904"
@@ -353,7 +353,7 @@
   "id": "800105F4",
   "kind": "technique help",
   "jp": "パンダの大群を呼び[nl]すべての敵に[nl]ダメージを与える！[nl]（射程：無限大）",
-  "en": "",
+  "en": "Calls a horde of pandas that damages every enemy![nl](Range: unlimited)",
   "ptr": [
    "800C183C",
    "800C1900"
@@ -364,7 +364,7 @@
   "id": "80010640",
   "kind": "technique help",
   "jp": "雷撃の嵐を巻きおこし[nl]すべての敵に[nl]大ダメージを与える！[nl]（射程：無限大）",
-  "en": "",
+  "en": "Stirs up a lightning storm that deals heavy damage to all enemies![nl](Range: unlimited)",
   "ptr": [
    "800C1838"
   ],
@@ -374,7 +374,7 @@
   "id": "80010690",
   "kind": "technique help",
   "jp": "使用したターンだけ[nl]自分の移動力を[nl]アップさせる！[nl]（自分自身）",
-  "en": "",
+  "en": "Raises your own movement, only on the turn you use it![nl](Self)",
   "ptr": [
    "800C1834"
   ],
@@ -384,7 +384,7 @@
   "id": "800106D4",
   "kind": "technique help",
   "jp": "範囲内の敵すべてに[nl]雷撃による[nl]大ダメージを与える！[nl]（射程：４）",
-  "en": "",
+  "en": "Lightning deals heavy damage to every enemy in the area![nl](Range: 4)",
   "ptr": [
    "800C1830"
   ],
@@ -394,7 +394,7 @@
   "id": "8001071C",
   "kind": "technique help",
   "jp": "すばやい応急処置で[nl]自分自身の[nl]ＨＰを回復させる！[nl]（自分自身）",
-  "en": "",
+  "en": "Quick first aid restores your own HP![nl](Self)",
   "ptr": [
    "800C182C",
    "800C18EC"
@@ -405,7 +405,7 @@
   "id": "80010760",
   "kind": "technique help",
   "jp": "高度な戦闘スキルで[nl]素早く２回攻撃を行い[nl]大ダメージを与える！[nl]（射程：１）",
-  "en": "",
+  "en": "Expert combat skill lands two fast attacks for heavy damage![nl](Range: 1)",
   "ptr": [
    "800C1828",
    "800C18E8"
@@ -416,7 +416,7 @@
   "id": "800107B0",
   "kind": "technique help",
   "jp": "射程距離内の敵１体に[nl]高電圧の雷を落とし[nl]ダメージを与える！[nl]（射程：６）",
-  "en": "",
+  "en": "Drops a high-voltage bolt that damages one enemy in range![nl](Range: 6)",
   "ptr": [
    "800C1824",
    "800C18E4"
@@ -427,7 +427,7 @@
   "id": "80010800",
   "kind": "technique help",
   "jp": "光り輝く霧の力で[nl]味方全員の[nl]ＨＰを回復させる！[nl]（射程：無限大）",
-  "en": "",
+  "en": "A shining mist restores HP to all allies![nl](Range: unlimited)",
   "ptr": [
    "800C1820"
   ],
@@ -437,7 +437,7 @@
   "id": "80010848",
   "kind": "technique help",
   "jp": "２ターンの間のみ[nl]味方１人の攻撃力を[nl]アップさせる！[nl]（射程：１）",
-  "en": "",
+  "en": "Raises one ally's attack power for just 2 turns![nl](Range: 1)",
   "ptr": [
    "800C181C"
   ],
@@ -447,7 +447,7 @@
   "id": "80010890",
   "kind": "technique help",
   "jp": "射程距離内の敵１体を[nl]迷いの霧で包み[nl]行動できなくする！[nl]（射程：５）",
-  "en": "",
+  "en": "Wraps one enemy in range in a bewildering mist so it can't act![nl](Range: 5)",
   "ptr": [
    "800C1818",
    "800C18D8"
@@ -458,7 +458,7 @@
   "id": "800108DC",
   "kind": "technique help",
   "jp": "２ターンの間のみ[nl]味方１人の移動力を[nl]アップさせる！[nl]（射程：３）",
-  "en": "",
+  "en": "Raises one ally's movement for just 2 turns![nl](Range: 3)",
   "ptr": [
    "800C1814",
    "800C1868"
@@ -469,7 +469,7 @@
   "id": "80010924",
   "kind": "technique help",
   "jp": "２ターンの間のみ[nl]味方１人の防御力を[nl]アップさせる！[nl]（射程：３）",
-  "en": "",
+  "en": "Raises one ally's defense for just 2 turns![nl](Range: 3)",
   "ptr": [
    "800C1810",
    "800C18D0"
@@ -480,7 +480,7 @@
   "id": "8001096C",
   "kind": "technique help",
   "jp": "光り輝く霧の力で[nl]味方１人の[nl]ＨＰを回復させる！[nl]（射程：１）",
-  "en": "",
+  "en": "A shining mist restores one ally's HP![nl](Range: 1)",
   "ptr": [
    "800C180C"
   ],
@@ -490,7 +490,7 @@
   "id": "800109B0",
   "kind": "technique help",
   "jp": "自分を含む味方全員に[nl]バーリヤを張り[nl]ダメージを軽減する！[nl]（射程：無限大）",
-  "en": "",
+  "en": "Puts a barrier on all allies, you too, to reduce damage![nl](Range: unlimited)",
   "ptr": [
    "800C1808"
   ],
@@ -500,7 +500,7 @@
   "id": "80010A00",
   "kind": "technique help",
   "jp": "自分を含む味方１人に[nl]バーリヤを張り[nl]全ての攻撃を防ぐ！[nl]（射程：３）",
-  "en": "",
+  "en": "Puts a barrier on one ally or yourself to block every attack![nl](Range: 3)",
   "ptr": [
    "800C1804"
   ],
@@ -510,7 +510,7 @@
   "id": "80010A4C",
   "kind": "technique help",
   "jp": "射程距離内の敵１体を[nl]バーリヤで包み[nl]一撃で倒す！[nl]（射程：２）",
-  "en": "",
+  "en": "Wraps one enemy in range in a barrier and fells it in one blow![nl](Range: 2)",
   "ptr": [
    "800C1800"
   ],
@@ -520,7 +520,7 @@
   "id": "80010A90",
   "kind": "technique help",
   "jp": "自分を含む味方１人を[nl]光の壁で包み[nl]ＨＰを回復させる！[nl]（射程：４）",
-  "en": "",
+  "en": "Wraps one ally or yourself in a wall of light to restore HP![nl](Range: 4)",
   "ptr": [
    "800C17FC"
   ],
@@ -530,7 +530,7 @@
   "id": "80010AD8",
   "kind": "technique help",
   "jp": "反射バーリヤを張り[nl]ダメージを相手に返す[nl]ただし自分専用[nl]（自分自身）",
-  "en": "",
+  "en": "A mirror barrier returns damage to the attacker. For yourself only.[nl](Self)",
   "ptr": [
    "800C17F8"
   ],
@@ -540,7 +540,7 @@
   "id": "80010B24",
   "kind": "technique help",
   "jp": "自分を含む味方１人に[nl]バーリヤを張り[nl]ダメージを軽減する！[nl]（射程：４）",
-  "en": "",
+  "en": "Puts a barrier on one ally or yourself to reduce damage![nl](Range: 4)",
   "ptr": [
    "800C17F4"
   ],
@@ -550,7 +550,7 @@
   "id": "80010B70",
   "kind": "technique help",
   "jp": "隣接した敵１体に[nl]ダメージを与えるが[nl]その威力は未知数！？[nl]（射程：１）",
-  "en": "",
+  "en": "Damages one adjacent enemy, but how much is anyone's guess!?[nl](Range: 1)",
   "ptr": [
    "800C17F0"
   ],
@@ -560,7 +560,7 @@
   "id": "80010BBC",
   "kind": "technique help",
   "jp": "隣接した敵１体に[nl]通常の３倍の威力の[nl]モーレツ攻撃をかける[nl]（射程：１）",
-  "en": "",
+  "en": "Attacks one adjacent enemy like mad with 3 times normal power.[nl](Range: 1)",
   "ptr": [
    "800C17EC"
   ],
@@ -570,7 +570,7 @@
   "id": "80010C08",
   "kind": "technique help",
   "jp": "射程距離内の敵１体に[nl]気合いを圧縮した[nl]エネルギー弾を放つ！[nl]（射程：５）",
-  "en": "",
+  "en": "Fires a bolt of pure fighting spirit at one enemy in range![nl](Range: 5)",
   "ptr": [
    "800C17E8"
   ],
@@ -580,7 +580,7 @@
   "id": "80010C58",
   "kind": "technique help",
   "jp": "４ターンの間[nl]自分の攻撃力を[nl]大幅にアップさせる！[nl]（自分自身）",
-  "en": "",
+  "en": "Greatly raises your own attack power for 4 turns![nl](Self)",
   "ptr": [
    "800C17E4"
   ],
@@ -590,7 +590,7 @@
   "id": "80010C9C",
   "kind": "technique help",
   "jp": "隣接した敵１体を[nl]強制的に[nl]後ろへ下がらせる！[nl]（射程：１）",
-  "en": "",
+  "en": "Forces one adjacent enemy to move back![nl](Range: 1)",
   "ptr": [
    "800C17E0"
   ],
@@ -600,7 +600,7 @@
   "id": "80010CDC",
   "kind": "technique help",
   "jp": "隣接した敵１体に[nl]通常の２倍の威力の[nl]キックを浴びせる！[nl]（射程：１）",
-  "en": "",
+  "en": "Kicks one adjacent enemy with 2 times normal power![nl](Range: 1)",
   "ptr": [
    "800C17DC"
   ],
@@ -610,7 +610,7 @@
   "id": "80010D28",
   "kind": "technique help",
   "jp": "生命のゲートの力で[nl]味方１人のＨＰを[nl]完全に回復させる！[nl]（射程：無限大）",
-  "en": "",
+  "en": "The Gate of Life fully restores one ally's HP![nl](Range: unlimited)",
   "ptr": [
    "800C17D8",
    "800C1894"
@@ -621,7 +621,7 @@
   "id": "80010D78",
   "kind": "technique help",
   "jp": "生命のゲートの力で[nl]味方全員の[nl]ＨＰを回復させる！[nl]（射程：無限大）",
-  "en": "",
+  "en": "The Gate of Life restores HP to all allies![nl](Range: unlimited)",
   "ptr": [
    "800C17D0"
   ],
@@ -631,7 +631,7 @@
   "id": "80010DC0",
   "kind": "technique help",
   "jp": "毒を浄化して[nl]味方１人の体調を[nl]正常な状態に戻す！[nl]（射程：５）",
-  "en": "",
+  "en": "Cleanses poison and returns one ally to normal condition![nl](Range: 5)",
   "ptr": [
    "800C17CC",
    "800C1888"
@@ -642,7 +642,7 @@
   "id": "80010E04",
   "kind": "technique help",
   "jp": "生命のゲートの力で[nl]味方１人の[nl]ＨＰを回復させる！[nl]（射程：無限大）",
-  "en": "",
+  "en": "The Gate of Life restores one ally's HP![nl](Range: unlimited)",
   "ptr": [
    "800C17C8"
   ],
@@ -652,7 +652,7 @@
   "id": "80010E4C",
   "kind": "technique help",
   "jp": "光エネルギーの矢で[nl]射程範囲内の敵１体に[nl]ダメージを与える！[nl]（射程：６）",
-  "en": "",
+  "en": "An arrow of light energy damages one enemy in range![nl](Range: 6)",
   "ptr": [
    "800C17C4",
    "800C1884"
@@ -663,7 +663,7 @@
   "id": "80010E9C",
   "kind": "technique help",
   "jp": "ＨＰが０になり[nl]戦場から離脱した[nl]味方１人を呼び戻す！[nl]（初期配置位置）",
-  "en": "",
+  "en": "Calls back one ally who left the battle with 0 HP![nl](At the start point)",
   "ptr": [
    "800C17C0",
    "800C17D4",
@@ -678,7 +678,7 @@
   "id": "80010EE8",
   "kind": "technique help",
   "jp": "移動終了後に使うと[nl]もう１度だけ[nl]移動する事ができる！[nl]（自分自身）",
-  "en": "",
+  "en": "Use it after moving, and you can move just one more time![nl](Self)",
   "ptr": [
    "800C17BC",
    "800C1890",
@@ -692,7 +692,7 @@
   "id": "80010F30",
   "kind": "technique help",
   "jp": "小型の台風を使った[nl]破れかぶれの連続攻撃[nl]たまに失敗する事も[nl]（射程：１）",
-  "en": "",
+  "en": "A wild flurry of blows by mini typhoon. Sometimes it fails.[nl](Range: 1)",
   "ptr": [
    "800C17B8",
    "800C18C0",
@@ -705,7 +705,7 @@
   "id": "80010F80",
   "kind": "technique help",
   "jp": "ゲート力を集中させ[nl]隣接した敵１体に[nl]会心の一撃を加える！[nl]（射程：１）",
-  "en": "",
+  "en": "Focuses Gate power into a critical hit on one adjacent enemy![nl](Range: 1)",
   "ptr": [
    "800C17B4",
    "800C188C",
@@ -717,7 +717,7 @@
   "id": "80010FCC",
   "kind": "technique help",
   "jp": "竜巻のバリアを張り[nl]味方１人の[nl]ダメージを少なくする[nl]（射程：６）",
-  "en": "",
+  "en": "A tornado barrier reduces the damage one ally takes.[nl](Range: 6)",
   "ptr": [
    "800C17B0",
    "800C18B8"
@@ -728,7 +728,7 @@
   "id": "80011014",
   "kind": "technique help",
   "jp": "真空の誘導ミサイルで[nl]射程距離内の敵１体に[nl]ダメージを与える！[nl]（射程：４）",
-  "en": "",
+  "en": "A homing vacuum missile damages one enemy in range![nl](Range: 4)",
   "ptr": [
    "800C17AC",
    "800C18B4",
@@ -1964,7 +1964,7 @@
   "id": "800135B8",
   "kind": "command help",
   "jp": "ユニットを動かします[nl]通常、１回移動すると[nl]次のターンになるまで[nl]もう移動は出来ません",
-  "en": "",
+  "en": "Moves a unit. Normally, once it has moved, it can't move again until the next turn.",
   "ptr": [
    "80013750"
   ],
@@ -1974,7 +1974,7 @@
   "id": "80013614",
   "kind": "command help",
   "jp": "通常攻撃、ゲート、[nl]ジャンプは、[nl]１ターンで、どれか[nl]ひとつしか選べません",
-  "en": "",
+  "en": "Attack, Gate Skill and Jump: you can only choose one of them each turn.",
   "ptr": [
    "80013754"
   ],
@@ -1984,7 +1984,7 @@
   "id": "80013664",
   "kind": "command help",
   "jp": "味方１人のＨＰと[nl]毒などを回復させます[nl]ただし１ターンにつき[nl]１回しか使えません",
-  "en": "",
+  "en": "Restores one ally's HP or cures poison and the like, but only once a turn.",
   "ptr": [
    "80013758"
   ],
@@ -1994,7 +1994,7 @@
   "id": "800136B8",
   "kind": "command help",
   "jp": "現在の状態のまま[nl]次のターンまで[nl]何も行わない時[nl]使うコマンドです",
-  "en": "",
+  "en": "Use this command to stay as you are and do nothing until the next turn.",
   "ptr": [
    "8001375C"
   ],
@@ -2004,7 +2004,7 @@
   "id": "80013700",
   "kind": "command help",
   "jp": "そのユニットの状態を[nl]確認する時に使います[nl]１ターンの間に[nl]何度でも使えます",
-  "en": "",
+  "en": "Use this to check the unit's condition, as often as you like in a turn.",
   "ptr": [
    "80013760"
   ],
@@ -2014,7 +2014,7 @@
   "id": "80013764",
   "kind": "command help",
   "jp": "装備している武器で[nl]敵を攻撃します[nl]これを選ぶと[nl]他の行動は取れません",
-  "en": "",
+  "en": "Attacks an enemy with the equipped weapon. Rules out any other action.",
   "ptr": [
    "8001384C"
   ],
@@ -2024,7 +2024,7 @@
   "id": "800137B0",
   "kind": "command help",
   "jp": "ゲートを開いた後は[nl]ゲート技が使えます[nl]これを選ぶと[nl]他の行動は取れません",
-  "en": "",
+  "en": "Once the Gate is open, you can use a Gate Skill. Rules out any other action.",
   "ptr": [
    "80013850"
   ],
@@ -2034,7 +2034,7 @@
   "id": "80013800",
   "kind": "command help",
   "jp": "歩いては行けない[nl]高い所に上がります[nl]これを選ぶと[nl]他の行動は取れません",
-  "en": "",
+  "en": "Climbs to high places you can't walk to. Rules out any other action.",
   "ptr": [
    "80013854"
   ],
@@ -2044,7 +2044,7 @@
   "id": "80013858",
   "kind": "command help",
   "jp": "そのＭＡＰでの[nl]終了条件を確認します[nl]これが達成できないと[nl]ゲームオーバーです",
-  "en": "",
+  "en": "Shows what ends the battle on this map. If you can't achieve it, the game is over.",
   "ptr": [
    "80013948"
   ],
@@ -2054,7 +2054,7 @@
   "id": "800138AC",
   "kind": "command help",
   "jp": "作戦に参加している[nl]（ＭＡＰに出ている）[nl]全メンバーの[nl]現在の状態が見れます",
-  "en": "",
+  "en": "Shows the condition of every member in the operation (out on the map).",
   "ptr": [
    "8001394C"
   ],
@@ -2064,7 +2064,7 @@
   "id": "800138FC",
   "kind": "command help",
   "jp": "あなたの番が終わり[nl]敵の番になります[nl]実行する前に[nl]状況の確認を忘れずに",
-  "en": "",
+  "en": "Ends your turn and starts the enemy's. Check the situation before you do.",
   "ptr": [
    "80013950"
   ],
@@ -2074,7 +2074,7 @@
   "id": "80013954",
   "kind": "command help",
   "jp": "女の子と協力し[nl]ゲートロボを呼びます[nl]これを選ぶと[nl]他の行動は取れません",
-  "en": "",
+  "en": "Teams up with a girl to call a Gate Robo. Rules out any other action.",
   "ptr": [],
   "code": [
    "80043D84:80043D88"
@@ -2084,7 +2084,7 @@
   "id": "800139A0",
   "kind": "command help",
   "jp": "ゲートロボを[nl]強制的に消去します[nl]これを選ぶと[nl]他の行動は取れません",
-  "en": "",
+  "en": "Forces the Gate Robo to vanish. Rules out any other action.",
   "ptr": [],
   "code": [
    "80043D90:80043D94"
@@ -2094,7 +2094,7 @@
   "id": "800139E8",
   "kind": "command help",
   "jp": "味方ひとりのＨＰを[nl]少しだけ回復させます[nl]これを選ぶと[nl]他の行動は取れません",
-  "en": "",
+  "en": "Restores a little of one ally's HP. Rules out any other action.",
   "ptr": [],
   "code": [
    "80043DA4:80043DA8"
@@ -2104,7 +2104,7 @@
   "id": "80013A38",
   "kind": "command help",
   "jp": "味方ひとりの異常を[nl]完全に回復させます[nl]これを選ぶと[nl]他の行動は取れません",
-  "en": "",
+  "en": "Fully cures one ally's ailments. Rules out any other action.",
   "ptr": [],
   "code": [
    "80043DB0:80043DB4"

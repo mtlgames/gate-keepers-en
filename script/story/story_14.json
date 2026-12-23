@@ -4,56 +4,56 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "何とか、全ての敵を排除できたな……。",
-  "en": ""
+  "en": "We got rid of all the enemies somehow..."
  },
  {
   "id": "10D0055",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そう言えば操ちゃん、ニュータウンに、[nl]中学時代の友達が住んでるんだっけ。",
-  "en": ""
+  "en": "Come to think of it, Misao-chan, didn't you say a friend from junior high lives here in New Town?"
  },
  {
   "id": "10D009F",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "もし良かったら、まだ時間もあるし、[nl]こっそり友達に会ってきたら？[nl]その間、オレ、ここで待ってるからさ。",
-  "en": ""
+  "en": "We've still got time, so if you want, why not sneak off and see your friend? I'll wait right here."
  },
  {
   "id": "10D010F",
   "kind": "message",
   "speaker": "防人操",
   "jp": "いいんです……別に……。",
-  "en": ""
+  "en": "It's all right... really..."
  },
  {
   "id": "10D012B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "え？",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "10D0137",
   "kind": "message",
   "speaker": "防人操",
   "jp": "友達だなんて……ウソなんです……。[nl]向こうは私のことなんて……、[nl]きっと……覚えていませんから……。",
-  "en": ""
+  "en": "Calling him a friend... was a lie... I'm sure he... doesn't even... remember me..."
  },
  {
   "id": "10D01A1",
   "kind": "message",
   "speaker": "防人操",
   "jp": "彼とは同じクラスだっただけで……。[nl]ほとんど……口もきいたことなかった。[nl]だから友達なんて……ウソなんです……。",
-  "en": ""
+  "en": "We were only... in the same class... We hardly... ever spoke. So \"friend\"... was just a lie..."
  },
  {
   "id": "10D0217",
   "kind": "message",
   "speaker": "防人操",
   "jp": "でも休み時間……彼……図書室で……、[nl]私の好きな本を読んでいて……。[nl]それからは……私の方が勝手に……。",
-  "en": ""
+  "en": "But at recess... in the library... he was reading... a book I love... And after that... it was only me... on my own..."
  },
  {
   "id": "10D0281",
@@ -67,14 +67,14 @@
   "kind": "message",
   "speaker": "防人操",
   "jp": "暗くて……話も面白くなくて……、[nl]いつも変なこと……ぶつぶつ言ってて、[nl]そのくせ……プライドだけは高くて……。",
-  "en": ""
+  "en": "I'm gloomy... and no fun to talk to... always muttering... strange things... and even so... I'm so full of pride..."
  },
  {
   "id": "10D0305",
   "kind": "message",
   "speaker": "防人操",
   "jp": "こんな変な女……会いに行っても……、[nl]きっと……迷惑になるだけですから。",
-  "en": ""
+  "en": "If a strange girl like me... went to see him... I'm sure... I'd only be a bother."
  },
  {
   "id": "10D0351",
@@ -88,202 +88,202 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そんな悲しいこと言うなよ、操ちゃん。",
-  "en": ""
+  "en": "Don't say such sad things, Misao-chan."
  },
  {
   "id": "10D0389",
   "kind": "message",
   "speaker": "防人操",
   "jp": "いいんです……事実だから……。",
-  "en": ""
+  "en": "It's all right... It's the truth..."
  },
  {
   "id": "10D03AB",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "操ちゃん……。",
-  "en": ""
+  "en": "Misao-chan..."
  },
  {
   "id": "10D03D2",
   "kind": "message",
   "speaker": "秘書",
   "jp": "聞こえますか、隊長？",
-  "en": ""
+  "en": "Can you hear me, Captain?"
  },
  {
   "id": "10D03EA",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "あ、聞こえます。任務完了しました。[nl]これより本部に帰還しますので……。",
-  "en": ""
+  "en": "Oh, I hear you. Mission complete. We're on our way back to headquarters now..."
  },
  {
   "id": "10D0438",
   "kind": "message",
   "speaker": "秘書",
   "jp": "えっと、とにかく急いでください！[nl]ゲートキーパーズ隊に、[nl]新たな指令が下されましたから！",
-  "en": ""
+  "en": "Umm, anyway, please hurry! New orders have come in for the Gate Keepers!"
  },
  {
   "id": "10D0496",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "新たな指令……！？",
-  "en": ""
+  "en": "New orders...!?"
  },
  {
   "id": "10D04AA",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（いったい何だろう？）",
-  "en": ""
+  "en": "(What in the world could it be?)"
  },
  {
   "id": "10D04D5",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "新しい指令って、どういうことです！？[nl]まさか野球場に向かった部隊に、何か、[nl]大変なことでも起こったんですか！？",
-  "en": ""
+  "en": "What do you mean, new orders!? Don't tell me something awful happened to the unit that went to the ballpark!?"
  },
  {
   "id": "10D0550",
   "kind": "message",
   "speaker": "秘書",
   "jp": "いえ、野球場に向かった部隊も、[nl]敵を完全に撃破。[nl]ついさっき、本部に帰還しました。",
-  "en": ""
+  "en": "No, the ballpark unit completely defeated the enemy, too. They got back to headquarters just a little while ago."
  },
  {
   "id": "10D05A6",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "じゃ、いったい！？",
-  "en": ""
+  "en": "Then what is it!?"
  },
  {
   "id": "10D05C8",
   "kind": "message",
   "speaker": "司令",
   "jp": "そこから先は、私が説明しよう！",
-  "en": ""
+  "en": "Allow me to explain the rest!"
  },
  {
   "id": "10D05EC",
   "kind": "message",
   "speaker": "司令",
   "jp": "イギリスのマーガレット王女が、[nl]現在、この日本を訪れているのは、[nl]諸君らも知っているはずだ……。",
-  "en": ""
+  "en": "As I am sure you all know, Princess Margaret of England is visiting Japan at present..."
  },
  {
   "id": "10D065C",
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "オゥ？　それじゃ、もしかしたら、[nl]インベーダーの次のターゲットは、[nl]マーガレット王女なんデスか！？",
-  "en": ""
+  "en": "Oh? Then maybe ze next target of the Invaders, it is Princess Margaret!?"
  },
  {
   "id": "10D06CE",
   "kind": "message",
   "speaker": "司令",
   "jp": "いや、同じ王女ではあるが、[nl]マーガレット王女ではない……。",
-  "en": ""
+  "en": "No. It is indeed a princess, but not Princess Margaret..."
  },
  {
   "id": "10D070E",
   "kind": "message",
   "speaker": "司令",
   "jp": "インベーダーが狙っているのは、[nl]密かに来日していた、[nl]ヨーロッパ某国の王女なのだ！",
-  "en": ""
+  "en": "The Invaders are after the princess of a certain European country, who has come to Japan in secret!"
  },
  {
   "id": "10D0764",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ヨーロッパ……某国？",
-  "en": ""
+  "en": "A certain... European country?"
  },
  {
   "id": "10D0788",
   "kind": "message",
   "speaker": "秘書",
   "jp": "これが、その王女の写真です！",
-  "en": ""
+  "en": "This is a photo of the princess!"
  },
  {
   "id": "10D07AD",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "これ……ですか？",
-  "en": ""
+  "en": "This... is her?"
  },
  {
   "id": "10D07CA",
   "kind": "message",
   "speaker": "秘書",
   "jp": "あ、えっと、あっ、間違えました！[nl]これは、マーガレット王女ですね！[nl]すいません、今、切り替えます！",
-  "en": ""
+  "en": "Oh, umm, ah, I got it wrong! This is Princess Margaret, isn't it! I'm sorry, I'll switch it right now!"
  },
  {
   "id": "10D0835",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "何だぁ？　フランシーヌの写真？",
-  "en": ""
+  "en": "What the...? A photo of Francine?"
  },
  {
   "id": "10D085B",
   "kind": "message",
   "speaker": "フランシーヌ",
   "jp": "またまたミステイクです、秘書さん！[nl]フォトグラフ間違えてマース！[nl]早く王女様の写真、見せてくだサーイ！",
-  "en": ""
+  "en": "Again you make a mistake, Secretary-san! It is ze wrong photograph! Quick, please show us the princess!"
  },
  {
   "id": "10D08C9",
   "kind": "message",
   "speaker": "秘書",
   "jp": "え！？　えっと、えっと、えっと！",
-  "en": ""
+  "en": "Huh!? Umm, umm, ummm!"
  },
  {
   "id": "10D08EF",
   "kind": "message",
   "speaker": "秘書",
   "jp": "いいえ、これで合ってるんです！",
-  "en": ""
+  "en": "No, this is the right one!"
  },
  {
   "id": "10D0913",
   "kind": "message",
   "speaker": "秘書",
   "jp": "私も資料を見て驚いたんですけど、[nl]この王女様、本当に、[nl]フランシーヌそっくりなんですよ！",
-  "en": ""
+  "en": "I was surprised too when I saw the file, but this princess really does look exactly like Francine!"
  },
  {
   "id": "10D0973",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "たしかに……髪の毛の色も違うし……。",
-  "en": ""
+  "en": "You're right, it's not her... The hair is a different color..."
  },
  {
   "id": "10D099F",
   "kind": "message",
   "speaker": "フェイ",
   "jp": "目の色も、違ってるヨ！？",
-  "en": ""
+  "en": "Eyes are different color, too!"
  },
  {
   "id": "10D09C7",
   "kind": "message",
   "speaker": "司令",
   "jp": "ともかく、現地に急行してくれたまえ！[nl]王女をインベーダの魔の手から守り、[nl]可能ならば、敵の目的を探り出すのだ！",
-  "en": ""
+  "en": "In any case, hurry to the scene! Guard the princess from the Invaders' evil hands, and if you can, learn what they are after!"
  },
  {
   "id": "10D0A42",
   "kind": "message",
   "speaker": "司令",
   "jp": "出撃せよ、ゲートキーパーズ！",
-  "en": ""
+  "en": "Move out, Gate Keepers!"
  }
 ]

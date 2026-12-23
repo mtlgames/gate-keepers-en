@@ -124,189 +124,189 @@
   "kind": "talk",
   "speaker": "秘書",
   "jp": "聞こえますか、隊長さん！",
-  "en": ""
+  "en": "Can you hear me, Captain-san?"
  },
  {
   "id": "20A0001",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "はい、こちら[family]です！",
-  "en": ""
+  "en": "Yes, this is [family]!"
  },
  {
   "id": "20A0002",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "行方不明になった水爆は、全部で４発。[nl]敵も水爆を探していますが、[nl]幸い、探知機を持っていないようです。",
-  "en": ""
+  "en": "Four H-bombs went missing in all. The enemy is after them too, but luckily they don't seem to have a detector."
  },
  {
   "id": "20A0003",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "大雪山観測所が探知した所によると、[nl]以下の四つのあたりに、[nl]反応らしき物があるようです！",
-  "en": ""
+  "en": "The Daisetsuzan observatory has picked up what look like readings around these four spots!"
  },
  {
   "id": "20A0004",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "え？　どこですか、秘書さん？",
-  "en": ""
+  "en": "Huh? Where are they, Secretary-san?"
  },
  {
   "id": "20A0005",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "今から指示します！",
-  "en": ""
+  "en": "I'll point them out now!"
  },
  {
   "id": "20A0006",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "この周辺に「移動」してみてください！",
-  "en": ""
+  "en": "Please try using \"Move\" to get somewhere around here!"
  },
  {
   "id": "20A0007",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "今回の作戦は、敵の撃破よりも、[nl]４発の水爆の全てを、[nl]見つけだすことが優先されます！",
-  "en": ""
+  "en": "In this operation, finding all four H-bombs comes before defeating the enemy!"
  },
  {
   "id": "20A0008",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A0009",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A000A",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A000B",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A000C",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A000D",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A000E",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A000F",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A0010",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A0011",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A0012",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A0013",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A0014",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A0015",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "くッ、インベーダーの増援部隊か！[nl]やつら、そんなに水爆が欲しいのか！？",
-  "en": ""
+  "en": "Rats, Invader reinforcements! Do they want those H-bombs that badly!?"
  },
  {
   "id": "20A0016",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "くッ、雪の中で待ち伏せしていたのか！？",
-  "en": ""
+  "en": "Rats, they were lying in wait under the snow!?"
  },
  {
   "id": "20A0017",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "いったい、何が起こったんだ？[nl]今の、ゲート能力みたいだけど！？",
-  "en": ""
+  "en": "What the heck just happened? That looked like a Gate power!?"
  },
  {
   "id": "20A0018",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "あなたたちのせいで、雪の下の、[nl]ウルップ草の芽、[nl]みんな、踏みつぶされてしまった。",
-  "en": ""
+  "en": "Because of you, the urup flowers budding under the snow... All of them are trampled."
  },
  {
   "id": "20A0019",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "君は、いったい？",
-  "en": ""
+  "en": "Who in the world are you?"
  },
  {
   "id": "20A001A",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "私は、私。",
-  "en": ""
+  "en": "I am I."
  },
  {
   "id": "20A001B",
@@ -320,35 +320,35 @@
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "とにかく、ここは危ない。[nl]君はどこかに隠れていた方がいい。",
-  "en": ""
+  "en": "Anyway, it's dangerous here. You'd better go hide somewhere."
  },
  {
   "id": "20A001D",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "ううん、戦う。",
-  "en": ""
+  "en": "No. I will fight."
  },
  {
   "id": "20A001E",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "戦う……って言ったって？",
-  "en": ""
+  "en": "Fight...? What do you mean, fight?"
  },
  {
   "id": "20A001F",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "もう戦（いくさ）、見たくないから。[nl]私が、この手で戦いを終わらせる。",
-  "en": ""
+  "en": "I do not wish to see any more war. With these hands, I will end the fighting."
  },
  {
   "id": "20A0020",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "な、何のことだかサッパリだけど、[nl]とにかく、一緒に来るんだ。[nl]あまり離れたりしちゃダメだよ。",
-  "en": ""
+  "en": "I-I've got no idea what you're talking about, but come with us, okay? And don't wander too far off."
  },
  {
   "id": "20A0021",
@@ -362,126 +362,126 @@
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A0023",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A0024",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A0025",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A0026",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A0027",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A0028",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A0029",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A002A",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A002B",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A002C",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A002D",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A002E",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "くッ、インベーダーの増援部隊か！[nl]やつら、そんなに水爆が欲しいのか！？",
-  "en": ""
+  "en": "Rats, Invader reinforcements! Do they want those H-bombs that badly!?"
  },
  {
   "id": "20A002F",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "くッ、雪の中で待ち伏せしていたのか！？",
-  "en": ""
+  "en": "Rats, they were lying in wait under the snow!?"
  },
  {
   "id": "20A0030",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "いったい、何が起こったんだ？[nl]今の、ゲート能力みたいだけど！？",
-  "en": ""
+  "en": "What the heck just happened? That looked like a Gate power!?"
  },
  {
   "id": "20A0031",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "あなたたちのせいで、雪の下の、[nl]ウルップ草の芽、[nl]みんな、踏みつぶされてしまった。",
-  "en": ""
+  "en": "Because of you, the urup flowers budding under the snow... All of them are trampled."
  },
  {
   "id": "20A0032",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "君は、いったい？",
-  "en": ""
+  "en": "Who in the world are you?"
  },
  {
   "id": "20A0033",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "私は、私。",
-  "en": ""
+  "en": "I am I."
  },
  {
   "id": "20A0034",
@@ -495,35 +495,35 @@
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "とにかく、ここは危ない。[nl]君はどこかに隠れていた方がいい。",
-  "en": ""
+  "en": "Anyway, it's dangerous here. You'd better go hide somewhere."
  },
  {
   "id": "20A0036",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "ううん、戦う。",
-  "en": ""
+  "en": "No. I will fight."
  },
  {
   "id": "20A0037",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "戦う……って言ったって？",
-  "en": ""
+  "en": "Fight...? What do you mean, fight?"
  },
  {
   "id": "20A0038",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "もう戦（いくさ）、見たくないから。[nl]私が、この手で戦いを終わらせる。",
-  "en": ""
+  "en": "I do not wish to see any more war. With these hands, I will end the fighting."
  },
  {
   "id": "20A0039",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "な、何のことだかサッパリだけど、[nl]とにかく、一緒に来るんだ。[nl]あまり離れたりしちゃダメだよ。",
-  "en": ""
+  "en": "I-I've got no idea what you're talking about, but come with us, okay? And don't wander too far off."
  },
  {
   "id": "20A003A",
@@ -537,126 +537,126 @@
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A003C",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A003D",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A003E",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A003F",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A0040",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A0041",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A0042",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A0043",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A0044",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A0045",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A0046",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A0047",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "くッ、インベーダーの増援部隊か！[nl]やつら、そんなに水爆が欲しいのか！？",
-  "en": ""
+  "en": "Rats, Invader reinforcements! Do they want those H-bombs that badly!?"
  },
  {
   "id": "20A0048",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "くッ、雪の中で待ち伏せしていたのか！？",
-  "en": ""
+  "en": "Rats, they were lying in wait under the snow!?"
  },
  {
   "id": "20A0049",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "いったい、何が起こったんだ？[nl]今の、ゲート能力みたいだけど！？",
-  "en": ""
+  "en": "What the heck just happened? That looked like a Gate power!?"
  },
  {
   "id": "20A004A",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "あなたたちのせいで、雪の下の、[nl]ウルップ草の芽、[nl]みんな、踏みつぶされてしまった。",
-  "en": ""
+  "en": "Because of you, the urup flowers budding under the snow... All of them are trampled."
  },
  {
   "id": "20A004B",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "君は、いったい？",
-  "en": ""
+  "en": "Who in the world are you?"
  },
  {
   "id": "20A004C",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "私は、私。",
-  "en": ""
+  "en": "I am I."
  },
  {
   "id": "20A004D",
@@ -670,35 +670,35 @@
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "とにかく、ここは危ない。[nl]君はどこかに隠れていた方がいい。",
-  "en": ""
+  "en": "Anyway, it's dangerous here. You'd better go hide somewhere."
  },
  {
   "id": "20A004F",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "ううん、戦う。",
-  "en": ""
+  "en": "No. I will fight."
  },
  {
   "id": "20A0050",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "戦う……って言ったって？",
-  "en": ""
+  "en": "Fight...? What do you mean, fight?"
  },
  {
   "id": "20A0051",
   "kind": "talk",
   "speaker": "北条雪乃",
   "jp": "もう戦（いくさ）、見たくないから。[nl]私が、この手で戦いを終わらせる。",
-  "en": ""
+  "en": "I do not wish to see any more war. With these hands, I will end the fighting."
  },
  {
   "id": "20A0052",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "な、何のことだかサッパリだけど、[nl]とにかく、一緒に来るんだ。[nl]あまり離れたりしちゃダメだよ。",
-  "en": ""
+  "en": "I-I've got no idea what you're talking about, but come with us, okay? And don't wander too far off."
  },
  {
   "id": "20A0053",
@@ -712,179 +712,179 @@
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A0055",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A0056",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A0057",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A0058",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A0059",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A005A",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A005B",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A005C",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A005D",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A005E",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "了解、イージス！",
-  "en": ""
+  "en": "Roger, A.E.G.I.S.!"
  },
  {
   "id": "20A005F",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "残る水爆は[w1]発！",
-  "en": ""
+  "en": "H-bombs left to find: [w1]!"
  },
  {
   "id": "20A0060",
   "kind": "talk",
   "speaker": "秘書",
   "jp": "あっ！？　いま反応を確認しました！[nl]そこに水爆が埋もれています！[nl]直ちに起爆装置を解除してください！",
-  "en": ""
+  "en": "Ah!? I just got a reading! There's an H-bomb buried right there! Please disarm the detonator at once!"
  },
  {
   "id": "20A0061",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "よし、これで全ての水爆を回収したぞ！",
-  "en": ""
+  "en": "All right, that's every last H-bomb recovered!"
  },
  {
   "id": "20A0062",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "ふふン、インベーダーどもめ、[nl]水爆を手に入れられなくて、[nl]尻尾を巻いて逃げて行ったな。",
-  "en": ""
+  "en": "Heh heh! No H-bombs for you, Invaders! Look at 'em run off with their tails between their legs."
  },
  {
   "id": "20A0063",
   "kind": "retreat",
   "speaker": "浮矢瞬",
   "jp": "ま……まさか……ここまで来て、[nl]地球防衛に……失敗しちまうなんて！[nl]オ……オレは……隊長……失格……。",
-  "en": ""
+  "en": "N-No way... To come this far... and then fail at Earth defense! I... I'm... no good... as a captain..."
  },
  {
   "id": "20A0064",
   "kind": "retreat",
   "speaker": "生沢ルリ子",
   "jp": "もうダメ！　あまりに傷が深すぎる！[nl]後はまかせたわ、隊長！[nl]あなたなら、きっと出来るはずよ！",
-  "en": ""
+  "en": "I can't go on! I'm hurt too badly! I'm leaving the rest to you, Captain! I know you can do it!"
  },
  {
   "id": "20A0065",
   "kind": "retreat",
   "speaker": "近衛かおる",
   "jp": "そんな、私が負けちゃうなんて！？[nl]す、すみません隊長！[nl]地球防衛任務から、離脱します！",
-  "en": ""
+  "en": "No way, I can't have lost!? I-I'm sorry, Captain! Withdrawing from Earth defense duty!"
  },
  {
   "id": "20A0066",
   "kind": "retreat",
   "speaker": "防人操",
   "jp": "言論統制……暴力による支配……。[nl]力に……負けました……。[nl]ひとまず……本部に帰還します……。",
-  "en": ""
+  "en": "Censorship... rule by violence... I lost... to brute force... Returning... to base for now..."
  },
  {
   "id": "20A0067",
   "kind": "retreat",
   "speaker": "朝霧麗子",
   "jp": "あらまぁ、やられちゃいましたぁ？[nl]ちょっと目まいもしますのでぇ、[nl]後ろの方で、休んでいますねぇぇぇ。",
-  "en": ""
+  "en": "Oh myyy, did they get me? I feel a bit dizzy, so I'll just go and rest in the baaack, all right?"
  },
  {
   "id": "20A0068",
   "kind": "retreat",
   "speaker": "ジュン",
   "jp": "くッ、この私が、何てザマなの！？[nl]悪いけど、後は頼んだわよ！[nl]隊長らしい所、見せてちょうだい！",
-  "en": ""
+  "en": "Tch! Me, in this sorry state!? I'm leaving the rest to you. Show me you can act like a captain!"
  },
  {
   "id": "20A0069",
   "kind": "retreat",
   "speaker": "フェイ",
   "jp": "あやややややや！？　もうダメ！[nl]体ボロボロになっちゃたヨ！[nl]タイチョさん、後は頼んだからネ！",
-  "en": ""
+  "en": "Ayayaya!? No more! Fei is all beat up! Cap'n-san, you do the rest, okay?"
  },
  {
   "id": "20A006A",
   "kind": "retreat",
   "speaker": "北条雪乃",
   "jp": "あ。",
-  "en": ""
+  "en": "Ah."
  },
  {
   "id": "20A006B",
   "kind": "retreat",
   "speaker": "フランシーヌ",
   "jp": "アイムソーリー、リーダー！[nl]あまりにダメージ大きすぎマス！[nl]戦闘から、離脱させて下さい！",
-  "en": ""
+  "en": "I'm sorry, Leader! Ze damage, it is too big! Please, let me ride off from zis battle!"
  },
  {
   "id": "20A006C",
   "kind": "objective",
   "jp": "本作戦の目的は、[nl]「全ての水爆を回収せよ！」[nl]です。頑張ってください。",
-  "en": ""
+  "en": "Mission objective: \"Recover all the H-bombs!\" Good luck out there."
  },
  {
   "id": "20A006D",
   "kind": "objective",
   "jp": "変更後の作戦",
-  "en": ""
+  "en": "Revised mission"
  }
 ]

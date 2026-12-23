@@ -25,7 +25,7 @@
   "kind": "message",
   "speaker": "司令",
   "jp": "まずは突然の非礼を、わびさせて欲しい。[nl]だが、時間のない我々には、[nl]こうするより他に、手段がなかったんだ。",
-  "en": "First, let me apologize for being so abrupt. But we are short of time, and we had no other way."
+  "en": "First, let me apologize for our sudden rudeness. But we are short of time, and we had no other way."
  },
  {
   "id": "1000112",
@@ -73,35 +73,35 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "わかったよ、行きゃいいんだろ。[nl]それにしても、とんだハプニングだな。",
-  "en": ""
+  "en": "All right, I'll go, I'll go. Man, what a crazy thing to happen, though."
  },
  {
   "id": "1000302",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "いきなり来てくれって言われても……。",
-  "en": ""
+  "en": "You can't just ask a guy to come along out of nowhere..."
  },
  {
   "id": "1000339",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "お願い、[family]君！",
-  "en": ""
+  "en": "Please, [family]-kun!"
  },
  {
   "id": "100034D",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "私たち、ワルモノなんかじゃないわ。[nl]あなたの疑問を説明するから、[nl]ちょっとだけ、一緒に来て欲しいの！",
-  "en": ""
+  "en": "We're not the bad guys, honest. We'll answer all your questions, so please, just come with us for a little while!"
  },
  {
   "id": "10003B5",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "うーん……。",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "10003C4",
@@ -114,125 +114,125 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "悪いけど……やっぱり……。",
-  "en": ""
+  "en": "Sorry, but... I don't think I..."
  },
  {
   "id": "100040B",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "そんなこと言わずに、お願い！",
-  "en": ""
+  "en": "Oh, don't say that! Please!"
  },
  {
   "id": "100042B",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "うーん……。",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "1000440",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "わかったよ、行きゃいいんだろ。[nl]それにしても、とんだハプニングだな。",
-  "en": ""
+  "en": "All right, I'll go, I'll go. Man, what a crazy thing to happen, though."
  },
  {
   "id": "1000494",
   "kind": "message",
   "speaker": "司令",
   "jp": "では、専用トレーラーが待っている。[nl]詳しい話は、その中で行うことにしよう。",
-  "en": ""
+  "en": "Then come. Our special trailer is waiting. We shall discuss the details inside."
  },
  {
   "id": "10004F8",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "それじゃ、さっそく聞かせてもらおうか。",
-  "en": ""
+  "en": "Okay then, let's hear it, right now."
  },
  {
   "id": "1000520",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "どうしてオレをおそったのか。[nl]地球防衛機構って何なのか。[nl]それと、ゴールキーパーって何なのか。",
-  "en": ""
+  "en": "Why'd you attack me? What's this Earth Defense Organization? And what the heck is a Goalkeeper?"
  },
  {
   "id": "100058E",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "だから、ゲートキーパー！",
-  "en": ""
+  "en": "I told you, it's Gate Keeper!"
  },
  {
   "id": "10005AA",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そ、そう、それだよ、それ！[nl]そのゲートキーパーってのは……。",
-  "en": ""
+  "en": "Y-Yeah, that's it, that's the one! So, this Gate Keeper thing..."
  },
  {
   "id": "10005F9",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "な、何だ！？　急に停まって！？",
-  "en": ""
+  "en": "Wh-What the!? Why'd we stop all of a sudden!?"
  },
  {
   "id": "1000624",
   "kind": "message",
   "speaker": "司令",
   "jp": "悪いが、説明は後回しになりそうだ。",
-  "en": ""
+  "en": "I am sorry, but it seems the explanation will have to wait."
  },
  {
   "id": "100064C",
   "kind": "message",
   "speaker": "司令",
   "jp": "敵が我々の意図を察知したらしい。[nl]ここで足止めを喰うわけにはいかん。[nl]生沢君。すまないが、迎撃を頼む！",
-  "en": ""
+  "en": "The enemy seems to be on to us. We cannot afford to be held up here. I am sorry, Ikusawa-kun, but please intercept them!"
  },
  {
   "id": "10006C2",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "了解です！",
-  "en": ""
+  "en": "Roger!"
  },
  {
   "id": "10006D2",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "[family]君、あなたも出るのよ！",
-  "en": ""
+  "en": "[family]-kun, you're coming too!"
  },
  {
   "id": "10006F2",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "どうやら敵は、ヒューマノイド型の[nl]インベーダーみたい。[nl]腕試しに、ちょうどいい相手だわ。",
-  "en": ""
+  "en": "It looks like the enemy are humanoid Invaders. They're just right for testing your skills."
  },
  {
   "id": "100074E",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "インベーダー？　宇宙人か！？",
-  "en": ""
+  "en": "Invaders? You mean spacemen!?"
  },
  {
   "id": "100076C",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "おいおい、ＳＦ小説の読みすぎだよ。[nl]ＴＶの怪獣モノじゃないんだから。[nl]この科学万能の時代に、そんなモノ。",
-  "en": ""
+  "en": "Hey, c'mon, you've read too much science fiction. This isn't some TV monster show. Things like that, in this age of science?"
  },
  {
   "id": "10007E1",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "とにかく、私と一緒に出るの！[nl]ゲートの本当の使い方、[nl]戦いの中で、教えてあげる！",
-  "en": ""
+  "en": "Never mind that, just get out there with me! I'll teach you how to really use your Gate while we fight!"
  }
 ]
