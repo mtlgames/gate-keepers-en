@@ -20,3 +20,6 @@ One line each: the skill file it belongs in, then the fact.
 - pipeline.md §Identity: test the relocation path in the game too: move files to the free area, overwrite their old sectors, and compare scenes with the original.
 - pipeline.md §Checks: run one pytest process per test file side by side; the pre-commit check here takes 11 s with two 600 MB rebuilds in it.
 - SKILL.md Step 0: `doctor.py` takes one `--smoke` command and needs the hook committed first; a two-disc repo wraps it (`tools/doctor_check.py`) and boots the second disc beside it.
+- pipeline.md §Extract: when a script file is parsed by the game itself (numbers and quoted strings in plain text), read that loader first and let the extractor follow it: count, order and end rule prove that every string is read, and the copy loop gives the buffer sizes. A regex on the line shape took two unit names for talk lines.
+- pipeline.md §Extract: check `||` or 00 end marks backwards too (a mark behind a glyph must close a known string): it finds strings a forward scan missed, whatever their alignment.
+- pipeline.md §Extract: a loader that copies two bytes at a time to a closing quote runs past it when the English has an odd number of half-width letters: pad in the encoder and refuse odd lengths in the insert.

@@ -1,4 +1,4 @@
-"""The one-command check (the pre-commit hook runs it): dump hashes, tests, then the script lint once script/ has text.
+"""The one-command check (the pre-commit hook runs it): dump hashes, tests, then the script lint once tools/batches.py exists.
 
 The steps run side by side, one per test file: a test file must not write where another one reads or writes.
 Exit 1 if any step fails. A clone without the dumps skips the hash step; a wrong dump still fails.
@@ -24,7 +24,7 @@ def main():
         steps.insert(0, ["tools/check_rom.py"])
     else:
         print("no dumps in rom/: hash check skipped")
-    if any((ROOT / "script").glob("*.tsv")):
+    if (ROOT / "tools/batches.py").exists():
         steps.append(["tools/batches.py", "check"])
     failed = []
     with ThreadPoolExecutor(6) as pool:

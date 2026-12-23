@@ -1,0 +1,824 @@
+[
+ {
+  "id": "314020D5C",
+  "kind": "disc message",
+  "jp": "ＤＩＳＣをかえてください",
+  "en": ""
+ },
+ {
+  "id": "314020D78",
+  "kind": "disc message",
+  "jp": "再生停止しますか？　　　",
+  "en": ""
+ },
+ {
+  "id": "314020D94",
+  "kind": "disc message",
+  "jp": "ＤＩＳＣが入っていません",
+  "en": ""
+ },
+ {
+  "id": "314020DB2",
+  "kind": "movie title",
+  "jp": "オープニング　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020DD0",
+  "kind": "movie title",
+  "jp": "全ての始まり　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020DEE",
+  "kind": "movie title",
+  "jp": "インベーダーの恐怖　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020E0C",
+  "kind": "movie title",
+  "jp": "集結ゲートキーパーズ　　　",
+  "en": ""
+ },
+ {
+  "id": "314020E2A",
+  "kind": "movie title",
+  "jp": "トヨタスポーツ８００　　　",
+  "en": ""
+ },
+ {
+  "id": "314020E48",
+  "kind": "movie title",
+  "jp": "潜入フォークゲリラ　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020E66",
+  "kind": "movie title",
+  "jp": "最凶の敵！　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020E84",
+  "kind": "movie title",
+  "jp": "新たなる力　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020EA2",
+  "kind": "movie title",
+  "jp": "Ｘ－１５発進！　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020EC0",
+  "kind": "movie title",
+  "jp": "幽霊戦艦あらわる　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020EDE",
+  "kind": "movie title",
+  "jp": "１０４号、応答せよ　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020EFC",
+  "kind": "movie title",
+  "jp": "極東支部陥落！　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020F1A",
+  "kind": "movie title",
+  "jp": "多摩川絶対防衛線　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020F38",
+  "kind": "movie title",
+  "jp": "最期の戦いへ……　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020F56",
+  "kind": "movie title",
+  "jp": "暗黒の塔、崩壊　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020F74",
+  "kind": "movie title",
+  "jp": "死闘　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020F92",
+  "kind": "movie title",
+  "jp": "悲しみ　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020FB0",
+  "kind": "movie title",
+  "jp": "近衛かおる　ＥＤ　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020FCE",
+  "kind": "movie title",
+  "jp": "フランシーヌ　ＥＤ　　　　",
+  "en": ""
+ },
+ {
+  "id": "314020FEC",
+  "kind": "movie title",
+  "jp": "生沢ルリ子　ＥＤ　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402100A",
+  "kind": "movie title",
+  "jp": "防人操　ＥＤ　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021028",
+  "kind": "movie title",
+  "jp": "朝霧麗子　ＥＤ　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021046",
+  "kind": "movie title",
+  "jp": "ジュン　ＥＤ　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021064",
+  "kind": "movie title",
+  "jp": "フェイ　ＥＤ　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021082",
+  "kind": "movie title",
+  "jp": "北条雪乃　ＥＤ　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140210A0",
+  "kind": "movie title",
+  "jp": "オープニング（ＳＰ）　　　",
+  "en": ""
+ },
+ {
+  "id": "3140210C0",
+  "kind": "picture title",
+  "jp": "ライチをすすめられる　　　",
+  "en": ""
+ },
+ {
+  "id": "3140210DE",
+  "kind": "picture title",
+  "jp": "南の島で　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140210FC",
+  "kind": "picture title",
+  "jp": "探していた本　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402111A",
+  "kind": "picture title",
+  "jp": "おまけ１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021138",
+  "kind": "picture title",
+  "jp": "おまけ２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021156",
+  "kind": "picture title",
+  "jp": "南の島で　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021174",
+  "kind": "picture title",
+  "jp": "月のかけら　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021192",
+  "kind": "picture title",
+  "jp": "屋上で……　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140211B0",
+  "kind": "picture title",
+  "jp": "おまけ１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140211CE",
+  "kind": "picture title",
+  "jp": "おまけ２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140211EC",
+  "kind": "picture title",
+  "jp": "一緒にプリント運び　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402120A",
+  "kind": "picture title",
+  "jp": "南の島で　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021228",
+  "kind": "picture title",
+  "jp": "屋上で……　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021246",
+  "kind": "picture title",
+  "jp": "ただいま体育の授業中　　　",
+  "en": ""
+ },
+ {
+  "id": "314021264",
+  "kind": "picture title",
+  "jp": "遠い日の記憶　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021282",
+  "kind": "picture title",
+  "jp": "おまけ１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140212A0",
+  "kind": "picture title",
+  "jp": "おまけ２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140212BE",
+  "kind": "picture title",
+  "jp": "南の島で　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140212DC",
+  "kind": "picture title",
+  "jp": "探していた本　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140212FA",
+  "kind": "picture title",
+  "jp": "ただいま体育の授業中　　　",
+  "en": ""
+ },
+ {
+  "id": "314021318",
+  "kind": "picture title",
+  "jp": "告白　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021336",
+  "kind": "picture title",
+  "jp": "おまけ１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021354",
+  "kind": "picture title",
+  "jp": "おまけ２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021372",
+  "kind": "picture title",
+  "jp": "保健室でお茶　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021390",
+  "kind": "picture title",
+  "jp": "南の島で　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140213AE",
+  "kind": "picture title",
+  "jp": "二人だけの人形劇　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140213CC",
+  "kind": "picture title",
+  "jp": "おまけ１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140213EA",
+  "kind": "picture title",
+  "jp": "おまけ２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021408",
+  "kind": "picture title",
+  "jp": "南の島で　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021426",
+  "kind": "picture title",
+  "jp": "探し求めていた敵　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021444",
+  "kind": "picture title",
+  "jp": "決意　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021462",
+  "kind": "picture title",
+  "jp": "おまけ１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021480",
+  "kind": "picture title",
+  "jp": "おまけ２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402149E",
+  "kind": "picture title",
+  "jp": "犬さん猫さん　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140214BC",
+  "kind": "picture title",
+  "jp": "南の島で　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140214DA",
+  "kind": "picture title",
+  "jp": "浮矢、大ピンチ！？　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140214F8",
+  "kind": "picture title",
+  "jp": "涙　　　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021516",
+  "kind": "picture title",
+  "jp": "おまけ１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021534",
+  "kind": "picture title",
+  "jp": "おまけ２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021552",
+  "kind": "picture title",
+  "jp": "南の島で　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021570",
+  "kind": "picture title",
+  "jp": "肩の上のお友達　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402158E",
+  "kind": "picture title",
+  "jp": "遠い記憶　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140215AC",
+  "kind": "picture title",
+  "jp": "おまけ１　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140215CA",
+  "kind": "picture title",
+  "jp": "おまけ２　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140215E8",
+  "kind": "picture title",
+  "jp": "建設中の極東支部　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021606",
+  "kind": "picture title",
+  "jp": "地球防衛免許証　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021624",
+  "kind": "picture title",
+  "jp": "了解イージス　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021642",
+  "kind": "picture title",
+  "jp": "新幹線開業式　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021660",
+  "kind": "picture title",
+  "jp": "東京タワー　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402167E",
+  "kind": "picture title",
+  "jp": "東名高速　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402169C",
+  "kind": "picture title",
+  "jp": "トヨタスポーツ８００　　　",
+  "en": ""
+ },
+ {
+  "id": "3140216BA",
+  "kind": "picture title",
+  "jp": "新宿西口広場　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140216D8",
+  "kind": "picture title",
+  "jp": "ＮＦ－１０４Ａ　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140216F6",
+  "kind": "picture title",
+  "jp": "アポロ１１号・１　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021714",
+  "kind": "picture title",
+  "jp": "アポロ１１号・２　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021732",
+  "kind": "picture title",
+  "jp": "南の島で　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021750",
+  "kind": "picture title",
+  "jp": "月着陸　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402176E",
+  "kind": "picture title",
+  "jp": "霞ヶ関ビル　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402178C",
+  "kind": "picture title",
+  "jp": "ゲートロボ　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140217AA",
+  "kind": "picture title",
+  "jp": "マーガレット王女　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140217C8",
+  "kind": "picture title",
+  "jp": "マリアンヌ王女　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140217E6",
+  "kind": "picture title",
+  "jp": "インベーダーの謎　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021804",
+  "kind": "picture title",
+  "jp": "アポロ１２号　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021822",
+  "kind": "picture title",
+  "jp": "月の石　　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021840",
+  "kind": "picture title",
+  "jp": "首都高速　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402185E",
+  "kind": "picture title",
+  "jp": "戦艦ロボ出現！　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402187C",
+  "kind": "picture title",
+  "jp": "出撃せよ！　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402189A",
+  "kind": "picture title",
+  "jp": "最終決戦へ　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140218B8",
+  "kind": "picture title",
+  "jp": "建設中の万博会場　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140218D6",
+  "kind": "picture title",
+  "jp": "全員クリア記念　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140218F6",
+  "kind": "song title",
+  "jp": "近衛かおる　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402190E",
+  "kind": "song title",
+  "jp": "フランシーヌ　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021926",
+  "kind": "song title",
+  "jp": "生沢ルリ子　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402193E",
+  "kind": "song title",
+  "jp": "防人　操　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021956",
+  "kind": "song title",
+  "jp": "朝霧麗子　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402196E",
+  "kind": "song title",
+  "jp": "ジュン　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021986",
+  "kind": "song title",
+  "jp": "フェイ　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "31402199E",
+  "kind": "song title",
+  "jp": "北条雪乃　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140219B6",
+  "kind": "song title",
+  "jp": "その他（司令秘書）　",
+  "en": ""
+ },
+ {
+  "id": "3140219D0",
+  "kind": "chapter title",
+  "jp": "戦いの序曲　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "3140219EE",
+  "kind": "chapter title",
+  "jp": "君がゲートキーパーだ！　　",
+  "en": ""
+ },
+ {
+  "id": "314021A0C",
+  "kind": "chapter title",
+  "jp": "初めての戦い　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021A2A",
+  "kind": "chapter title",
+  "jp": "新幹線大爆破　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021A48",
+  "kind": "chapter title",
+  "jp": "東京タワー殺人電波作戦　　",
+  "en": ""
+ },
+ {
+  "id": "314021A66",
+  "kind": "chapter title",
+  "jp": "中国からのお客様　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021A84",
+  "kind": "chapter title",
+  "jp": "東名高速大爆走（前編）　　",
+  "en": ""
+ },
+ {
+  "id": "314021AA2",
+  "kind": "chapter title",
+  "jp": "東名高速大爆走（後編）　　",
+  "en": ""
+ },
+ {
+  "id": "314021AC0",
+  "kind": "chapter title",
+  "jp": "潜入！フォークゲリラ　　　",
+  "en": ""
+ },
+ {
+  "id": "314021ADE",
+  "kind": "chapter title",
+  "jp": "消えた超音速旅客機　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021AFC",
+  "kind": "chapter title",
+  "jp": "消えた水爆　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021B1A",
+  "kind": "chapter title",
+  "jp": "アポロ１１号を守り抜け！！",
+  "en": ""
+ },
+ {
+  "id": "314021B38",
+  "kind": "chapter title",
+  "jp": "超高層の激突！！（前編）　",
+  "en": ""
+ },
+ {
+  "id": "314021B56",
+  "kind": "chapter title",
+  "jp": "超高層の激突！！（後編）　",
+  "en": ""
+ },
+ {
+  "id": "314021B74",
+  "kind": "chapter title",
+  "jp": "東京の休日　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021B92",
+  "kind": "chapter title",
+  "jp": "魔のニュータウン計画　　　",
+  "en": ""
+ },
+ {
+  "id": "314021BB0",
+  "kind": "chapter title",
+  "jp": "野球の敵を場外に飛ばせ！！",
+  "en": ""
+ },
+ {
+  "id": "314021BCE",
+  "kind": "chapter title",
+  "jp": "日本グランプリを救え！　　",
+  "en": ""
+ },
+ {
+  "id": "314021BEC",
+  "kind": "chapter title",
+  "jp": "Ｘ－１５出撃せよ　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021C0A",
+  "kind": "chapter title",
+  "jp": "月の石のひみつ　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021C28",
+  "kind": "chapter title",
+  "jp": "首都高大決戦　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021C46",
+  "kind": "chapter title",
+  "jp": "謎の消失事件を追え！　　　",
+  "en": ""
+ },
+ {
+  "id": "314021C64",
+  "kind": "chapter title",
+  "jp": "毒ガス作戦ＳＯＳ！！　　　",
+  "en": ""
+ },
+ {
+  "id": "314021C82",
+  "kind": "chapter title",
+  "jp": "１０４号応答せよ！！　　　",
+  "en": ""
+ },
+ {
+  "id": "314021CA0",
+  "kind": "chapter title",
+  "jp": "奪われた月の石…　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021CBE",
+  "kind": "chapter title",
+  "jp": "ゲートキーパーズ西へ！！　",
+  "en": ""
+ },
+ {
+  "id": "314021CDC",
+  "kind": "chapter title",
+  "jp": "暗黒の塔　　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021CFA",
+  "kind": "chapter title",
+  "jp": "最後の戦い　　　　　　　　",
+  "en": ""
+ },
+ {
+  "id": "314021D18",
+  "kind": "chapter title",
+  "jp": "ゲートキーパーズ　　　　　",
+  "en": ""
+ }
+]

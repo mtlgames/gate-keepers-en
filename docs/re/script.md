@@ -25,12 +25,12 @@ Tool: `tools/scn.py` (`ops`, `dis N`, `check`). 58 files, 7,074 messages, 131 ch
 ## Commands we know
 - **verified** (decode, code) `B1` message, `B4` choice list (options separated by `B1B1`), `86` = count, then one address per choice, `93` goto.
 - **verified (test)** `BC` branch: length, condition count, conditions, one address per condition. Condition sizes: `BA` 1 byte; `8C 8D 8E` 2; `8F 90` 3; `88 89` 4; `91 92` 2 + a count byte.
-- **verified** (decode) `9E` speaker, `9F` portrait (FFFF = none), `A0` expression, `A9` voice number (u16), `97` set flag, `A4` date, `B7` flag list. `99` clears a flag, `9B 9C` change affection, `9D` movie, `AD` next battle, `C2` staff roll (code). **guess**: the meaning of the others; the build copies them as they are.
+- **verified** (decode) `9E` speaker (index into the name pointers at 0x800C489C, 88 entries), `9F` portrait (FFFF = none), `A0` expression, `A9` voice number (u16), `97` set flag, `A4` date, `B7` flag list. `99` clears a flag, `9B 9C` change affection, `9D` movie, `AD` next battle, `C2` staff roll (code). **guess**: the meaning of the others; the build copies them as they are.
 - A `B4` shows only together with the `86` behind it (engine.md).
 - `BB` takes two event numbers, not an address (80062DF4).
 
 ## Traps
-- File 3 at 0x192: a `BC` declares six conditions and gives four. An unknown token reads nothing, so the parser stalls on the first address's low byte. **That byte must never become one of the condition tokens above** when the addresses move. Two of its addresses (0x650, 0x6FA) point at a text's 00, which is legal.
+- File 3 at 0x192: a `BC` declares six conditions and gives four. An unknown token reads nothing, so the parser stalls on the first address's low byte. **That byte must never become one of the condition tokens above** when the addresses move (`gktext.story_insert` puts a 00 in front of the target when it would; test: 128 positions). Two of its addresses (0x650, 0x6FA) point at a text's 00, which is legal.
 - File 28 at 0xAC3 ends in `B1 C0`, a typo for a line break. It draws nothing.
 
 ## Text inside messages

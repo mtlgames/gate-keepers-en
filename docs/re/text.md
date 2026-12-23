@@ -7,15 +7,24 @@
 - Full-width digits and Latin letters exist, plus ○△◎‰♪ and similar. There are no half-width glyphs and no proportional drawing: English needs an engine change (phase 5).
 
 ## Battle scripts (archive group 14, 30 files)
-- **verified** (read) The developers' own source as plain text: Shift-JIS with CR LF, tabs and comments. The game reads numbers and quoted strings from it.
-- To translate: every string in double quotes. Lines look like `number speaker, expression, "text"`; unit names, attack names, retreat (撤退) and mission (作戦) lines are quoted too. New line inside a string: `__` (two underscores). After `trg prm action prm` comes the trigger table (numbers).
-- No addresses, so strings can grow; the file's sector count is the limit until its index entry changes.
-- **verified** (RAM) Talk lines are copied to blocks of 0x7E bytes: two bytes of face and speaker, then at most 124 bytes with the `||` (engine.md). Sizes for unit and attack names: not read yet, find them before phase 6.
+- **verified** (read) The developers' own source as plain text: Shift-JIS with CR LF, tabs and comments.
+- **verified** (code) The loader (`800344CC`, `8003053C`) has two readers. A number (`800303E8`) starts at the next ASCII digit byte. A string (`80030148`, `800302CC`) starts behind the next `"` and is copied **two bytes at a time** until a pair starts with `"`: **a text of odd length runs past its quote**. Everything else (Japanese notes, full-width line numbers) is skipped.
+- **verified (test)** Order in a file: numbers; attack names up to `"||"` (35 at most); the units, as many as the header says; talk lines `speaker, expression, "text"` until a speaker of 255 (155 at most). Talk, then retreat lines (撤退), then the objective (作戦), then the changed objective. Then the trigger table.
+- No addresses, so strings can grow; the file's sector count is the limit until its index entry changes (`arc.pack` does that).
+
+| String | Copied to | Room for text |
+|---|---|---|
+| Attack name | 0x62-byte records at work+0x60F26 | 20 bytes, no end mark (names are padded to 10 characters; one of 11 loses its last) |
+| Unit name | 130-byte records, name at +6, numbers from +0x14 | 12 bytes, then `\|\|` |
+| Talk, retreat, objective | first a table of 126 bytes a line, then a 0x7E-byte block with the text at +2 (engine.md) | 122 bytes with the surname filled in, then `\|\|` (the longest Japanese line has 118) |
+
+- **verified** (code) Codes in talk: `__` new line, `$$` the player's surname (written out when the file is loaded), `w0`-`w7` the battle counter n (halfword at work+0x61EFC + 2n) as a number (`800388E8`).
+- **verified** (code) Speakers: 0-15 are the names at 0x800C1738; 16 地獄パンツァ, 17 幽霊少女, 18 ブラックマン, 53 結晶光子脳, 54 メガネ, 56 マリアンヌ, 68 影山零士 are strings of their own in `800388E8`.
 
 ## Text in the program (SLPS_022.46)
 - Two ranges: **0x80010000-0x800168A0**, and short strings in 8-byte slots at **0x800CD4C8-0x800CD8D0** (gate names 疾風 生命 迫撃 鉄壁 幻惑 電光 百獣 氷雪 爆熱, 司令, 秘書, 移動, 行動, 通信, 待機, 会話, 体力, なし, 長, 員, 歩行, 浮遊). A sweep of the rest of the program found no other text.
 - Shift-JIS; end mark `||` (some short ones end with 00), new line `__`.
-- **verified** (search) Of 197 text runs with three or more Japanese characters in the first range, 196 have a pointer to their first byte; the other one is number data. Shorter strings exist in both ranges: extract by end mark and pointer, not by length.
+- **verified** (search) Of 197 text runs with three or more Japanese characters in the first range, 196 have a pointer to their first byte; the other one is number data. Shorter strings exist in both ranges: extract by end mark and pointer, not by length. A string starts on a multiple of four; the bytes between its end and the next one can hold leftovers of the compiler.
 - **Pointer formats** (verified by that search): u32 addresses in tables, and lui/addiu pairs in code.
 
 | Pointer table | Entries | Text |
@@ -37,8 +46,13 @@
 | File | Text |
 |---|---|
 | 0/9, 0/10 | Name-entry characters: rows of 5 with `||` and CR LF, FF at the end (kana; kanji) |
-| 20/2 | Option mode: tables, then album and episode titles from 0x1228 to 0x1D50, 13 characters padded with full-width spaces, `||` CR LF |
-| 0/7, 0/20 | Number tables with Japanese labels and comments. **guess**: the labels are never shown |
+| 20/2 | Option mode: tables, then from 0xD5C to the end five title tables, a CR LF between them: 3 disc messages (12 characters), 26 movies (13), 70 pictures (13), 9 songs (10), 29 chapters (13). Padded with full-width spaces, then `||` CR LF. **verified** (code) `80088534` copies exactly these lengths, so a longer title needs that code changed |
+| 0/7, 0/20 | Number tables with the developers' notes. 0/20: **verified** (code) `80018624` turns it into number tables and frees it, the notes are never shown. 0/7: **guess**, the same kind of file |
+
+## script/ (written by `tools/extract.py`, formats in `tools/gktext.py`)
+- **verified (test, `tests/test_extract.py`)** 10,071 texts: story 7,074 messages and 131 choices; battles 360 attack names, 356 units, 1,336 talk, 270 retreat, 60 objectives; program 347; titles 137. Encoding `script/` again gives the original bytes, no `||` and no run of kana outside it is left, and every program string has a pointer or code that uses it.
+- Not in `script/`: strings of blanks only; the name-entry grids 0/9 and 0/10 (phase 5 gives them Latin letters); the save names below; text drawn as graphics (graphics-text.tsv).
+- `story_insert`, `battle_insert` and `option_insert` put texts back; `story_insert` writes every jump address again. The program has no insert yet (phase 5).
 
 ## Voice
 **guess** (from the numbers rising line by line): `A9` in a story script plays voice clip n from `XA.XA`. The movies have sound but no Japanese subtitles, except MO01 (graphics-text.tsv); the spoken ones are due English subtitles.

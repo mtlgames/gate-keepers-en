@@ -21,6 +21,7 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import arc  # noqa: E402
+import gktext  # noqa: E402
 import scn  # noqa: E402
 from skill import SKILL  # noqa: E402
 
@@ -33,24 +34,15 @@ def cue(disc, build):
     return os.path.join(ROOT, name)
 
 
-def battle_lines(d):
-    """The battle's message list: numbered talk, then retreat lines, then the two objective texts (docs/re/text.md)."""
-    text = re.sub(r"//[^\n]*", "", d.decode("cp932", "replace"))
-    return re.findall(r'\d+\s*[.,]\s*\d+\s*[.,]\s*"([^"]*)"', text)
-
-
 def ids():
     """{scene: [id]}, the messages and choices of every story file and the lines of every battle."""
     exe, table, fs = scn.files()
-    out = {}
-    for i, d in fs.items():
-        got = [p for p, op, _ in scn.decode(d, table)[0] if op in (0xB1, 0xB4)]
-        out[f"story_{i + 1:02d}"] = [f"1{i:02X}{p:04X}" for p in got]
+    out = {f"story_{i + 1:02d}": [f"1{i:02X}{p:04X}" for p, *_ in gktext.story_strings(d, table)] for i, d in fs.items()}
     _, main, ents = arc.load()
     for g, i, _, s, n in ents:
         if g == 14:
-            lines = battle_lines(main[s * 2048:(s + n) * 2048])
-            out[f"battle_{i:02d}"] = [f"2{i:02X}0{k:03X}" for k in range(len(lines))]
+            lines = gktext.battle_strings(arc.payload(main, s, n))
+            out[f"battle_{i:02d}"] = [gktext.battle_id(i, x) for x in lines if x.kind not in ("attack", "unit")]
     return out
 
 
