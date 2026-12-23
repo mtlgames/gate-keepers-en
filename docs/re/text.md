@@ -4,7 +4,7 @@
 - **verified (test)** All text is Shift-JIS. Archive 0/2 lists every character that has a glyph: 1,932 codes in lines of 16 with CR LF, then four spaces and FF. Every story character is in it.
 - **verified** (rendered) Archive 0/1 is the font: a 4bpp image of 256x253 whose four bit planes are four 1bpp sheets. Cells are 12x11 pixels, 21 columns by 23 rows per plane. The table's order is plane, column, row.
 - **verified** (code) `80019A7C(ctx, code)` searches the table at ctx+0x10140 and returns plane << 10 | column << 5 | row, or 0 when there is no glyph. 33 calls.
-- Full-width digits and Latin letters exist, plus ○△◎‰♪ and similar. There are no half-width glyphs and no proportional drawing: English needs an engine change (phase 5).
+- Full-width digits and Latin letters exist, plus ○△◎‰♪ and similar. There are no half-width glyphs and no proportional drawing; the English engine adds them: [font-engine.md](font-engine.md).
 
 ## Battle scripts (archive group 14, 30 files)
 - **verified** (read) The developers' own source as plain text: Shift-JIS with CR LF, tabs and comments.
@@ -18,7 +18,7 @@
 | Unit name | 130-byte records, name at +6, numbers from +0x14 | 12 bytes, then `\|\|` |
 | Talk, retreat, objective | first a table of 126 bytes a line, then a 0x7E-byte block with the text at +2 (engine.md) | 122 bytes with the surname filled in, then `\|\|` (the longest Japanese line has 118) |
 
-- **verified** (code) Codes in talk: `__` new line, `$$` the player's surname (written out when the file is loaded), `w0`-`w7` the battle counter n (halfword at work+0x61EFC + 2n) as a number (`800388E8`).
+- **verified** (code) Codes in talk: `__` new line, `$$` the player's surname (written out when the file is loaded, so a line keeps room for it; a speaker who is a boss, 12-17, or a member is skipped with the line when not on the map), `w0`-`w7` the battle counter n (halfword at work+0x61EFC + 2n) as a number (`800388E8`).
 - **verified** (code) Speakers: 0-15 are the names at 0x800C1738; 16 地獄パンツァ, 17 幽霊少女, 18 ブラックマン, 53 結晶光子脳, 54 メガネ, 56 マリアンヌ, 68 影山零士 are strings of their own in `800388E8`.
 
 ## Text in the program (SLPS_022.46)
@@ -38,7 +38,7 @@
 | 0x800C47D8-0x800C48E0 | 67 | Action prompt, 昭和年月日, 会話, 移動, place names, speaker names |
 | 0x800C4974, 0x800C49DC | 4, 8 | More speaker names |
 
-- A technique record has eight cells of 20 bytes (10 characters, padded with full-width spaces), then four zero bytes; no `||`. The last filled cell is the weapon. Records 0-8 are the nine characters, 9-16 the Gate Robo line-ups. English names need wider cells or a pointer per name; the code that cuts the cells is not read yet.
+- A technique record has eight cells of 20 bytes (10 characters, padded with full-width spaces), then four zero bytes; no `||`. The last filled cell is the weapon. Records 0-8 are the nine characters, 9-16 the Gate Robo line-ups. **verified** (code, marker build) `800373EC` takes the characters one by one; the English engine gives it the address of a name instead (`lookup_technique`). The status page shows six cells of a name, the technique list ten.
 - Save-file titles for the memory card (ゲートキーパーズ, システムブロック, ゲームデータ) are shown by the console's own card screen: Shift-JIS full-width there, no half-width letters.
 - Not text: `BISLPS-02246GKSYS` / `GKGAME` (save names: changing them breaks saves), file names, debug strings.
 
@@ -46,7 +46,7 @@
 | File | Text |
 |---|---|
 | 0/9, 0/10 | Name-entry characters: rows of 5 with `||` and CR LF, FF at the end (kana; kanji) |
-| 20/2 | Option mode: tables, then from 0xD5C to the end five title tables, a CR LF between them: 3 disc messages (12 characters), 26 movies (13), 70 pictures (13), 9 songs (10), 29 chapters (13). Padded with full-width spaces, then `||` CR LF. **verified** (code) `80088534` copies exactly these lengths, so a longer title needs that code changed |
+| 20/2 | Option mode: tables, then from 0xD5C to the end five title tables, a CR LF between them: 3 disc messages (12 characters), 26 movies (13), 70 pictures (13), 9 names of the album's members (10; the song list is an image, 23/0), 29 chapters (13). Padded with full-width spaces, then `||` CR LF. **verified** (code) `80088534` copies exactly these lengths, so a longer title needs that code changed |
 | 0/7, 0/20 | Number tables with the developers' notes. 0/20: **verified** (code) `80018624` turns it into number tables and frees it, the notes are never shown. 0/7: **guess**, the same kind of file |
 
 ## script/ (written by `tools/extract.py`, formats in `tools/gktext.py`)

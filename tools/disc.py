@@ -2,13 +2,15 @@
 
     python -X utf8 tools/disc.py unpack [1] [2]     # work/disc<N>/layout.xml + tree/ (kept if already there)
 
-pack() never touches tree/: replaced files go to work/disc<N>/new/, and build.xml, a copy of layout.xml, points at them.
+pack() never touches tree/: replaced files go to a folder of their own for the run (work/disc<N>/new_*), and a copy of
+layout.xml points at them; so two builds can run side by side.
 Every file must keep its size. The program finds MAIN.TIM's files by disc time, so nothing may move.
 """
 import re
 import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -42,20 +44,25 @@ def unpack(n):
 def pack(n, files, image):
     """Write image (.bin, and the .cue beside it) for disc n with files = {name on the disc: bytes} replaced."""
     home, image = unpack(n), Path(image).resolve()
-    new, xml = home / "new", (home / "layout.xml").read_text(encoding="utf-8")
-    shutil.rmtree(new, ignore_errors=True)
-    new.mkdir()
-    for name, data in files.items():
-        size = (home / "tree" / name).stat().st_size
-        if len(data) != size:
-            raise ValueError(f"{name}: {len(data)} bytes, must stay {size}: every later file on the disc would move")
-        (new / name).write_bytes(data)
-        xml, hits = re.subn(f'<file name="{re.escape(name)}" ', f'<file name="{name}" source="new/{name}" ', xml)
-        if hits != 1:
-            raise ValueError(f"{name}: {hits} entries in layout.xml")
-    (home / "build.xml").write_text(xml, encoding="utf-8")
-    image.parent.mkdir(parents=True, exist_ok=True)
-    run([tool("mkpsxiso"), "-y", "-o", image, "-c", image.with_suffix(".cue"), "build.xml"], home)
+    xml = (home / "layout.xml").read_text(encoding="utf-8")
+    # a folder of its own: a build beside the tests once mixed its files with theirs
+    new = Path(tempfile.mkdtemp(prefix="new_", dir=home))
+    layout = home / f"{new.name}.xml"
+    try:
+        for name, data in files.items():
+            size = (home / "tree" / name).stat().st_size
+            if len(data) != size:
+                raise ValueError(f"{name}: {len(data)} bytes, must stay {size}: every later file on the disc would move")
+            (new / name).write_bytes(data)
+            xml, hits = re.subn(f'<file name="{re.escape(name)}" ', f'<file name="{name}" source="{new.name}/{name}" ', xml)
+            if hits != 1:
+                raise ValueError(f"{name}: {hits} entries in layout.xml")
+        layout.write_text(xml, encoding="utf-8")
+        image.parent.mkdir(parents=True, exist_ok=True)
+        run([tool("mkpsxiso"), "-y", "-o", image, "-c", image.with_suffix(".cue"), layout.name], home)
+    finally:
+        shutil.rmtree(new, ignore_errors=True)
+        layout.unlink(missing_ok=True)
     return image
 
 

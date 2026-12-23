@@ -262,7 +262,7 @@ def references(exe, wanted):
 # ---- option mode (archive 20/2) ----
 
 TITLES = 0xD5C  # to the end of the file: rows of text, ||, CR LF; a CR LF between the tables
-TITLE_TABLES = [("disc message", 3, 24), ("movie title", 26, 26), ("picture title", 70, 26), ("song title", 9, 20),
+TITLE_TABLES = [("disc message", 3, 24), ("movie title", 26, 26), ("picture title", 70, 26), ("album name", 9, 20),
                 ("chapter title", 29, 26)]  # rows and bytes of text a row: 80088534 copies exactly this many
 
 

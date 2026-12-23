@@ -1,4 +1,5 @@
 """What docs/re/ states about the discs, proven again from the dumps (skipped in a clone without them)."""
+import collections
 import re
 import struct
 import sys
@@ -57,7 +58,27 @@ def test_story_scripts_decode_and_every_jump_lands(game):
             for o in scn.targets(op, a):
                 jumps += 1
                 assert struct.unpack_from("<H", a, o)[0] in ok
-    assert (len(files), messages, jumps) == (58, 7074, 5199)
+    assert (len(files), messages, jumps) == (58, 7074, 5555)
+
+
+@needs_dumps
+def test_no_other_command_holds_an_address(game):
+    """The 356 rows of command 80 were missed once: their numbers all land on a command. Look at every pair of bytes."""
+    _, table, files = scn.files()
+    uses, hits = collections.Counter(), collections.Counter()
+    for d in files.values():
+        ins, _ = scn.decode(d, table)
+        starts = {p for p, *_ in ins}
+        for _, op, a in ins:
+            if op not in (0xB1, 0xB4, 0xBC):  # texts, and the branch whose layout scn.targets() reads
+                known = scn.targets(op, a)
+                for o in range(len(a) - 1):
+                    v, = struct.unpack_from("<H", a, o)
+                    if o not in known and v >= 0x100:
+                        uses[op, o] += 1
+                        hits[op, o] += v in starts
+    suspects = {k: (hits[k], n) for k, n in uses.items() if n >= 5 and hits[k] > 0.3 * n}
+    assert not suspects
 
 
 @needs_dumps

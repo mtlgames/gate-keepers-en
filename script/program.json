@@ -2772,7 +2772,7 @@
   "id": "80015B04",
   "kind": "default name",
   "jp": "浮矢　　　",
-  "en": "",
+  "en": "Ukiya",
   "ptr": [],
   "code": [
    "8006AC78:8006ACE8"
@@ -2782,7 +2782,7 @@
   "id": "80015B14",
   "kind": "default name",
   "jp": "瞬　　　　",
-  "en": "",
+  "en": "Shun",
   "ptr": [],
   "code": [
    "8006AD10:8006AD14"
@@ -2862,7 +2862,7 @@
   "id": "80016130",
   "kind": "save title",
   "jp": "ゲートキーパーズ　",
-  "en": "",
+  "en": "Gate Keep",
   "ptr": [],
   "code": [
    "80085D18:80085D1C",
@@ -2873,7 +2873,7 @@
   "id": "80016144",
   "kind": "save title",
   "jp": "システムブロック",
-  "en": "",
+  "en": "ers System Data",
   "ptr": [],
   "code": [
    "80085D14:80085D54"
@@ -3003,7 +3003,7 @@
   "id": "80016294",
   "kind": "save title",
   "jp": "ゲームデータ",
-  "en": "",
+  "en": "ers Game Data ",
   "ptr": [],
   "code": [
    "80086AE0:80086B20"

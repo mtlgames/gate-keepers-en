@@ -40,8 +40,22 @@ def test_pack_refuses_what_the_game_could_not_load(whole):
         arc.pack(exe, data, {(11, 0): b"a", (11, 9): b"b"})
     with pytest.raises(ValueError, match="hold 255"):
         arc.pack(exe, data, {(11, 0): b"a" * 255 * 2048})
-    with pytest.raises(ValueError, match="are free"):
+    with pytest.raises(ValueError, match="needs 201 sectors, the largest of the . holes has"):
         arc.pack(exe, data, {(11, 0): b"a" * 200 * 2048, (11, 1): b"a" * 200 * 2048})
+
+
+def test_longer_files_reuse_old_places_and_no_file_overwrites_another(whole):
+    exe, data, ents = whole
+    before = {(g, i): (s, n) for g, i, _, s, n in ents}
+    new = {k: arc.payload(data, *p) + b"x" * 2048 for k, p in before.items() if k[0] in (14, 35)}
+    need = sum(len(new[k]) // 2048 + 1 for k in {before[k]: k for k in new}.values())
+    assert need > arc.FREE[1] - arc.FREE[0], "this has to need more than the filler to test anything"
+    exe2, data2 = arc.pack(exe, data, new)
+    after = {(g, i): (s, n) for g, i, _, s, n in arc.entries(exe2, arc.MAIN_SECTORS)}
+    places = sorted(set(after.values()))
+    assert all(a[0] + a[1] <= b[0] for a, b in zip(places, places[1:]))
+    for k, p in before.items():
+        assert arc.payload(data2, *after[k]) == new.get(k, arc.payload(data, *p)), k
 
 
 def repack(job):

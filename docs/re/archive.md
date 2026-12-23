@@ -18,7 +18,8 @@ Tools: `tools/arc.py` (index, unpack), `tools/lzss.py`, `tools/disall.py` (disas
 
 ## Rebuild
 - **verified (test, `tests/test_identity.py`)** `build.py` with every archive file taken out and put back gives both dumps byte for byte. Path: `arc.pack` (files into `MAIN.TIM`, new index entries for longer ones) > `disc.pack` (mkpsxiso with `MAIN.TIM` and the program replaced; refuses a file that changes size).
-- `disc.pack(n, {name: bytes})` also takes movies (`MO01.STR`, 2336 bytes a sector), for subtitles.
+- **verified (test, `tests/test_archive.py`)** Longer files go into the 259 filler sectors and into the old places of the other files that moved, the largest first, each into the smallest hole it fits. The marker build moves 37 files that need 384 sectors; with their old places there is room for 576, so 192 are left for redrawn graphics and longer text.
+- `disc.pack(n, {name: bytes})` also takes movies (`MO01.STR`, 2336 bytes a sector), for subtitles. Each run packs from a folder of its own, so two builds can run side by side.
 
 | Group | Files | Content |
 |---|---|---|

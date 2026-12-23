@@ -96,8 +96,9 @@ def payload(data, start, count):
 def pack(exe, data, new):
     """(program, MAIN.TIM) with the files `new` = {(group, index): payload} put in.
 
-    A file that still fits stays where it is. A longer one moves to the filler (FREE) and gets a new index entry. Some
-    entries share one file (42 of 795): a change to one is a change for all of them.
+    A file that still fits stays where it is. A longer one gets a new index entry and moves: to the filler (FREE) or to
+    the old places of files that moved, the largest file first, each into the smallest hole it fits. Some entries share
+    one file (42 of 795): a change to one is a change for all of them.
     """
     ents = entries(exe, len(data) // 2048)
     where = {(g, i): (s, n) for g, i, _, s, n in ents}
@@ -105,21 +106,34 @@ def pack(exe, data, new):
     for key, d in new.items():
         if files.setdefault(where[key], d) != d:
             raise ValueError(f"file {key} shares its sectors with another entry that got different data")
-    exe, out, (free, end) = bytearray(exe), bytearray(data), FREE
-    for (start, count), d in sorted(files.items()):
-        need = len(d) // 2048 + 1  # the FF always fits in the last sector
-        at, size = start, count
-        if need > count:
-            names = [k for k, v in where.items() if v == (start, count)]
-            if need > 255:
-                raise ValueError(f"file {names} needs {need} sectors, the index can hold 255")
-            if free + need > end:
-                raise ValueError(f"file {names} needs {need} sectors, {end - free} are free")
-            at, size, free = free, need, free + need
-            for g, i, a, s, n in ents:
-                if (s, n) == (start, count):
-                    exe[off(a):off(a) + 4] = msf(at) + bytes((size,))
-        out[at * 2048:(at + size) * 2048] = (d + b"\xff").ljust(size * 2048, b"\0")
+    exe, out = bytearray(exe), bytearray(data)
+    size = {place: len(d) // 2048 + 1 for place, d in files.items()}  # the FF always fits in the last sector
+    moving = sorted((p for p in files if size[p] > p[1]), key=lambda p: (-size[p], p))
+    used = {k for s, n in set(where.values()) - set(moving) for k in range(s, s + n)}
+    holes = []
+    for a, b in sorted([FREE, *((s, s + n) for s, n in moving)]):
+        if used & set(range(a, b)):
+            raise ValueError(f"sectors {a}-{b} belong to another file too")
+        if holes and holes[-1][1] >= a:
+            holes[-1][1] = max(holes[-1][1], b)
+        else:
+            holes.append([a, b])
+    place = {p: p[0] for p in files}
+    for p in moving:
+        names = [k for k, v in where.items() if v == p]
+        if size[p] > 255:
+            raise ValueError(f"file {names} needs {size[p]} sectors, the index can hold 255")
+        hole = min((h for h in holes if h[1] - h[0] >= size[p]), key=lambda h: h[1] - h[0], default=None)
+        if not hole:
+            raise ValueError(f"file {names} needs {size[p]} sectors, the largest of the {len(holes)} holes has "
+                             f"{max(b - a for a, b in holes)}")
+        place[p], hole[0] = hole[0], hole[0] + size[p]
+        for g, i, a, s, n in ents:
+            if (s, n) == p:
+                exe[off(a):off(a) + 4] = msf(place[p]) + bytes((size[p],))
+    for p, d in files.items():
+        n = max(size[p], p[1]) if place[p] == p[0] else size[p]
+        out[place[p] * 2048:(place[p] + n) * 2048] = (d + b"\xff").ljust(n * 2048, b"\0")
     return bytes(exe), bytes(out)
 
 

@@ -13,6 +13,7 @@
 --   SNAP=1 the viewer keeps a shot of each box | STRINGS='8001013C ...' the viewer shows these program strings
 --   UNLOCK=1 everything seen (option mode, clear save) | GOD=1 the party's HP stays full | STOP=1 end when reached
 --   KEYS_AFTER='6 circle;60 -' more keys after the scene's own
+--   HEAP=1 fill the free heap at boot and log "HEAP low <address>", the lowest byte ever allocated, at the end
 
 local mem = PCSX.getMemPtr()
 local function u8(a) return mem[a % 0x200000] end
@@ -23,6 +24,34 @@ local function p16(a, v) p8(a, v % 256); p8(a + 1, math.floor(v / 256) % 256) en
 local function p32(a, v) p16(a, v % 65536); p16(a + 2, math.floor(v / 65536)) end
 -- Turns a game routine into "return". Only before it first runs: the recompiler keeps code it has already seen.
 local function ret(a) p32(a, 0x03E00008); p32(a + 4, 0) end
+
+-- Heap peak: malloc cuts from the top of the lowest free block, so what still holds the filling at the end was never used.
+local FREE_LIST, filled = 0x800C4B64
+local function fill_heap()
+  local block = u32(FREE_LIST)
+  for _ = 1, 100 do
+    local size = u32(block + 4) * 8
+    if size > 0x40000 then
+      filled = block
+      require("ffi").fill(mem + (block + 8) % 0x200000, size - 8, 0xA5)
+      return
+    end
+    block = u32(block)
+  end
+end
+local function heap_low()
+  if not filled then return end
+  local a = filled + 8
+  while u32(a) == 0xA5A5A5A5 do a = a + 4 end
+  local block, total, largest = u32(FREE_LIST), 0, 0
+  for _ = 1, 200 do
+    local size = u32(block + 4) * 8
+    total, largest = total + size, math.max(largest, size)
+    block = u32(block)
+    if block == u32(FREE_LIST) then break end
+  end
+  L.log(string.format("HEAP low %08X, free from %08X; now free %d, largest %d", a, filled, total, largest))
+end
 
 local LOGOS, TITLE, BATTLE, NAMES, OPTION, MENU, FILE, STORY = 0, 1, 2, 3, 5, 6, 7, 8
 local CTX = 0x801E0EC0
@@ -42,12 +71,16 @@ local TALK_WINDOW, UNIT_WINDOW = BW + 0x5F03C, BW + 0x5CF28                 -- 0
 -- story/battle = number; title = what the title menu chose (0 new game, 1 load, 3 option); msg = system message
 -- keys = "frames button;..." once the scene is up; state = battle state to wait for; unit = "offset=value" (hex) pokes
 -- on the hero; gates = the three first units have their gate open; card = write a save first; hold = extra frames;
--- after = the scene is up when this mode starts; ends = the mode its keys must lead to; mash = press circle meanwhile
+-- named = the name typed with the keys must be stored whole; after = the scene is up when this mode starts; ends = the mode its keys must lead to; mash = press circle meanwhile
 local SCENES = {}
 local DOWN, OK = "6 down;40 -;", "6 circle;60 -;"
 local HELP = "6 select;60 -;"
 
 for n = 1, 58 do SCENES[string.format("story_%02d", n)] = { story = n, hold = 120 } end  -- hold: the first line types itself out
+-- talk or move: behind the first scene, a long black screen and two messages
+SCENES.story_menu = { story = 4, keys = ("6 circle;34 -;"):rep(8) .. "1000 -;6 circle;300 -;6 circle;200 -;" }
+SCENES.story_menu_places = { story = 4, keys = SCENES.story_menu.keys .. "6 circle;120 -;" }
+SCENES.story_menu_moved = { story = 4, keys = SCENES.story_menu_places.keys .. "6 circle;700 -;" }  -- the way it leads
 for n = 0, 29 do SCENES[string.format("battle_%02d", n)] = { battle = n } end
 for n = 1, 28 do SCENES[string.format("card_%02d", n)] = { battle = n, state = 8, hold = 200 } end
 SCENES.battle_00.state, SCENES.battle_00.hold = 0x1E, 300  -- a four-minute movie, then talk without a fight
@@ -58,6 +91,11 @@ SCENES.title = { stay = true }
 SCENES.title_adjust = { stay = true, keys = DOWN .. DOWN .. DOWN .. OK .. "60 -;" }
 SCENES.name_entry = { title = 0, hold = 120 }
 SCENES.name_confirm = { title = 0, keys = "200 -;6 start;200 -;6 start;100 -;" }  -- surname, given name, prompt
+-- a name typed by hand: the default letters deleted, "ACE" and "DB" (or the kana of those keys), YES; the game begins
+local function tap(key, times) return ("6 " .. key .. ";14 -;"):rep(times or 1) end
+SCENES.name_typed = { title = 0, named = true, keys = "200 -;" .. tap("square", 6) .. tap("circle") .. tap("right", 2)
+  .. tap("circle") .. tap("right", 2) .. tap("circle") .. "6 start;200 -;" .. tap("square", 6) .. tap("left") .. tap("circle")
+  .. tap("left", 2) .. tap("circle") .. "6 start;100 -;" .. tap("left") .. tap("circle") .. "500 -;" }
 SCENES.save_ask = { save = 1, keys = "400 -;" }
 SCENES.save_files = { save = 1, keys = "400 -;6 circle;120 -;" }
 local SAVE = "400 -;6 circle;90 -;6 circle;90 -;6 up;40 -;6 circle;400 -;"
@@ -79,6 +117,8 @@ SCENES.option_movies = { title = 3, keys = OPT .. OK .. "120 -;" }
 SCENES.option_album = { title = 3, keys = OPT .. DOWN .. OK .. "160 -;" }
 SCENES.option_songs = { title = 3, keys = OPT .. DOWN .. DOWN .. OK .. "160 -;" }
 SCENES.option_chronicle = { title = 3, keys = OPT .. DOWN .. DOWN .. DOWN .. OK .. "160 -;" }
+SCENES.option_locked = { title = 3, locked = true, keys = OPT .. OK .. "120 -;" }  -- ??? for what wasn't seen
+SCENES.option_disc = { title = 3, keys = OPT .. OK .. "120 -;" .. DOWN:rep(20) .. OK .. "400 -;" }  -- on the other disc
 SCENES.option_movie_play = { title = 3, keys = OPT .. OK .. "120 -;" .. OK .. "900 -;" }
 SCENES.option_chronicle_play = { title = 3, keys = OPT .. DOWN .. DOWN .. DOWN .. OK .. "160 -;" .. OK .. "900 -;" }
 for n = 0, 8 do  -- album: nine lists, each with its first and last picture
@@ -92,6 +132,7 @@ end
 for n = 0, 7 do  -- songs play from disc 2
   SCENES["song_" .. n] = { title = 3, keys = OPT .. DOWN .. DOWN .. OK .. "160 -;" .. DOWN:rep(n) .. OK .. "900 -;" }
 end
+SCENES.song_stop = { title = 3, keys = SCENES.song_0.keys .. "6 start;300 -;" }  -- "stop playing?"
 
 local MOVE_MENU, ACT_MENU = OK, OK .. DOWN .. OK
 local GATE_LIST = ACT_MENU .. DOWN .. OK
@@ -107,6 +148,9 @@ SCENES.battle_objective = { battle = 1, keys = "6 start;80 -;6 circle;160 -;" }
 SCENES.battle_members = { battle = 1, keys = "6 start;80 -;" .. DOWN .. "6 circle;160 -;" }
 SCENES.battle_phase_end = { battle = 1, keys = "6 start;80 -;6 up;40 -;6 circle;100 -;" }
 SCENES.battle_enemy_phase = { battle = 1, keys = "6 start;80 -;6 up;40 -;6 circle;100 -;6 left;40 -;6 circle;90 -;" }
+local TURN_2 = SCENES.battle_enemy_phase.keys .. "1400 -;" .. SCENES.battle_enemy_phase.keys  -- the enemies are in reach
+SCENES.battle_attack_units = { battle = 1, god = true, keys = TURN_2 .. "610 -;" }
+SCENES.battle_attack = { battle = 1, god = true, keys = TURN_2 .. "690 -;" }
 SCENES.battle_items = { battle = 14, unit = "13=8D", keys = OK .. DOWN .. DOWN .. OK .. "40 -;" }
 SCENES.battle_items_help = { battle = 14, unit = "13=8D", keys = OK .. DOWN .. DOWN .. OK .. "40 -;" .. HELP }
 SCENES.battle_technique = { battle = 1, unit = "28=40 29=1", level = 60, keys = GATE_LIST .. "6 up;60 -;6 circle;80 -;6 circle;200 -;" }
@@ -136,22 +180,23 @@ SCENES.battle_robo_status_2 = { battle = 14, gates = true, keys = SCENES.battle_
 
 -- The ending: script 29 from its narration on, one partner flag each (0x145-0x14C), and none; then the staff roll
 for n = 0, 7 do
-  SCENES["epilogue_" .. n] = { story = 29, at = 0xAB8, flags = string.format("%X", 0x145 + n), hold = 2400, mash = true }
+  SCENES["epilogue_" .. n] = { story = 29, cmd = 194,flags = string.format("%X", 0x145 + n), hold = 2400, mash = true }
 end
--- Movies: number = { story, offset of its 9D command }. 0 is option_movie_play, 1 opens battle_00, 18-24 (and 17) are
--- the partner endings, white for their first 15 seconds. Without STOP the movie plays to its end.
+-- Movies: number = { story, which command of the script its 9D is }: offsets change with the length of the texts, the
+-- order of the commands (00 left out) doesn't. 0 is option_movie_play, 1 opens battle_00, 18-24 (and 17) are the
+-- partner endings, white for their first 15 seconds. Without STOP the movie plays to its end.
 for id, at in pairs {
-  [2] = { 1, 0x83A }, [3] = { 3, 0x3562 }, [4] = { 5, 0x4156 }, [5] = { 6, 0x42F1 }, [6] = { 12, 0x71 }, [7] = { 12, 0xF67 },
-  [8] = { 17, 0x5B71 }, [9] = { 20, 0x1165 }, [10] = { 22, 0x5534 }, [11] = { 25, 0x16E6 }, [12] = { 25, 0x1EA2 },
-  [13] = { 25, 0x20DB }, [14] = { 28, 0x8 }, [15] = { 28, 0x399 }, [16] = { 29, 0x665 }, [17] = { 29, 0xA9A },
-  [18] = { 29, 0xA90 }, [19] = { 29, 0xA9F }, [20] = { 29, 0xAA4 }, [21] = { 29, 0xAA9 }, [22] = { 29, 0xA95 },
-  [23] = { 29, 0xAAE }, [24] = { 29, 0xAB3 },
+  [2] = { 1, 128 }, [3] = { 3, 720 }, [4] = { 5, 873 }, [5] = { 6, 956 }, [6] = { 12, 5 }, [7] = { 12, 319 },
+  [8] = { 17, 1441 }, [9] = { 20, 215 }, [10] = { 22, 1340 }, [11] = { 25, 773 }, [12] = { 25, 911 },
+  [13] = { 25, 955 }, [14] = { 28, 3 }, [15] = { 28, 54 }, [16] = { 29, 103 }, [17] = { 29, 182 },
+  [18] = { 29, 178 }, [19] = { 29, 184 }, [20] = { 29, 186 }, [21] = { 29, 188 }, [22] = { 29, 180 },
+  [23] = { 29, 190 }, [24] = { 29, 192 },
 } do
-  SCENES[string.format("movie_%02d", id)] = { story = at[1], at = at[2], hold = id > 16 and 1800 or 900 }
+  SCENES[string.format("movie_%02d", id)] = { story = at[1], cmd = at[2], hold = id > 16 and 1800 or 900 }
 end
-SCENES.epilogue_alone = { story = 29, at = 0xAB8, hold = 1500, mash = true }
-SCENES.staff_roll = { story = 29, at = 0xC8B, hold = 1500, mash = true }
-SCENES.staff_roll_end = { story = 29, at = 0xC8B, after = FILE, mash = true }
+SCENES.epilogue_alone = { story = 29, cmd = 194, hold = 900, mash = true }  -- the narration 11C0AC3, on the whole screen
+SCENES.staff_roll = { story = 29, cmd = 229, hold = 1500, mash = true }
+SCENES.staff_roll_end = { story = 29, cmd = 229, after = FILE, mash = true }
 
 local scene = SCENE and SCENE ~= "" and (SCENES[SCENE] or error("warp.lua: no scene " .. tostring(SCENE)))
 if scene then
@@ -165,6 +210,14 @@ local function keys(s) for n, b in s:gmatch("(%d+) ([^;]+)") do L.press(b, tonum
 local since, held = -1, 0           -- mode and step now, frames in them with the file loader idle
 local bstate, bheld = -1, 0         -- battle state, frames in it
 local warped, stage = not scene, 0  -- stage 2: keys queued
+-- the stored name is another one than the default, holds letters only (07: our mark between its parts) and has its end mark
+local function name_stored()
+  local s = ""
+  for a = CTX + 0x11074, CTX + 0x11083 do s = s .. string.char(u8(a)) end
+  local name = s:match("^(.-)||")
+  return name ~= nil and #name >= 4 and not name:find("[%z\1-\6]") and not name:find("Shun") and name:sub(1, 2) ~= "\149\130"
+end
+
 local up_at, reached, ids, shown    -- frame the scene came up; SCENE_OK state; the viewer's strings
 local quiet = 0                     -- frames the player has had control
 local moved, left = false, false    -- the script's PC was set to scene.at; the script went on from there
@@ -198,7 +251,7 @@ local function prepare()
     for b in (NAME .. "7C7C"):gmatch("%x%x") do p8(CTX + 0x11074 + i, tonumber(b, 16)); i = i + 1 end
     p16(CTX + 0x11084, FAMILY or 2)
   end
-  if UNLOCK or scene.title == 3 then  -- battles cleared, endings, movies and pictures seen; 66/67 are the screen position
+  if UNLOCK or scene.title == 3 and not scene.locked then  -- battles cleared, endings, movies and pictures seen; 66/67 are the screen position
     for a = 0x11060, 0x11073 do if a ~= 0x11066 and a ~= 0x11067 then p8(CTX + a, 0xFF) end end
     p8(CTX + 0x11063, 0x3F); p8(CTX + 0x11064, 1)
   end
@@ -235,6 +288,16 @@ local function op_end(p)
   if op == 0xBC then return p + 1 + u8(p + 1) end
   if op == 0xB7 then return p + 2 + u8(p + 1) end
   return SIZE[op] and p + 1 + SIZE[op]
+end
+
+-- Offset of the n-th command of the story script at `base`, not counting 00
+local function command_offset(base, n)
+  local p = base
+  while true do
+    if u8(p) ~= 0 then n = n - 1 end
+    if n == 0 then return p - base end
+    p = op_end(p) or error(string.format("warp.lua: no size for command %02X at %X", u8(p), p - base))
+  end
 end
 
 -- STRINGS = "8001013C ...": program strings instead, three lines to a box ("__" is their line break, "||" their end)
@@ -303,12 +366,24 @@ local function view_story()
     shown = at
     L.log(STRINGS and string.format("TEXT %08X", ids[at]) or string.format("TEXT 1%02X%04X", u16(STORY_NO) - 1, ids[at]))
   end
-  waiting = pc == last_pc and waiting + 1 or 0  -- 80 frames: the longest message has typed itself out
+  waiting = pc == last_pc and waiting + 1 or 0
   if DEBUG and pc ~= last_pc then L.log(string.format("f%d pc %04X op %02X", L.frame, pc, u8(SW + 0x9BD4))) end
   last_pc = pc
-  if waiting == 80 and SNAP and at then L.shot(string.format("t_1%02X%04X_%04X.png", u16(STORY_NO) - 1, ids[at] % 0x10000, pc)) end
-  if waiting >= (SNAP and 82 or 2) and waiting % 16 == 2 then L.press("circle", 4) end
-  if waiting > 400 then
+  -- SNAP: a pair of bytes takes four frames to appear, and a page has 60 of them; one shot for each page
+  local pairs_left, page, pages = at and math.floor((after - base - at) / 2) or 0, 80, 1
+  if SNAP and at then
+    local rows = 1
+    for p = base + at + 1, after - 3, 2 do if u8(p) == 0xB1 and u8(p + 1) == 0xB1 then rows = rows + 1 end end
+    page, pages = 4 * math.min(pairs_left, 60) + 60, rows <= 3 and 1 or math.ceil(rows / 3) + 1
+  end
+  if SNAP and at and waiting > 0 and waiting % page == 0 and waiting <= page * pages then
+    L.shot(string.format("t_1%02X%04X_%04X_%d.png", u16(STORY_NO) - 1, ids[at] % 0x10000, pc, waiting / page))
+  end
+  if SNAP and waiting > 0 and waiting < page * pages then
+    if waiting % page == 2 and waiting > page then L.press("circle", 4) end
+  elseif waiting >= (SNAP and page * pages + 2 or 2) and waiting % 16 == 2 then L.press("circle", 4) end
+  if waiting > page * pages + 320 then
+    heap_low()
     L.log(pc >= ids.last and "viewer: end" or "viewer: stuck at " .. pc)
     L.stop()
   end
@@ -323,6 +398,7 @@ end
 
 local function talking() local a = u8(ACTION) return a >= 1 and a <= 3 end  -- these show lines up to ACTION_PRM
 
+local settled, settled_at, at_end = 0, -1, 0  -- frames the same battle line has been in the box, the last one is due
 local function view_battle()
   local at, last = u8(MSG_AT), AT or u8(MSG_LAST)
   if not ids then  -- the game skips lines whose speaker is not on the map: give them to the hero
@@ -333,7 +409,9 @@ local function view_battle()
     p8(MSG_AT, at)
     for i = 0, last do
       local slot = u32(MSG_PTR + 4 * i)
-      if slot ~= 0 and u8(slot + 1) > 0 and u8(slot + 1) < 9 and not on_map(u8(slot + 1)) then p8(slot + 1, 0) end
+      local who = slot ~= 0 and u8(slot + 1) or 0
+      local boss = who >= 12 and who <= 17 or who == 68
+      if boss or who > 0 and who < 9 and not on_map(who) then p8(slot + 1, 0) end
     end
   end
   if talking() then p16(ACTION_PRM, last + 1) end
@@ -341,9 +419,14 @@ local function view_battle()
     shown = at
     local id = string.format("2%02X0%03X", u16(BATTLE_NO), at)
     L.log("TEXT " .. id)
-    if SNAP then L.shot("t_" .. id .. ".png") end
   end
-  if at > last or (at == last and shown == last) then
+  -- SNAP: the box shows line `at` or still the one before; 60 pairs of bytes take 240 frames to appear
+  settled = at == settled_at and u8(TALK_WINDOW) == 2 and settled + 1 or 0
+  settled_at = at
+  if SNAP and settled == 250 then L.shot(string.format("t_2%02X0%03X.png", u16(BATTLE_NO), at)) end
+  at_end = at == last and shown == last and at_end + 1 or 0
+  if at > last or at_end > (SNAP and settled < 250 and 600 or 0) then
+    heap_low()
     L.log("viewer: end")  -- at once: behind the last line there is nothing to show
     L.stop()
   end
@@ -366,7 +449,9 @@ local function battle(n)
     for i = 0, 2 do local u = UNIT + i * UNIT_SIZE; if u16(u + 0x1C) ~= 0xFFFF then p16(u + 0x1C, u16(u + 0x1E)) end end
   end
   if VIEW then view_battle() end
-  if (VIEW or stage < 2) and u8(TALK_WINDOW) == 2 and n % 16 == 0 then L.press("circle", 4) end
+  if (VIEW or stage < 2) and u8(TALK_WINDOW) == 2 and n % 16 == 0 and not (VIEW and SNAP and settled < 252) then
+    L.press("circle", 4)
+  end
   if VIEW or stage == 2 then return end
   if talking() then p16(ACTION_PRM, scene.at and math.max(scene.at, 0) or 0) end  -- one line instead of the whole talk
   quiet = u8(UNIT_WINDOW) == 2 and u8(TALK_WINDOW) == 0 and quiet + 1 or 0          -- the player has control
@@ -394,6 +479,7 @@ end
 L.on_frame(function(n)
   if n < 300 then return end
   local mode, step = u8(MODE), u8(STEP)
+  if HEAP and not filled and mode == LOGOS and step == 1 and u8(LOADER) == 0 then fill_heap() end
   if mode * 10 + step ~= since then
     since, held = mode * 10 + step, 0
     L.log("f" .. n .. " mode " .. mode .. " step " .. step .. " battle " .. u16(BATTLE_NO) .. " story " .. u16(STORY_NO))
@@ -418,8 +504,9 @@ L.on_frame(function(n)
     end
     if mode == BATTLE and step == 1 then battle(n) end
     if VIEW and mode == STORY then view_story() end
-    if mode == STORY and scene.at and not moved and not VIEW and story_pc() then
+    if mode == STORY and (scene.at or scene.cmd) and not moved and not VIEW and story_pc() then
       moved = true
+      scene.at = scene.at or command_offset(u32(SW + 0x128), scene.cmd)
       p32(SW + 0x12C, u32(SW + 0x128) + scene.at)
     end
     if moved and not left then  -- the open box needs a press; none after it, that would skip a movie
@@ -438,7 +525,7 @@ L.on_frame(function(n)
       p8(CTX + 0x111C0, 1); p8(MODE, FILE); stage = 1
       return
     end
-    if not up_at and (not scene.at or left or scene.battle) and is_up(mode, step) then
+    if not up_at and (not (scene.at or scene.cmd) or left or scene.battle) and is_up(mode, step) then
       up_at = n
       if scene.keys then keys(scene.keys) end
       if KEYS_AFTER then keys(KEYS_AFTER) end
@@ -451,6 +538,7 @@ L.on_frame(function(n)
   local ok = warped and (not scene or up_at and n - up_at >= (scene.hold or 20) and (scene.mash or L.route_done()))
   if ok and scene and scene.ends then ok = mode == scene.ends end
   if ok and SCENE_FLAG then ok = u8(SCENE_FLAG) == SCENE_VAL end
+  if ok and scene and scene.named then ok = name_stored() end
   if ok ~= reached and (SCENE_FLAG or ok) then
     reached = ok
     L.log((ok and "SCENE_OK " or "SCENE_FAIL ") .. (SCENE or "-") .. " frame " .. n)
@@ -460,6 +548,7 @@ L.on_frame(function(n)
       for i = 4, 23 do t[#t + 1] = string.format("%02X", u8(w + i)) end
       L.log(string.format("STATE mode %d work %08X +4: %s", mode, w, table.concat(t, " ")))
       if DUMP then L.dump_ram("ram.bin") end
+      heap_low()
       if (SCENE_FLAG or STOP) and not VIEW then L.stop() end
     end
   end

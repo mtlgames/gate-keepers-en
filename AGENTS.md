@@ -3,10 +3,11 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json); `python tools/skill.py` prints its folder. Read its SKILL.md before ROM, text or QA work. `"$(python tools/skill.py)"` works in bash and PowerShell; never paste a `plugins/cache/<hash>` path.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 build.py`        -> build/gatekeepers_en_disc1.cue, build/gatekeepers_en_disc2.cue (checks the dumps against `rom.sha1` first)
+- Build:    `python -X utf8 build.py`        -> build/gatekeepers_en_disc1.cue, build/gatekeepers_en_disc2.cue (checks the dumps against `rom.sha1` first); `--marker` -> build/marker_disc1|2.cue, every text shows its id
+- Boxes:    `python -X utf8 tools/boxcheck.py` (limits of every text group against `docs/boxes.tsv`; `--boot` also builds and boots the marker discs); messages against the font, pixel by pixel: `tools/debug/boxpixels.py`
 - Check:    `python -X utf8 tools/check.py`  (dump hashes + tests + lint; the pre-commit hook runs this; needs `pip install pytest numpy pillow`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/gatekeepers_en_disc1.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (and disc 2; the originals: `python -X utf8 tools/doctor_check.py`)
-- Any scene, text or save from a cold boot (`--build` = our build; how: top of each file; never ask the user for a save):
+- Any scene, text or save from a cold boot (`--build` = our build, `--marker` = the marker discs; how: top of each file; never ask the user for a save):
   - Scenes: `python -X utf8 tools/debug/scenes.py` (all, with states and shots in `work/states/`); one: `emu.py CUE --out DIR --script tools/debug/warp.lua --var "SCENE='story_05'" --var STOP=1 --frames 9000`
   - Text: `python -X utf8 tools/debug/viewer.py show 1010161 2010014 800101D4` (story, battle, program string), `all`; saves: `tools/debug/save.py`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (from phase 9; never publish without the user)
@@ -16,7 +17,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Paths
 - Original discs: `rom/Gate Keepers (Japan) (Disc 1|2).bin/.cue` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`).
 - Emulator: this repo's own PCSX-Redux in `tools/pcsx/` (build `qa-2`, URL in its `SOURCE.txt`; gitignored), BIOS `tools/bios/scph5500.bin`. Disc tools: `tools/mkpsxiso/` (v2.30), `tools/armips/` (v0.11.0), `tools/xdelta3/` (v3.1.0). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/` (JSON, `jp` beside `en`; `python -X utf8 tools/extract.py` rewrites it and keeps the English). Codec, codes and insertion: `tools/gktext.py`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/` (JSON, `jp` beside `en`; `python -X utf8 tools/extract.py` rewrites it and keeps the English). Codec and codes: `tools/gktext.py`; English engine `asm/text.asm`, encoder `tools/entext.py`, insertion `tools/insert.py` (`docs/re/font-engine.md`). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

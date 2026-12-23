@@ -2,6 +2,7 @@
 
     python -X utf8 tools/debug/scenes.py [--build] [--resume] [--jobs 12] [--out work/states]
         --build   build/gatekeepers_en_disc1|2.cue instead of the original discs (states go to work/states/build)
+        --marker  build/marker_disc1|2.cue (states go to work/states/marker)
         --resume  only the scenes that have no state newer than the image
     python -X utf8 tools/debug/scenes.py --write     # rewrite scenes_disc1.tsv and scenes_disc2.tsv from rows()
 
@@ -19,6 +20,7 @@ HERE = os.path.join(ROOT, "tools", "debug")
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 sys.path.insert(0, HERE)
 import save  # noqa: E402
+import viewer  # noqa: E402
 from skill import SKILL  # noqa: E402
 
 CTX = 0x801E0EC0
@@ -53,20 +55,23 @@ def rows(disc):
     add(MODE, 5, "option_menu", "option_movies", "option_movie_play", "option_album", "option_songs", "option_chronicle",
         "option_chronicle_play")
     if disc == 2:
-        add(MODE, 5, *(f"song_{n}" for n in range(8)))
+        add(MODE, 5, *(f"song_{n}" for n in range(8)), "song_stop")
         add(MODE, 8, "battle_27_won")
         add(STORY, 29, *(f"epilogue_{n}" for n in range(8)), "epilogue_alone", "staff_roll")
         add(MODE, 7, "staff_roll_end", frames=36000)
         return out
     add(MODE, 3, "name_entry", "name_confirm")
+    add(MODE, 2, "name_typed")
     add(MODE, 7, "save_ask", "save_files", "save_done", "save_no_card", "save_overwrite", "save_leave", "save_delete",
         "save_deleted", "load_files", "load_confirm")
     add(STORY, 2, "save_next", "load_done")
+    add(STORY, 4, "story_menu", "story_menu_places", "story_menu_moved")
+    add(MODE, 5, "option_locked", "option_disc")
     for n in range(1, 13):
         add(MESSAGE, n, f"message_{n:02d}")
     add(MODE, 5, *(f"album_{n}{s}" for n in range(9) for s in ("", "_first", "_extra", "_last")))
     add(BATTLE, 1, *("battle_" + s for s in (
-        "turn_menu", "objective", "members", "phase_end", "enemy_phase", "technique", "start", "won", "lost")))
+        "turn_menu", "objective", "members", "phase_end", "enemy_phase", "attack", "attack_units", "technique", "start", "won", "lost")))
     add(BATTLE, 14, *("battle_" + s for s in ("sortie", "robo_partner", "robo", "robo_status", "robo_status_2")))
     add(MENU_DEPTH, 1, "battle_unit_menu")
     add(MENU_DEPTH, 2, "battle_action_menu", "battle_items")
@@ -99,26 +104,30 @@ def load_route():
 
 
 def regen(disc, a):
-    rom = f"build/gatekeepers_en_disc{disc}.cue" if a.build else f"rom/Gate Keepers (Japan) (Disc {disc}).cue"
-    out = os.path.join(a.out or os.path.join(ROOT, "work", "states", "build" if a.build else "original"), f"disc{disc}")
+    rom = viewer.IMAGES[a.build].format(disc)
+    out = os.path.join(a.out or os.path.join(ROOT, "work", "states", a.build or "original"), f"disc{disc}")
     os.makedirs(out, exist_ok=True)
     cmd = [sys.executable, "-X", "utf8", os.path.join(SKILL, "scripts", "scene_states.py"), "regen", tsv(disc),
            "--rom", os.path.join(ROOT, rom), "--warp", os.path.join(HERE, "warp.lua"), "--out", out,
            "--jobs", str(max(1, a.jobs * (3 if disc == 1 else 1) // 4)),  # disc 1 has five times the scenes
            "--sav-cases", os.path.join(save.SAVES, f"disc{disc}_*.mcd"), "--sav-route", load_route(),
            "--sav-flag", f"{MODE:08X}=8"] + (["--resume"] if a.resume else [])
+    for v in a.var:
+        cmd += ["--var", v]
     log = open(os.path.join(out, "regen.log"), "w", encoding="utf-8")
     return subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT), log.name
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--build", action="store_true")
+    ap.add_argument("--build", action="store_const", const="build")
+    ap.add_argument("--marker", action="store_const", const="marker", dest="build")
     ap.add_argument("--resume", action="store_true")
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--viewer", action="store_true", help="then every text through the string viewer (phase 2's check)")
     ap.add_argument("--jobs", type=int, default=12)
     ap.add_argument("--out")
+    ap.add_argument("--var", action="append", default=[], help="an option for warp.lua, e.g. HEAP=1 (not with --viewer)")
     a = ap.parse_args()
     if a.write:
         write()
@@ -132,7 +141,7 @@ def main():
         print(f"disc {disc}: " + "".join(tail).strip(), flush=True)
     if a.viewer:
         bad |= subprocess.call([sys.executable, "-X", "utf8", os.path.join(HERE, "viewer.py"), "all",
-                                "--jobs", str(a.jobs)] + (["--build"] if a.build else []))
+                                "--jobs", str(a.jobs)] + ([f"--{a.build}"] if a.build else []))
     return 1 if bad else 0
 
 

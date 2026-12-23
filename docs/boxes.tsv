@@ -1,0 +1,38 @@
+# Every text box, measured in the marker build. Checked by tools/boxcheck.py; read by the skill's boxes.py.
+# line_max = pixels of the narrowest line in the group, as insert.limit() enforces it (save title: full-width characters).
+# note = "<where the shot comes from>: ...": a scene of the tour (scenes.py --marker) or viewer/... (viewer.py all --marker
+# --shots). `boxcheck.py --shots` copies them again. A letter is 5.2 pixels on average.
+group	wrap	line_max	shot	note
+message	px	228	work/qa/shots/box_message.png	viewer/story_05/t_1040022_*: 3 lines; 319 bytes in all, a name counts as 30 px. A 20th cell would wrap by itself. 11C0AC3 is a narration on the whole screen: 13 lines
+choice	px	228	work/qa/shots/box_choice.png	viewer/story_05/t_104186F_*: one line an answer, at most 3
+talk	px	240	work/qa/shots/box_talk.png	viewer/battle_09/t_209000A: 3 lines; 122 bytes in all with the names filled in
+retreat	px	240	work/qa/shots/box_retreat.png	viewer/battle_01/t_2010034: as talk
+objective	px	240	work/qa/shots/box_objective.png	battle_objective: as talk
+attack	px	120	work/qa/shots/box_attack.png	battle_attack: one centred line in the banner
+unit	px	72	work/qa/shots/box_unit.png	battle_attack_units: enemy names, the left window
+unit name	px	72	work/qa/shots/box_unit_name.png	status_01: the name at the top; also the speaker of a talk
+talk name	px	72	work/qa/shots/box_talk_name.png	viewer/battle_09/t_209000A: speakers who are no units
+speaker	px	72	work/qa/shots/box_speaker.png	story_13: the name on the message box
+place	px	72	work/qa/shots/box_place.png	story_menu_places: under the date, and in the list of places
+date	px	60	work/qa/shots/box_date.png	story_05: written by the engine, not a text to translate
+story prompt	px	24	work/qa/shots/box_story_prompt.png	story_menu: the question has 156 px; "Talk" and "Move" 24 each
+technique	px	72	work/qa/shots/box_technique.png	status_01: the status page shows six cells, the technique list ten; four that are weapons have 120
+technique help	px	120	work/qa/shots/box_technique_help.png	gate_01_1: 4 lines
+weapon	px	84	work/qa/shots/box_weapon.png	status_01: up to 2 lines, seven cells each
+gate	px	132	work/qa/shots/box_gate.png	status_01: "Gate of ..." in one string
+status page	px	12	work/qa/shots/box_status_page.png	status_01: labels between numbers, seven fields (insert.FIELDS): 120, 12, 72, 72, 84, 24 px; rank 48; walks, floats 24
+command	px	72	work/qa/shots/box_command.png	battle_unit_menu: the unit and action menus
+command help	px	120	work/qa/shots/box_command_help.png	battle_unit_menu_help: 4 lines
+turn menu	px	84	work/qa/shots/box_turn_menu.png	battle_turn_menu: 3 entries
+end of phase	px	120	work/qa/shots/box_end_of_phase.png	battle_phase_end: a question and yes, no
+battle banner	px	84	work/qa/shots/box_battle_banner.png	battle_enemy_phase: 108 px for the enemy's turn; battle start 84
+sortie prompt	px	96	work/qa/shots/box_sortie_prompt.png	battle_sortie: 3 rows of 8 cells
+name entry prompt	px	84	work/qa/shots/box_name_entry_prompt.png	name_confirm: two rows, 84 to 120 px
+default name	px	36	work/qa/shots/box_default_name.png	name_entry: given name and surname, one letter a cell, five each (60 px)
+save title	none	21	work/qa/shots/box_save_title.png	save_done: full-width characters behind "Gate Keep". Only the console's own card screen shows it, and the emulator can't: the shot is the finished save, boxcheck.py --shots reads the title back from its card (64 bytes, 32 characters)
+option	px	36	work/qa/shots/box_option.png	option_locked: ??? for what was not seen yet
+movie title	px	156	work/qa/shots/box_movie_title.png	option_movies
+picture title	px	156	work/qa/shots/box_picture_title.png	album_0: titles in a member's album
+album name	px	120	work/qa/shots/box_album_name.png	option_album: the members, to choose an album
+chapter title	px	156	work/qa/shots/box_chapter_title.png	option_chronicle
+disc message	px	144	work/qa/shots/box_disc_message.png	song_stop: "stop playing?"; the two others have the same box, the game shows an image for the wrong disc

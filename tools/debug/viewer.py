@@ -4,6 +4,7 @@
     python -X utf8 tools/debug/viewer.py all [--shots] [--only story_02,battle_01] [--jobs 10]
     python -X utf8 tools/debug/viewer.py ids > strings.tsv   # every id, for textcover.py
         --build   use build/gatekeepers_en_disc1|2.cue (the default is the original discs)
+        --marker  use build/marker_disc1|2.cue
 
 Ids: 1FFOOOO = story file FF (scene story_FF+1), offset OOOO of the message or choice in the file;
      2BB0III = battle BB, line III of its message list; 8001xxxx / 800Cxxxx = address of a string in the program.
@@ -12,6 +13,7 @@ an id of the scripts was not shown. A line in tools/debug/viewer_skip.tsv (id, r
 Program strings are drawn in the story box only to read them; their real screens are scenes (scenes_disc1.tsv).
 """
 import argparse
+import glob
 import os
 import re
 import subprocess
@@ -29,9 +31,28 @@ OUT = os.path.join(ROOT, "work", "qa", "viewer")
 LAST = (26, 29)  # stories and battles 26-29 are played from disc 2
 
 
+IMAGES = {None: "rom/Gate Keepers (Japan) (Disc {}).cue", "build": "build/gatekeepers_en_disc{}.cue",
+          "marker": "build/marker_disc{}.cue"}
+
+
 def cue(disc, build):
-    name = f"build/gatekeepers_en_disc{disc}.cue" if build else f"rom/Gate Keepers (Japan) (Disc {disc}).cue"
-    return os.path.join(ROOT, name)
+    return os.path.join(ROOT, IMAGES[build].format(disc))
+
+
+def moved_ids(build):
+    """{id in the script: id at the text's offset in the build}: story texts move when the ones before them grow."""
+    if not build:
+        return {}
+    import insert
+    new = insert.edits(marker_build=build == "marker")[1]
+    _, table, fs = scn.files()
+    out = {}
+    for i, d in fs.items():
+        old, now = (gktext.story_strings(x, table) for x in (d, new.get((35, i), d)))
+        if len(old) != len(now):
+            raise SystemExit(f"story {i + 1}: {len(old)} texts in the script, {len(now)} in the build")
+        out.update({f"1{i:02X}{a[0]:04X}": f"1{i:02X}{b[0]:04X}" for a, b in zip(old, now)})
+    return out
 
 
 def ids():
@@ -46,11 +67,13 @@ def ids():
     return out
 
 
-def run(scene, build, *extra, frames=120000, timeout=500, tag=""):
+def run(scene, build, *extra, frames=200000, timeout=900, tag=""):
     """Viewer run of one scene. Returns (ids shown, problem or None, output folder)."""
     n = int(scene[-2:])
     out = os.path.join(OUT, scene + tag)
-    args = [sys.executable, "-X", "utf8", os.path.join(SKILL, "scripts", "emu.py"), cue(2 if LAST[0] <= n <= LAST[1] else 1, build),
+    for old in glob.glob(os.path.join(glob.escape(out), "t_*.png")):
+        os.remove(old)
+    args =[sys.executable, "-X", "utf8", os.path.join(SKILL, "scripts", "emu.py"), cue(2 if LAST[0] <= n <= LAST[1] else 1, build),
             "--out", out, "--script", os.path.join(ROOT, "tools", "debug", "warp.lua"), "--var", f"SCENE='{scene}'",
             "--var", "VIEW=1", "--frames", str(frames), "--timeout", str(timeout)]
     for v in extra:
@@ -73,14 +96,16 @@ def skips():
 
 
 def show(a):
+    moved = moved_ids(a.build)
+
     def one(x):
         x = x.upper()
         if len(x) == 8:
             got, bad, out = run("story_01", a.build, f"STRINGS='{x}'", "SNAP=1", tag="_" + x)
         else:
             scene = f"story_{int(x[1:3], 16) + 1:02d}" if x[0] == "1" else f"battle_{int(x[1:3], 16):02d}"
-            got, bad, out = run(scene, a.build, f"AT={int(x[3:], 16)}", "SNAP=1", tag="_" + x)
-        ok = x in got
+            got, bad, out = run(scene, a.build, f"AT={int(moved.get(x, x)[3:], 16)}", "SNAP=1", tag="_" + x)
+        ok = moved.get(x, x) in got
         print(x, "shown:" if ok else f"NOT SHOWN ({bad})", os.path.relpath(out, ROOT))
         return ok
     with ThreadPoolExecutor(a.jobs) as ex:
@@ -90,6 +115,7 @@ def show(a):
 def everything(a):
     want = ids()
     skip = skips()
+    moved = moved_ids(a.build)
     if a.only:
         want = {k: want[k] for k in a.only.split(",")}
     missing = []
@@ -97,7 +123,7 @@ def everything(a):
     def one(scene):
         for attempt in (1, 2):  # an emulator that dies under load gets one more try
             got, bad, out = run(scene, a.build, *(["SNAP=1"] if a.shots else []))
-            miss = [x for x in want[scene] if x not in got and x not in skip]
+            miss = [x for x in want[scene] if moved.get(x, x) not in got and x not in skip]
             if not miss:
                 break
         missing.extend(miss)
@@ -116,7 +142,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=["show", "all", "ids"])
     ap.add_argument("ids", nargs="*")
-    ap.add_argument("--build", action="store_true")
+    ap.add_argument("--build", action="store_const", const="build")
+    ap.add_argument("--marker", action="store_const", const="marker", dest="build")
     ap.add_argument("--shots", action="store_true", help="keep a picture of every box")
     ap.add_argument("--only", help="comma-separated scenes")
     ap.add_argument("--jobs", type=int, default=10)

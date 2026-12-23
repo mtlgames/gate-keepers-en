@@ -32,7 +32,7 @@ Source W = the English Wikipedia article on the franchise (names of the English 
 | 秘書, 落合 恵子 | Secretary, Keiko Ochiai | - | W for the name | - |
 | メガネ | Specs | - | W: the English version's name for him | Megane |
 | 悪魔伯爵 | Count Akuma | - | W; it adds that the English anime also says "Baron Akuma" | Baron |
-| 機械将軍 | Machine General | - | Check: TheTVDB has "Machine General", W has "Kaiser Kikai" | - |
+| 機械将軍 | Machine General | 72 px | Check: TheTVDB has "Machine General", W has "Kaiser Kikai". On name plates (72 px) "Machine General" is 6 px too wide and "Kaiser Kikai" fits | - |
 | 幽霊少女 | Ghost Girl | - | Literal; no official name found | - |
 | マリアンヌ | Marianne | - | Not in W | - |
 | ヒサメ | Hisame | - | Yukino's stoat, also a technique | - |

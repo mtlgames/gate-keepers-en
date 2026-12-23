@@ -62,7 +62,9 @@ def targets(op, a):
     """Offsets inside `a` of the little-endian u16 script addresses this instruction can jump to."""
     if op == 0x93:               # goto (BB takes two event numbers, not an address: 80062DF4)
         return [0]
-    if op == 0x86:               # answer branch: count, then one address per choice
+    if op == 0x80:               # row of the talk/move menu: two numbers (place, person), where that choice goes on
+        return [2]
+    if op == 0x86:              # answer branch: count, then one address per choice
         return [1 + 2 * i for i in range(a[0])]
     if op == 0xBC:               # byte length, condition count, conditions, one address per condition
         p = 2
