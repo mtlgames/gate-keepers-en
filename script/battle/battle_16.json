@@ -3,121 +3,121 @@
   "id": "2101000",
   "kind": "attack",
   "jp": "　　ケースガン　　　",
-  "en": ""
+  "en": "Case Gun"
  },
  {
   "id": "2101001",
   "kind": "attack",
   "jp": "　ケースファイア　　",
-  "en": ""
+  "en": "Case Fire"
  },
  {
   "id": "2101002",
   "kind": "attack",
   "jp": "　　　　剣　　　　　",
-  "en": ""
+  "en": "Sword"
  },
  {
   "id": "2101003",
   "kind": "attack",
   "jp": "　レーザービーム剣　",
-  "en": ""
+  "en": "Laser Beam Sword"
  },
  {
   "id": "2101004",
   "kind": "attack",
   "jp": "　　　　殴る　　　　",
-  "en": ""
+  "en": "Punch"
  },
  {
   "id": "2101005",
   "kind": "attack",
   "jp": "　　　　自爆　　　　",
-  "en": ""
+  "en": "Self-Destruct"
  },
  {
   "id": "2101006",
   "kind": "attack",
   "jp": "　　　　殴る　　　　",
-  "en": ""
+  "en": "Punch"
  },
  {
   "id": "2101007",
   "kind": "attack",
   "jp": "　見えないスイング　",
-  "en": ""
+  "en": "Invisible Swing"
  },
  {
   "id": "2101008",
   "kind": "attack",
   "jp": "　場外ホームラン　　",
-  "en": ""
+  "en": "Out-of-Park Homer"
  },
  {
   "id": "2101009",
   "kind": "attack",
   "jp": "　　竜巻スイング　　",
-  "en": ""
+  "en": "Tornado Swing"
  },
  {
   "id": "2102000",
   "kind": "unit",
   "jp": "エージェント",
-  "en": ""
+  "en": "Agent"
  },
  {
   "id": "2102001",
   "kind": "unit",
   "jp": "エージェント",
-  "en": ""
+  "en": "Agent"
  },
  {
   "id": "2102002",
   "kind": "unit",
   "jp": "エージェント",
-  "en": ""
+  "en": "Agent"
  },
  {
   "id": "2102003",
   "kind": "unit",
   "jp": "切断マシン",
-  "en": ""
+  "en": "Cutter Machine"
  },
  {
   "id": "2102004",
   "kind": "unit",
   "jp": "切断マシン",
-  "en": ""
+  "en": "Cutter Machine"
  },
  {
   "id": "2102005",
   "kind": "unit",
   "jp": "切断マシン",
-  "en": ""
+  "en": "Cutter Machine"
  },
  {
   "id": "2102006",
   "kind": "unit",
   "jp": "兵隊マシン",
-  "en": ""
+  "en": "Troop Machine"
  },
  {
   "id": "2102007",
   "kind": "unit",
   "jp": "兵隊マシン",
-  "en": ""
+  "en": "Troop Machine"
  },
  {
   "id": "2102008",
   "kind": "unit",
   "jp": "兵隊マシン",
-  "en": ""
+  "en": "Troop Machine"
  },
  {
   "id": "2102009",
   "kind": "unit",
   "jp": "スペース巨人",
-  "en": ""
+  "en": "Space Giant"
  },
  {
   "id": "2100000",

@@ -4,69 +4,69 @@
   "kind": "message",
   "speaker": "司令",
   "jp": "そこから先は、この私が説明しよう。",
-  "en": ""
+  "en": "Allow me to explain the rest."
  },
  {
   "id": "100003E",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "アンタ、いったい誰なんだ！？",
-  "en": ""
+  "en": "Who the heck are you!?"
  },
  {
   "id": "1000062",
   "kind": "message",
   "speaker": "司令",
   "jp": "私は、地球防衛機構イージス。[nl]その極東支部の、司令長官だ。",
-  "en": ""
+  "en": "I am the Commander of the Far East Branch of A.E.G.I.S., the Earth Defense Organization."
  },
  {
   "id": "10000A2",
   "kind": "message",
   "speaker": "司令",
   "jp": "まずは突然の非礼を、わびさせて欲しい。[nl]だが、時間のない我々には、[nl]こうするより他に、手段がなかったんだ。",
-  "en": ""
+  "en": "First, let me apologize for being so abrupt. But we are short of time, and we had no other way."
  },
  {
   "id": "1000112",
   "kind": "message",
   "speaker": "司令",
   "jp": "そう、君の心の奥底に眠りし、[nl]ゲートキーパーとしての力、[nl]疾風のゲートを目覚めさせるために。",
-  "en": ""
+  "en": "It had to be done to awaken the power that slept deep in your heart: the power of a Gate Keeper, the Gate of Gales."
  },
  {
   "id": "1000172",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ちきゅうぼうえいきこう？[nl]イージス？[nl]それに、ゴールキーパー？",
-  "en": ""
+  "en": "Earth Dee-fense what now? A.E.G.I.S.? And... a goalkeeper?"
  },
  {
   "id": "10001C0",
   "kind": "message",
   "speaker": "生沢ルリ子",
   "jp": "ンもぅ、ゴールキーパーじゃなくて、[nl]ゲートキーパー！[nl]さっきあなたも、その力を使ったでしょ。",
-  "en": ""
+  "en": "Oh, honestly! Not goalkeeper. Gate Keeper! You just used that power yourself, remember?"
  },
  {
   "id": "100022C",
   "kind": "message",
   "speaker": "司令",
   "jp": "詳しい事情を説明させてほしい。[nl]我々と一緒に、来てくれないか。",
-  "en": ""
+  "en": "I would like to tell you everything. Will you come with us?"
  },
  {
   "id": "100026E",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "いきなり、そんなこと言われても……。",
-  "en": ""
+  "en": "You can't just spring something like that on a guy..."
  },
  {
   "id": "1000294",
   "kind": "choice",
   "jp": "付いて行く[opt]付いて行かない",
-  "en": ""
+  "en": "Go with them[opt]Don't go with them"
  },
  {
   "id": "10002B9",
@@ -107,7 +107,7 @@
   "id": "10003C4",
   "kind": "choice",
   "jp": "付いて行く[opt]付いて行かない",
-  "en": ""
+  "en": "Go with them[opt]Don't go with them"
  },
  {
   "id": "10003E9",

@@ -3,58 +3,58 @@
   "id": "2011000",
   "kind": "attack",
   "jp": "　　ケースガン　　　",
-  "en": ""
+  "en": "Case Gun"
  },
  {
   "id": "2011001",
   "kind": "attack",
   "jp": "　ケースバルカン　　",
-  "en": ""
+  "en": "Case Vulcan"
  },
  {
   "id": "2012000",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "2012001",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "2012002",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "2012003",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "2010000",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "こいつら、何者なんだ！？",
-  "en": ""
+  "en": "What the heck are these guys!?"
  },
  {
   "id": "2010001",
   "kind": "talk",
   "speaker": "浮矢瞬",
   "jp": "しかも今は深夜なのに、空が、[nl]このあたりだけ昼みたいに明るい！？[nl]いったい、どうなってるんだ！？",
-  "en": ""
+  "en": "And it's the middle of the night! Why is the sky as bright as noon, just around here!? What's going on!?"
  },
  {
   "id": "2010002",
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "きっと、ヤツらを運んで来た母船が、[nl]上空を旋回しているせいよ！[nl]だから、空が昼みたいに明るいの！",
-  "en": ""
+  "en": "It must be the mother ship that brought them, circling right above us! That's why the sky is lit up like day!"
  },
  {
   "id": "2010003",
@@ -89,7 +89,7 @@
   "kind": "talk",
   "speaker": "生沢ルリ子",
   "jp": "あなたは戦いの中で、「通常攻撃」、[nl]それに「ゲート技」「ジャンプ」と、[nl]三種類の行動をとることが出来るわ！",
-  "en": ""
+  "en": "When you fight, you can do three kinds of things: \"Attack,\" \"Gate Skill,\" and \"Jump\"!"
  },
  {
   "id": "2010008",

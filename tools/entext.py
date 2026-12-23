@@ -117,8 +117,42 @@ def squeeze(raw):
     return best[-1][1]
 
 
-def line(text, table, most=None):
-    """One line of text as bytes, an even number of them. `table` = {code name: its two bytes}; `most` = pairs allowed.
+@functools.cache
+def fits(text, cells):
+    """One line of prose in a box of `cells` cells: its pixels, and its bytes with the codes for letter pairs."""
+    if width(text) > cells * CELL:
+        return False
+    try:
+        line(text, dict.fromkeys(NAMES, b"\0\0") | {f"w{n}": b"\0\0" for n in range(8)}, cells)
+    except ValueError:
+        return False
+    return True
+
+
+def wrap(text, cells):
+    """Break a sentence into the fewest lines that fit, as even as they can be. A word that is too long stays alone."""
+    words = text.split(" ")
+    best = [(0, 0, 0)]  # up to word i: lines, sum of the squares of the empty pixels, where the last line starts
+    for i in range(1, len(words) + 1):
+        options = []
+        for k in range(i - 1, -1, -1):
+            part = " ".join(words[k:i])
+            if k < i - 1 and width(part) > cells * CELL:
+                break
+            if k == i - 1 or fits(part, cells):
+                options.append((best[k][0] + 1, best[k][1] + max(0, cells * CELL - width(part)) ** 2, k))
+        best.append(min(options))
+    out, i = [], len(words)
+    while i:
+        k = best[i][2]
+        out.insert(0, " ".join(words[k:i]))
+        i = k
+    return out
+
+
+def line(text, table, most=None, tight=False):
+    """One line of text as bytes, an even number of them. `table` = {code name: its two bytes}; `most` = pairs allowed;
+    `tight` = the fewest bytes, with the codes for letter pairs.
 
     Raises ValueError when the line can't be shown in `most` pairs.
     """
@@ -143,7 +177,7 @@ def line(text, table, most=None):
             extra += 2
         return bytes(out) + bytes((PAD,)) * extra, (shown + extra) // 2
 
-    raw, n = build(lambda x: x)
+    raw, n = build(squeeze if tight else bytes)
     if most is not None and n > most:
         raw, n = build(squeeze)
         if n > most:

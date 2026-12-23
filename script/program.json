@@ -3,7 +3,7 @@
   "id": "80010000",
   "kind": "unit name",
   "jp": "ゆきちゃん",
-  "en": "",
+  "en": "Yuki-chan",
   "ptr": [
    "800C1780"
   ],
@@ -13,7 +13,7 @@
   "id": "80010010",
   "kind": "unit name",
   "jp": "幽霊少女",
-  "en": "",
+  "en": "Ghost Girl",
   "ptr": [
    "800C177C"
   ],
@@ -23,7 +23,7 @@
   "id": "8001001C",
   "kind": "unit name",
   "jp": "地獄パンツァ",
-  "en": "",
+  "en": "Hell Panzer",
   "ptr": [
    "800C1778"
   ],
@@ -33,7 +33,7 @@
   "id": "8001002C",
   "kind": "unit name",
   "jp": "機械将軍",
-  "en": "",
+  "en": "Kaiser Kikai",
   "ptr": [
    "800C1774"
   ],
@@ -43,7 +43,7 @@
   "id": "80010038",
   "kind": "unit name",
   "jp": "サタンガンマ",
-  "en": "",
+  "en": "Satan Gamma",
   "ptr": [
    "800C1770"
   ],
@@ -53,7 +53,7 @@
   "id": "80010048",
   "kind": "unit name",
   "jp": "悪魔伯爵",
-  "en": "",
+  "en": "Count Akuma",
   "ptr": [
    "800C176C"
   ],
@@ -63,7 +63,7 @@
   "id": "80010054",
   "kind": "unit name",
   "jp": "影山零士",
-  "en": "",
+  "en": "Reiji Kageyama",
   "ptr": [
    "800C1768"
   ],
@@ -73,7 +73,7 @@
   "id": "80010060",
   "kind": "unit name",
   "jp": "謎の黒マント",
-  "en": "",
+  "en": "Black Cloak",
   "ptr": [
    "800C1764"
   ],
@@ -83,7 +83,7 @@
   "id": "80010070",
   "kind": "unit name",
   "jp": "フランシーヌ",
-  "en": "",
+  "en": "Francine",
   "ptr": [
    "800C1758"
   ],
@@ -93,7 +93,7 @@
   "id": "80010080",
   "kind": "unit name",
   "jp": "北条雪乃",
-  "en": "",
+  "en": "Yukino Hojo",
   "ptr": [
    "800C1754"
   ],
@@ -103,7 +103,7 @@
   "id": "8001008C",
   "kind": "unit name",
   "jp": "フェイ",
-  "en": "",
+  "en": "Fei",
   "ptr": [
    "800C1750"
   ],
@@ -113,7 +113,7 @@
   "id": "80010098",
   "kind": "unit name",
   "jp": "ジュン",
-  "en": "",
+  "en": "June",
   "ptr": [
    "800C174C"
   ],
@@ -123,7 +123,7 @@
   "id": "800100A4",
   "kind": "unit name",
   "jp": "朝霧麗子",
-  "en": "",
+  "en": "Reiko Asagiri",
   "ptr": [
    "800C1748"
   ],
@@ -133,7 +133,7 @@
   "id": "800100B0",
   "kind": "unit name",
   "jp": "防人操",
-  "en": "",
+  "en": "Misao Sakimori",
   "ptr": [
    "800C1744"
   ],
@@ -143,7 +143,7 @@
   "id": "800100BC",
   "kind": "unit name",
   "jp": "近衛かおる",
-  "en": "",
+  "en": "Kaoru Konoe",
   "ptr": [
    "800C1740"
   ],
@@ -153,7 +153,7 @@
   "id": "800100CC",
   "kind": "unit name",
   "jp": "生沢ルリ子",
-  "en": "",
+  "en": "Ruriko Ikusawa",
   "ptr": [
    "800C173C"
   ],
@@ -163,7 +163,7 @@
   "id": "800100DC",
   "kind": "unit name",
   "jp": "浮矢瞬",
-  "en": "",
+  "en": "Shun Ukiya",
   "ptr": [
    "800C1738"
   ],
@@ -173,7 +173,7 @@
   "id": "800100EC",
   "kind": "technique help",
   "jp": "二丁の拳銃を使い[nl]範囲内の敵すべてに[nl]ダメージを与える！[nl]（射程：無限大）",
-  "en": "",
+  "en": "Fires twin pistols and damages every enemy in range! (Range: unlimited)",
   "ptr": [
    "800C1940"
   ],
@@ -741,7 +741,7 @@
   "id": "80011064",
   "kind": "weapon",
   "jp": "ピースメイカー",
-  "en": "",
+  "en": "Peacemaker",
   "ptr": [
    "800C1964"
   ],
@@ -751,7 +751,7 @@
   "id": "80011078",
   "kind": "weapon",
   "jp": "青龍刀",
-  "en": "",
+  "en": "Dragon Blade",
   "ptr": [
    "800C195C"
   ],
@@ -761,7 +761,7 @@
   "id": "80011084",
   "kind": "weapon",
   "jp": "軍用ナイフ[nl]Ｍ１６初期型",
-  "en": "",
+  "en": "Combat Knife[nl]Early M16",
   "ptr": [
    "800C1958"
   ],
@@ -771,7 +771,7 @@
   "id": "800110A0",
   "kind": "weapon",
   "jp": "みやげ物のムチ",
-  "en": "",
+  "en": "Souvenir Whip",
   "ptr": [
    "800C1954"
   ],
@@ -781,7 +781,7 @@
   "id": "800110B4",
   "kind": "weapon",
   "jp": "Ｍ１トンプソン",
-  "en": "",
+  "en": "M1 Thompson",
   "ptr": [
    "800C1950"
   ],
@@ -791,7 +791,7 @@
   "id": "800110C8",
   "kind": "weapon",
   "jp": "形見の弓",
-  "en": "",
+  "en": "Heirloom Bow",
   "ptr": [
    "800C1948"
   ],
@@ -801,7 +801,7 @@
   "id": "800110D4",
   "kind": "weapon",
   "jp": "記念の木刀[nl]ワルサーＰＰＫ",
-  "en": "",
+  "en": "Trophy Bokken[nl]Walther PPK",
   "ptr": [
    "800C1944"
   ],
@@ -811,7 +811,7 @@
   "id": "80011940",
   "kind": "technique",
   "jp": "　　真空ミサイル　　",
-  "en": "",
+  "en": "Vacuum Missile",
   "ptr": [
    "80012424"
   ],
@@ -821,7 +821,7 @@
   "id": "80011954",
   "kind": "technique",
   "jp": "　　竜巻ガード　　　",
-  "en": "",
+  "en": "Tornado Guard",
   "ptr": [],
   "code": []
  },
@@ -829,7 +829,7 @@
   "id": "80011968",
   "kind": "technique",
   "jp": "　　ウルトラ旋風　　",
-  "en": "",
+  "en": "Ultra Whirlwind",
   "ptr": [],
   "code": []
  },
@@ -837,7 +837,7 @@
   "id": "8001197C",
   "kind": "technique",
   "jp": "　　ミラクル台風　　",
-  "en": "",
+  "en": "Miracle Storm",
   "ptr": [],
   "code": []
  },
@@ -845,7 +845,7 @@
   "id": "80011990",
   "kind": "technique",
   "jp": "　　　超加速　　　　",
-  "en": "",
+  "en": "Hyper Speed",
   "ptr": [],
   "code": []
  },
@@ -853,7 +853,7 @@
   "id": "800119A4",
   "kind": "technique",
   "jp": "　　復活マッハ　　　",
-  "en": "",
+  "en": "Mach Revival",
   "ptr": [],
   "code": []
  },
@@ -861,7 +861,7 @@
   "id": "800119B8",
   "kind": "technique",
   "jp": "記念の木刀　　　　　",
-  "en": "",
+  "en": "Trophy Bokken",
   "ptr": [],
   "code": []
  },
@@ -869,7 +869,7 @@
   "id": "800119CC",
   "kind": "technique",
   "jp": "ワルサーＰＰＫ　　　",
-  "en": "",
+  "en": "Walther PPK",
   "ptr": [],
   "code": []
  },
@@ -877,7 +877,7 @@
   "id": "800119E4",
   "kind": "technique",
   "jp": "　　　光の弓　　　　",
-  "en": "",
+  "en": "Bow of Light",
   "ptr": [
    "80012428"
   ],
@@ -887,7 +887,7 @@
   "id": "800119F8",
   "kind": "technique",
   "jp": "　　　命の光１　　　",
-  "en": "",
+  "en": "Life Light 1",
   "ptr": [],
   "code": []
  },
@@ -895,7 +895,7 @@
   "id": "80011A0C",
   "kind": "technique",
   "jp": "　　きよめの光　　　",
-  "en": "",
+  "en": "Cleansing Light",
   "ptr": [],
   "code": []
  },
@@ -903,7 +903,7 @@
   "id": "80011A20",
   "kind": "technique",
   "jp": "　　　命の光２　　　",
-  "en": "",
+  "en": "Life Light 2",
   "ptr": [],
   "code": []
  },
@@ -911,7 +911,7 @@
   "id": "80011A34",
   "kind": "technique",
   "jp": "　　　奇跡の光　　　",
-  "en": "",
+  "en": "Miracle Light",
   "ptr": [],
   "code": []
  },
@@ -919,7 +919,7 @@
   "id": "80011A48",
   "kind": "technique",
   "jp": "　　　命の光３　　　",
-  "en": "",
+  "en": "Life Light 3",
   "ptr": [],
   "code": []
  },
@@ -927,7 +927,7 @@
   "id": "80011A5C",
   "kind": "technique",
   "jp": "形見の弓　　　　　　",
-  "en": "",
+  "en": "Heirloom Bow",
   "ptr": [],
   "code": []
  },
@@ -935,7 +935,7 @@
   "id": "80011A88",
   "kind": "technique",
   "jp": "　　　キック！　　　",
-  "en": "",
+  "en": "Kick!",
   "ptr": [
    "8001242C"
   ],
@@ -945,7 +945,7 @@
   "id": "80011A9C",
   "kind": "technique",
   "jp": "　　ダッシュ！　　　",
-  "en": "",
+  "en": "Dash!",
   "ptr": [],
   "code": []
  },
@@ -953,7 +953,7 @@
   "id": "80011AB0",
   "kind": "technique",
   "jp": "　　ハッスル！　　　",
-  "en": "",
+  "en": "Hustle!",
   "ptr": [],
   "code": []
  },
@@ -961,7 +961,7 @@
   "id": "80011AC4",
   "kind": "technique",
   "jp": "　　スマッシュ！　　",
-  "en": "",
+  "en": "Smash!",
   "ptr": [],
   "code": []
  },
@@ -969,7 +969,7 @@
   "id": "80011AD8",
   "kind": "technique",
   "jp": "　　アタック！　　　",
-  "en": "",
+  "en": "Attack!",
   "ptr": [],
   "code": []
  },
@@ -977,7 +977,7 @@
   "id": "80011AEC",
   "kind": "technique",
   "jp": "　　ゴーゴー！　　　",
-  "en": "",
+  "en": "Go-Go!",
   "ptr": [],
   "code": []
  },
@@ -985,7 +985,7 @@
   "id": "80011B00",
   "kind": "technique",
   "jp": "肉体　　　　　　　　",
-  "en": "",
+  "en": "Bare Hands",
   "ptr": [],
   "code": []
  },
@@ -993,7 +993,7 @@
   "id": "80011B2C",
   "kind": "technique",
   "jp": "　　　鉄の壁　　　　",
-  "en": "",
+  "en": "Wall of Iron",
   "ptr": [
    "80012430"
   ],
@@ -1003,7 +1003,7 @@
   "id": "80011B40",
   "kind": "technique",
   "jp": "　　　心の壁　　　　",
-  "en": "",
+  "en": "Wall of Heart",
   "ptr": [],
   "code": []
  },
@@ -1011,7 +1011,7 @@
   "id": "80011B54",
   "kind": "technique",
   "jp": "　　　光の壁　　　　",
-  "en": "",
+  "en": "Wall of Light",
   "ptr": [],
   "code": []
  },
@@ -1019,7 +1019,7 @@
   "id": "80011B68",
   "kind": "technique",
   "jp": "　　　思想の壁　　　",
-  "en": "",
+  "en": "Wall of Ideals",
   "ptr": [],
   "code": []
  },
@@ -1027,7 +1027,7 @@
   "id": "80011B7C",
   "kind": "technique",
   "jp": "　　　鋼の壁　　　　",
-  "en": "",
+  "en": "Wall of Steel",
   "ptr": [],
   "code": []
  },
@@ -1035,7 +1035,7 @@
   "id": "80011B90",
   "kind": "technique",
   "jp": "　　　共闘の壁　　　",
-  "en": "",
+  "en": "Wall of Unity",
   "ptr": [],
   "code": []
  },
@@ -1043,7 +1043,7 @@
   "id": "80011BA4",
   "kind": "technique",
   "jp": "Ｍ１トンプソン　　　",
-  "en": "",
+  "en": "M1 Thompson",
   "ptr": [],
   "code": []
  },
@@ -1051,7 +1051,7 @@
   "id": "80011BD0",
   "kind": "technique",
   "jp": "　　乙女の祈り１　　",
-  "en": "",
+  "en": "Maiden Wish 1",
   "ptr": [
    "80012434"
   ],
@@ -1061,7 +1061,7 @@
   "id": "80011BE4",
   "kind": "technique",
   "jp": "　　防御の祈り　　　",
-  "en": "",
+  "en": "Guard Prayer",
   "ptr": [],
   "code": []
  },
@@ -1069,7 +1069,7 @@
   "id": "80011BF8",
   "kind": "technique",
   "jp": "　　素早さの祈り　　",
-  "en": "",
+  "en": "Speed Prayer",
   "ptr": [],
   "code": []
  },
@@ -1077,7 +1077,7 @@
   "id": "80011C0C",
   "kind": "technique",
   "jp": "　　迷いの祈り　　　",
-  "en": "",
+  "en": "Daze Prayer",
   "ptr": [],
   "code": []
  },
@@ -1085,7 +1085,7 @@
   "id": "80011C20",
   "kind": "technique",
   "jp": "　　　力の祈り　　　",
-  "en": "",
+  "en": "Power Prayer",
   "ptr": [],
   "code": []
  },
@@ -1093,7 +1093,7 @@
   "id": "80011C34",
   "kind": "technique",
   "jp": "　　乙女の祈り２　　",
-  "en": "",
+  "en": "Maiden Wish 2",
   "ptr": [],
   "code": []
  },
@@ -1101,7 +1101,7 @@
   "id": "80011C48",
   "kind": "technique",
   "jp": "みやげ物のムチ　　　",
-  "en": "",
+  "en": "Souvenir Whip",
   "ptr": [],
   "code": []
  },
@@ -1109,7 +1109,7 @@
   "id": "80011C74",
   "kind": "technique",
   "jp": "　　　サンダー　　　",
-  "en": "",
+  "en": "Thunder",
   "ptr": [
    "80012438"
   ],
@@ -1119,7 +1119,7 @@
   "id": "80011C88",
   "kind": "technique",
   "jp": "　　レンジャー　　　",
-  "en": "",
+  "en": "Ranger",
   "ptr": [],
   "code": []
  },
@@ -1127,7 +1127,7 @@
   "id": "80011C9C",
   "kind": "technique",
   "jp": "　　リカバリー　　　",
-  "en": "",
+  "en": "Recovery",
   "ptr": [],
   "code": []
  },
@@ -1135,7 +1135,7 @@
   "id": "80011CB0",
   "kind": "technique",
   "jp": "　　アースボルト　　",
-  "en": "",
+  "en": "Earthbolt",
   "ptr": [],
   "code": []
  },
@@ -1143,7 +1143,7 @@
   "id": "80011CC4",
   "kind": "technique",
   "jp": "　　　エナジー　　　",
-  "en": "",
+  "en": "Energy",
   "ptr": [],
   "code": []
  },
@@ -1151,7 +1151,7 @@
   "id": "80011CD8",
   "kind": "technique",
   "jp": "　　ライトニング　　",
-  "en": "",
+  "en": "Lightning",
   "ptr": [],
   "code": []
  },
@@ -1159,7 +1159,7 @@
   "id": "80011CEC",
   "kind": "technique",
   "jp": "軍用ナイフ　　　　　",
-  "en": "",
+  "en": "Combat Knife",
   "ptr": [],
   "code": []
  },
@@ -1167,7 +1167,7 @@
   "id": "80011D00",
   "kind": "technique",
   "jp": "Ｍ１６初期型　　　　",
-  "en": "",
+  "en": "Early M16",
   "ptr": [],
   "code": []
  },
@@ -1175,7 +1175,7 @@
   "id": "80011D18",
   "kind": "technique",
   "jp": "　　暴走的大熊猫　　",
-  "en": "",
+  "en": "Panda Frenzy",
   "ptr": [
    "8001243C"
   ],
@@ -1185,7 +1185,7 @@
   "id": "80011D2C",
   "kind": "technique",
   "jp": "　　連続的刀撃　　　",
-  "en": "",
+  "en": "Sword Flurry",
   "ptr": [],
   "code": []
  },
@@ -1193,7 +1193,7 @@
   "id": "80011D40",
   "kind": "technique",
   "jp": "　　博愛的聖鳥　　　",
-  "en": "",
+  "en": "Holy Phoenix",
   "ptr": [],
   "code": []
  },
@@ -1201,7 +1201,7 @@
   "id": "80011D54",
   "kind": "technique",
   "jp": "　　生贄的子山羊　　",
-  "en": "",
+  "en": "Decoy Kid Goat",
   "ptr": [],
   "code": []
  },
@@ -1209,7 +1209,7 @@
   "id": "80011D68",
   "kind": "technique",
   "jp": "　　狂乱的白虎　　　",
-  "en": "",
+  "en": "Raging Tiger",
   "ptr": [],
   "code": []
  },
@@ -1217,7 +1217,7 @@
   "id": "80011D7C",
   "kind": "technique",
   "jp": "　　七福的奇跡光　　",
-  "en": "",
+  "en": "Lucky 7 Miracle",
   "ptr": [],
   "code": []
  },
@@ -1225,7 +1225,7 @@
   "id": "80011D90",
   "kind": "technique",
   "jp": "青龍刀　　　　　　　",
-  "en": "",
+  "en": "Dragon Blade",
   "ptr": [],
   "code": []
  },
@@ -1233,7 +1233,7 @@
   "id": "80011DBC",
   "kind": "technique",
   "jp": "　　　氷の刃　　　　",
-  "en": "",
+  "en": "Ice Blades",
   "ptr": [
    "80012440"
   ],
@@ -1243,7 +1243,7 @@
   "id": "80011DD0",
   "kind": "technique",
   "jp": "　　　夢うつつ　　　",
-  "en": "",
+  "en": "Half a Dream",
   "ptr": [],
   "code": []
  },
@@ -1251,7 +1251,7 @@
   "id": "80011DE4",
   "kind": "technique",
   "jp": "　　　ヒサメ　　　　",
-  "en": "",
+  "en": "Hisame",
   "ptr": [],
   "code": []
  },
@@ -1259,7 +1259,7 @@
   "id": "80011DF8",
   "kind": "technique",
   "jp": "　　　雪の舞　　　　",
-  "en": "",
+  "en": "Snow Dance",
   "ptr": [],
   "code": []
  },
@@ -1267,7 +1267,7 @@
   "id": "80011E0C",
   "kind": "technique",
   "jp": "　　　白き荒波　　　",
-  "en": "",
+  "en": "White Billows",
   "ptr": [],
   "code": []
  },
@@ -1275,7 +1275,7 @@
   "id": "80011E20",
   "kind": "technique",
   "jp": "　　　うたかた　　　",
-  "en": "",
+  "en": "Ephemera",
   "ptr": [],
   "code": []
  },
@@ -1283,7 +1283,7 @@
   "id": "80011E34",
   "kind": "technique",
   "jp": "着物のすそ　　　　　",
-  "en": "",
+  "en": "Kimono Hem",
   "ptr": [],
   "code": []
  },
@@ -1291,7 +1291,7 @@
   "id": "80011E60",
   "kind": "technique",
   "jp": "　　早撃ち０．５　　",
-  "en": "",
+  "en": "Quick Draw 0.5",
   "ptr": [
    "80012444"
   ],
@@ -1301,7 +1301,7 @@
   "id": "80011E74",
   "kind": "technique",
   "jp": "　　マグナム弾　　　",
-  "en": "",
+  "en": "Magnum Round",
   "ptr": [],
   "code": []
  },
@@ -1309,7 +1309,7 @@
   "id": "80011E88",
   "kind": "technique",
   "jp": "　　早撃ち０．３　　",
-  "en": "",
+  "en": "Quick Draw 0.3",
   "ptr": [],
   "code": []
  },
@@ -1317,7 +1317,7 @@
   "id": "80011E9C",
   "kind": "technique",
   "jp": "　　　爆裂弾　　　　",
-  "en": "",
+  "en": "Burst Round",
   "ptr": [],
   "code": []
  },
@@ -1325,7 +1325,7 @@
   "id": "80011EB0",
   "kind": "technique",
   "jp": "　　早撃ち０．１　　",
-  "en": "",
+  "en": "Quick Draw 0.1",
   "ptr": [],
   "code": []
  },
@@ -1333,7 +1333,7 @@
   "id": "80011EC4",
   "kind": "technique",
   "jp": "　　　二丁拳銃　　　",
-  "en": "",
+  "en": "Twin Pistols",
   "ptr": [],
   "code": []
  },
@@ -1341,7 +1341,7 @@
   "id": "80011ED8",
   "kind": "technique",
   "jp": "ピースメイカー　　　",
-  "en": "",
+  "en": "Peacemaker",
   "ptr": [],
   "code": []
  },
@@ -1349,7 +1349,7 @@
   "id": "80011F04",
   "kind": "technique",
   "jp": "　　　光の弓　　　　",
-  "en": "",
+  "en": "Bow of Light",
   "ptr": [
    "80012448"
   ],
@@ -1359,7 +1359,7 @@
   "id": "80011F18",
   "kind": "technique",
   "jp": "　　きよめの光　　　",
-  "en": "",
+  "en": "Cleansing Light",
   "ptr": [],
   "code": []
  },
@@ -1367,7 +1367,7 @@
   "id": "80011F2C",
   "kind": "technique",
   "jp": "　　ウルトラ旋風　　",
-  "en": "",
+  "en": "Ultra Whirlwind",
   "ptr": [],
   "code": []
  },
@@ -1375,7 +1375,7 @@
   "id": "80011F40",
   "kind": "technique",
   "jp": "　　　超加速　　　　",
-  "en": "",
+  "en": "Hyper Speed",
   "ptr": [],
   "code": []
  },
@@ -1383,7 +1383,7 @@
   "id": "80011F54",
   "kind": "technique",
   "jp": "　　　命の光３　　　",
-  "en": "",
+  "en": "Life Light 3",
   "ptr": [],
   "code": []
  },
@@ -1391,7 +1391,7 @@
   "id": "80011F68",
   "kind": "technique",
   "jp": "　　　復活マッハ　　",
-  "en": "",
+  "en": "Mach Revival",
   "ptr": [],
   "code": []
  },
@@ -1399,7 +1399,7 @@
   "id": "80011F7C",
   "kind": "technique",
   "jp": "ロボパンチ　　　　　",
-  "en": "",
+  "en": "Robo Punch",
   "ptr": [],
   "code": []
  },
@@ -1407,7 +1407,7 @@
   "id": "80012020",
   "kind": "technique",
   "jp": "ロボパンチ　　　　　",
-  "en": "",
+  "en": "Robo Punch",
   "ptr": [],
   "code": []
  },
@@ -1415,7 +1415,7 @@
   "id": "8001204C",
   "kind": "technique",
   "jp": "　　真空ミサイル　　",
-  "en": "",
+  "en": "Vacuum Missile",
   "ptr": [
    "80012450"
   ],
@@ -1425,7 +1425,7 @@
   "id": "80012060",
   "kind": "technique",
   "jp": "　　竜巻ガード　　　",
-  "en": "",
+  "en": "Tornado Guard",
   "ptr": [],
   "code": []
  },
@@ -1433,7 +1433,7 @@
   "id": "80012074",
   "kind": "technique",
   "jp": "　　ウルトラ旋風　　",
-  "en": "",
+  "en": "Ultra Whirlwind",
   "ptr": [],
   "code": []
  },
@@ -1441,7 +1441,7 @@
   "id": "80012088",
   "kind": "technique",
   "jp": "　　ミラクル台風　　",
-  "en": "",
+  "en": "Miracle Storm",
   "ptr": [],
   "code": []
  },
@@ -1449,7 +1449,7 @@
   "id": "8001209C",
   "kind": "technique",
   "jp": "　　　超加速　　　　",
-  "en": "",
+  "en": "Hyper Speed",
   "ptr": [],
   "code": []
  },
@@ -1457,7 +1457,7 @@
   "id": "800120B0",
   "kind": "technique",
   "jp": "　　　復活マッハ　　",
-  "en": "",
+  "en": "Mach Revival",
   "ptr": [],
   "code": []
  },
@@ -1465,7 +1465,7 @@
   "id": "800120C4",
   "kind": "technique",
   "jp": "ロボパンチ　　　　　",
-  "en": "",
+  "en": "Robo Punch",
   "ptr": [],
   "code": []
  },
@@ -1473,7 +1473,7 @@
   "id": "800120F0",
   "kind": "technique",
   "jp": "　　真空ミサイル　　",
-  "en": "",
+  "en": "Vacuum Missile",
   "ptr": [
    "80012454"
   ],
@@ -1483,7 +1483,7 @@
   "id": "80012104",
   "kind": "technique",
   "jp": "　　防御の祈り　　　",
-  "en": "",
+  "en": "Guard Prayer",
   "ptr": [],
   "code": []
  },
@@ -1491,7 +1491,7 @@
   "id": "80012118",
   "kind": "technique",
   "jp": "　　ミラクル台風　　",
-  "en": "",
+  "en": "Miracle Storm",
   "ptr": [],
   "code": []
  },
@@ -1499,7 +1499,7 @@
   "id": "8001212C",
   "kind": "technique",
   "jp": "　　迷いの祈り　　　",
-  "en": "",
+  "en": "Daze Prayer",
   "ptr": [],
   "code": []
  },
@@ -1507,7 +1507,7 @@
   "id": "80012140",
   "kind": "technique",
   "jp": "　　　超加速　　　　",
-  "en": "",
+  "en": "Hyper Speed",
   "ptr": [],
   "code": []
  },
@@ -1515,7 +1515,7 @@
   "id": "80012154",
   "kind": "technique",
   "jp": "　　　復活マッハ　　",
-  "en": "",
+  "en": "Mach Revival",
   "ptr": [],
   "code": []
  },
@@ -1523,7 +1523,7 @@
   "id": "80012168",
   "kind": "technique",
   "jp": "ロボパンチ　　　　　",
-  "en": "",
+  "en": "Robo Punch",
   "ptr": [],
   "code": []
  },
@@ -1531,7 +1531,7 @@
   "id": "80012194",
   "kind": "technique",
   "jp": "　　　サンダー　　　",
-  "en": "",
+  "en": "Thunder",
   "ptr": [
    "80012458"
   ],
@@ -1541,7 +1541,7 @@
   "id": "800121A8",
   "kind": "technique",
   "jp": "　　レンジャー　　　",
-  "en": "",
+  "en": "Ranger",
   "ptr": [],
   "code": []
  },
@@ -1549,7 +1549,7 @@
   "id": "800121BC",
   "kind": "technique",
   "jp": "　　リカバリー　　　",
-  "en": "",
+  "en": "Recovery",
   "ptr": [],
   "code": []
  },
@@ -1557,7 +1557,7 @@
   "id": "8001220C",
   "kind": "technique",
   "jp": "ロボパンチ　　　　　",
-  "en": "",
+  "en": "Robo Punch",
   "ptr": [],
   "code": []
  },
@@ -1565,7 +1565,7 @@
   "id": "80012238",
   "kind": "technique",
   "jp": "　　真空ミサイル　　",
-  "en": "",
+  "en": "Vacuum Missile",
   "ptr": [
    "8001245C"
   ],
@@ -1575,7 +1575,7 @@
   "id": "8001224C",
   "kind": "technique",
   "jp": "　　暴走的大熊猫　　",
-  "en": "",
+  "en": "Panda Frenzy",
   "ptr": [],
   "code": []
  },
@@ -1583,7 +1583,7 @@
   "id": "80012260",
   "kind": "technique",
   "jp": "　　連続的刀撃　　　",
-  "en": "",
+  "en": "Sword Flurry",
   "ptr": [],
   "code": []
  },
@@ -1591,7 +1591,7 @@
   "id": "80012274",
   "kind": "technique",
   "jp": "　　狂乱的白虎　　　",
-  "en": "",
+  "en": "Raging Tiger",
   "ptr": [],
   "code": []
  },
@@ -1599,7 +1599,7 @@
   "id": "800122B0",
   "kind": "technique",
   "jp": "ロボパンチ　　　　　",
-  "en": "",
+  "en": "Robo Punch",
   "ptr": [],
   "code": []
  },
@@ -1607,7 +1607,7 @@
   "id": "800122DC",
   "kind": "technique",
   "jp": "　　　氷の刃　　　　",
-  "en": "",
+  "en": "Ice Blades",
   "ptr": [
    "80012460"
   ],
@@ -1617,7 +1617,7 @@
   "id": "800122F0",
   "kind": "technique",
   "jp": "　　　ヒサメ　　　　",
-  "en": "",
+  "en": "Hisame",
   "ptr": [],
   "code": []
  },
@@ -1625,7 +1625,7 @@
   "id": "80012304",
   "kind": "technique",
   "jp": "　　ミラクル台風　　",
-  "en": "",
+  "en": "Miracle Storm",
   "ptr": [],
   "code": []
  },
@@ -1633,7 +1633,7 @@
   "id": "80012318",
   "kind": "technique",
   "jp": "　　　超加速　　　　",
-  "en": "",
+  "en": "Hyper Speed",
   "ptr": [],
   "code": []
  },
@@ -1641,7 +1641,7 @@
   "id": "8001232C",
   "kind": "technique",
   "jp": "　　　雪の舞　　　　",
-  "en": "",
+  "en": "Snow Dance",
   "ptr": [],
   "code": []
  },
@@ -1649,7 +1649,7 @@
   "id": "80012340",
   "kind": "technique",
   "jp": "　　　復活マッハ　　",
-  "en": "",
+  "en": "Mach Revival",
   "ptr": [],
   "code": []
  },
@@ -1657,7 +1657,7 @@
   "id": "80012354",
   "kind": "technique",
   "jp": "ロボパンチ　　　　　",
-  "en": "",
+  "en": "Robo Punch",
   "ptr": [],
   "code": []
  },
@@ -1665,7 +1665,7 @@
   "id": "80012380",
   "kind": "technique",
   "jp": "　　早撃ち０．５　　",
-  "en": "",
+  "en": "Quick Draw 0.5",
   "ptr": [
    "80012464"
   ],
@@ -1675,7 +1675,7 @@
   "id": "80012394",
   "kind": "technique",
   "jp": "　　マグナム弾　　　",
-  "en": "",
+  "en": "Magnum Round",
   "ptr": [],
   "code": []
  },
@@ -1683,7 +1683,7 @@
   "id": "800123A8",
   "kind": "technique",
   "jp": "　　早撃ち０．３　　",
-  "en": "",
+  "en": "Quick Draw 0.3",
   "ptr": [],
   "code": []
  },
@@ -1691,7 +1691,7 @@
   "id": "800123BC",
   "kind": "technique",
   "jp": "　　　爆裂弾　　　　",
-  "en": "",
+  "en": "Burst Round",
   "ptr": [],
   "code": []
  },
@@ -1699,7 +1699,7 @@
   "id": "800123D0",
   "kind": "technique",
   "jp": "　　早撃ち０．１　　",
-  "en": "",
+  "en": "Quick Draw 0.1",
   "ptr": [],
   "code": []
  },
@@ -1707,7 +1707,7 @@
   "id": "800123E4",
   "kind": "technique",
   "jp": "　　　二丁拳銃　　　",
-  "en": "",
+  "en": "Twin Pistols",
   "ptr": [],
   "code": []
  },
@@ -1715,7 +1715,7 @@
   "id": "800123F8",
   "kind": "technique",
   "jp": "ロボパンチ　　　　　",
-  "en": "",
+  "en": "Robo Punch",
   "ptr": [],
   "code": []
  },
@@ -1733,7 +1733,7 @@
   "id": "80013284",
   "kind": "talk name",
   "jp": "地獄パンツァ",
-  "en": "",
+  "en": "Hell Panzer",
   "ptr": [],
   "code": [
    "80039078:80039080"
@@ -1743,7 +1743,7 @@
   "id": "80013294",
   "kind": "talk name",
   "jp": "幽霊少女",
-  "en": "",
+  "en": "Ghost Girl",
   "ptr": [],
   "code": [
    "80039084:8003908C"
@@ -1753,7 +1753,7 @@
   "id": "800132A0",
   "kind": "talk name",
   "jp": "ブラックマン",
-  "en": "",
+  "en": "Man in Black",
   "ptr": [],
   "code": [
    "80039090:80039098"
@@ -1763,7 +1763,7 @@
   "id": "800132B0",
   "kind": "talk name",
   "jp": "結晶光子脳",
-  "en": "",
+  "en": "Photon Brain",
   "ptr": [],
   "code": [
    "8003909C:800390A4"
@@ -1773,7 +1773,7 @@
   "id": "800132C0",
   "kind": "talk name",
   "jp": "メガネ",
-  "en": "",
+  "en": "Specs",
   "ptr": [],
   "code": [
    "800390A8:800390B0"
@@ -1783,7 +1783,7 @@
   "id": "800132CC",
   "kind": "talk name",
   "jp": "マリアンヌ",
-  "en": "",
+  "en": "Marianne",
   "ptr": [],
   "code": [
    "800390B4:800390BC"
@@ -1793,7 +1793,7 @@
   "id": "800132DC",
   "kind": "talk name",
   "jp": "影山零士",
-  "en": "",
+  "en": "Reiji Kageyama",
   "ptr": [],
   "code": [
    "800390C0:800390C8"
@@ -1803,7 +1803,7 @@
   "id": "80013438",
   "kind": "status page",
   "jp": "ゲートキーパーズ隊　隊長昭和年月日生歳疾風のゲート　　　戦闘ポイント移動ポイント移動タイプ　　歩行装備",
-  "en": "",
+  "en": "Gate Keepers|yo|Battle Points|Move Points|Move Type|Gear",
   "ptr": [],
   "code": [
    "8003E3B0:8003E3B4",
@@ -1814,7 +1814,7 @@
   "id": "800134A4",
   "kind": "turn menu",
   "jp": "作戦目的　　　",
-  "en": "",
+  "en": "Objective",
   "ptr": [
    "800134D4"
   ],
@@ -1824,7 +1824,7 @@
   "id": "800134B4",
   "kind": "turn menu",
   "jp": "メンバー確認　",
-  "en": "",
+  "en": "Members",
   "ptr": [
    "800134D8"
   ],
@@ -1834,7 +1834,7 @@
   "id": "800134C4",
   "kind": "turn menu",
   "jp": "フェイズ終了　",
-  "en": "",
+  "en": "End Phase",
   "ptr": [
    "800134DC"
   ],
@@ -1844,7 +1844,7 @@
   "id": "800134E0",
   "kind": "end of phase",
   "jp": "フェイズを終了します",
-  "en": "",
+  "en": "End this phase.",
   "ptr": [
    "80013528"
   ],
@@ -1854,7 +1854,7 @@
   "id": "800134F8",
   "kind": "end of phase",
   "jp": "よろしいですか？　　",
-  "en": "",
+  "en": "Are you sure?",
   "ptr": [
    "8001352C"
   ],
@@ -1864,7 +1864,7 @@
   "id": "80013510",
   "kind": "end of phase",
   "jp": "　　はい　　いいえ　",
-  "en": "",
+  "en": "        Yes          No",
   "ptr": [
    "80013530"
   ],
@@ -1874,7 +1874,7 @@
   "id": "80013534",
   "kind": "command",
   "jp": "ロボ召喚　　",
-  "en": "",
+  "en": "Call Robo",
   "ptr": [],
   "code": [
    "8003FF34:8003FF3C"
@@ -1884,7 +1884,7 @@
   "id": "80013544",
   "kind": "command",
   "jp": "ロボ帰還　　",
-  "en": "",
+  "en": "Dismiss Robo",
   "ptr": [],
   "code": [
    "8003FF68:8003FF70"
@@ -1894,7 +1894,7 @@
   "id": "80013554",
   "kind": "command",
   "jp": "オープン　　",
-  "en": "",
+  "en": "Open",
   "ptr": [],
   "code": [
    "8003FFC0:8003FFC8"
@@ -1904,7 +1904,7 @@
   "id": "80013564",
   "kind": "command",
   "jp": "ステータス",
-  "en": "",
+  "en": "Status",
   "ptr": [],
   "code": [
    "8003F4E0:8003F4E8"
@@ -1914,7 +1914,7 @@
   "id": "80013574",
   "kind": "command",
   "jp": "救急箱　白",
-  "en": "",
+  "en": "White Aid Kit",
   "ptr": [],
   "code": [
    "8003F55C:8003F564"
@@ -1924,7 +1924,7 @@
   "id": "80013584",
   "kind": "command",
   "jp": "救急箱　黄",
-  "en": "",
+  "en": "Yellow Aid Kit",
   "ptr": [],
   "code": [
    "8003F588:8003F590"
@@ -1934,7 +1934,7 @@
   "id": "80013594",
   "kind": "command",
   "jp": "通常攻撃",
-  "en": "",
+  "en": "Attack",
   "ptr": [],
   "code": [
    "8003F7C4:8003F7CC"
@@ -1944,7 +1944,7 @@
   "id": "800135A0",
   "kind": "command",
   "jp": "ゲート技",
-  "en": "",
+  "en": "Gate Skill",
   "ptr": [],
   "code": [
    "8003F830:8003F838"
@@ -1954,7 +1954,7 @@
   "id": "800135AC",
   "kind": "command",
   "jp": "ジャンプ",
-  "en": "",
+  "en": "Jump",
   "ptr": [],
   "code": [
    "8003F89C:8003F8A4"
@@ -2114,7 +2114,7 @@
   "id": "80013A88",
   "kind": "battle banner",
   "jp": "　　　作戦開始",
-  "en": "",
+  "en": "       Mission Start",
   "ptr": [],
   "code": [
    "800448D0:800448D4"
@@ -2124,7 +2124,7 @@
   "id": "80013A9C",
   "kind": "battle banner",
   "jp": "インベーダーの攻撃",
-  "en": "",
+  "en": "Invader Attack",
   "ptr": [],
   "code": [
    "800448DC:800448E0"
@@ -2134,7 +2134,7 @@
   "id": "80013C34",
   "kind": "sortie prompt",
   "jp": "出撃させる２名を方向キーの左右で選んで下さい。　",
-  "en": "",
+  "en": "Choose two|members to sortie|with left and right.",
   "ptr": [],
   "code": [
    "80047250:80047254"
@@ -2144,7 +2144,7 @@
   "id": "80013C68",
   "kind": "sortie prompt",
   "jp": "○ボタンで出撃　×ボタンで　　　選びなおしです　",
-  "en": "",
+  "en": "○: Sortie|×: Choose again|",
   "ptr": [],
   "code": [
    "8004725C:80047260"
@@ -2154,7 +2154,7 @@
   "id": "80014A4C",
   "kind": "story prompt",
   "jp": "（さて、どうしようかな？）",
-  "en": "",
+  "en": "(Now then, what should I do?)",
   "ptr": [
    "800C47D8"
   ],
@@ -2174,7 +2174,7 @@
   "id": "80014A74",
   "kind": "place",
   "jp": "万博会場　　",
-  "en": "",
+  "en": "Expo Site",
   "ptr": [
    "800C4898"
   ],
@@ -2184,7 +2184,7 @@
   "id": "80014A84",
   "kind": "place",
   "jp": "ＹＳ－１１　",
-  "en": "",
+  "en": "YS-11",
   "ptr": [
    "800C4894"
   ],
@@ -2194,7 +2194,7 @@
   "id": "80014A94",
   "kind": "place",
   "jp": "港　　　　　",
-  "en": "",
+  "en": "Harbor",
   "ptr": [
    "800C4890"
   ],
@@ -2204,7 +2204,7 @@
   "id": "80014AA4",
   "kind": "place",
   "jp": "霞ヶ関ビル　",
-  "en": "",
+  "en": "Kasumigaseki",
   "ptr": [
    "800C488C"
   ],
@@ -2214,7 +2214,7 @@
   "id": "80014AB4",
   "kind": "place",
   "jp": "廃墟　　　　",
-  "en": "",
+  "en": "Ruins",
   "ptr": [
    "800C4880",
    "800C4884"
@@ -2225,7 +2225,7 @@
   "id": "80014AC4",
   "kind": "place",
   "jp": "塔内部　　　",
-  "en": "",
+  "en": "In the Tower",
   "ptr": [
    "800C4878"
   ],
@@ -2235,7 +2235,7 @@
   "id": "80014AD4",
   "kind": "place",
   "jp": "ビル街　　　",
-  "en": "",
+  "en": "Office District",
   "ptr": [
    "800C4874"
   ],
@@ -2245,7 +2245,7 @@
   "id": "80014AE4",
   "kind": "place",
   "jp": "市街　　　　",
-  "en": "",
+  "en": "City Streets",
   "ptr": [
    "800C4870"
   ],
@@ -2255,7 +2255,7 @@
   "id": "80014AF4",
   "kind": "place",
   "jp": "丸の内　　　",
-  "en": "",
+  "en": "Marunouchi",
   "ptr": [
    "800C486C"
   ],
@@ -2265,7 +2265,7 @@
   "id": "80014B04",
   "kind": "place",
   "jp": "野球場　　　",
-  "en": "",
+  "en": "Ballpark",
   "ptr": [
    "800C4868"
   ],
@@ -2275,7 +2275,7 @@
   "id": "80014B14",
   "kind": "place",
   "jp": "明神礁　　　",
-  "en": "",
+  "en": "Myojin Reef",
   "ptr": [
    "800C4864"
   ],
@@ -2285,7 +2285,7 @@
   "id": "80014B24",
   "kind": "place",
   "jp": "国立競技場　",
-  "en": "",
+  "en": "Main Stadium",
   "ptr": [
    "800C4860"
   ],
@@ -2295,7 +2295,7 @@
   "id": "80014B34",
   "kind": "place",
   "jp": "サーキット　",
-  "en": "",
+  "en": "Circuit",
   "ptr": [
    "800C485C"
   ],
@@ -2305,7 +2305,7 @@
   "id": "80014B44",
   "kind": "place",
   "jp": "ニュータウン",
-  "en": "",
+  "en": "New Town",
   "ptr": [
    "800C4854"
   ],
@@ -2315,7 +2315,7 @@
   "id": "80014B54",
   "kind": "place",
   "jp": "南の島　　　",
-  "en": "",
+  "en": "Southern Isle",
   "ptr": [
    "800C4850"
   ],
@@ -2325,7 +2325,7 @@
   "id": "80014B64",
   "kind": "place",
   "jp": "空母　　　　",
-  "en": "",
+  "en": "Carrier",
   "ptr": [
    "800C484C"
   ],
@@ -2335,7 +2335,7 @@
   "id": "80014B74",
   "kind": "place",
   "jp": "大雪山　　　",
-  "en": "",
+  "en": "Daisetsuzan",
   "ptr": [
    "800C4848"
   ],
@@ -2345,7 +2345,7 @@
   "id": "80014B84",
   "kind": "place",
   "jp": "地上　　　　",
-  "en": "",
+  "en": "Ground Level",
   "ptr": [
    "800C4844"
   ],
@@ -2355,7 +2355,7 @@
   "id": "80014B94",
   "kind": "place",
   "jp": "羽田空港　　",
-  "en": "",
+  "en": "Haneda Airport",
   "ptr": [
    "800C4840"
   ],
@@ -2365,7 +2365,7 @@
   "id": "80014BA4",
   "kind": "place",
   "jp": "東京タワー前",
-  "en": "",
+  "en": "Tokyo Tower",
   "ptr": [
    "800C483C"
   ],
@@ -2375,7 +2375,7 @@
   "id": "80014BC4",
   "kind": "place",
   "jp": "府中基地　　",
-  "en": "",
+  "en": "Fuchu Air Base",
   "ptr": [
    "800C4834"
   ],
@@ -2385,7 +2385,7 @@
   "id": "80014BD4",
   "kind": "place",
   "jp": "駅前商店街　",
-  "en": "",
+  "en": "Station Shops",
   "ptr": [
    "800C4830"
   ],
@@ -2395,7 +2395,7 @@
   "id": "80014BE4",
   "kind": "place",
   "jp": "車内　　　　",
-  "en": "",
+  "en": "Inside the Car",
   "ptr": [
    "800C482C"
   ],
@@ -2405,7 +2405,7 @@
   "id": "80014BF4",
   "kind": "place",
   "jp": "空き地　　　",
-  "en": "",
+  "en": "Vacant Lot",
   "ptr": [
    "800C4828"
   ],
@@ -2415,7 +2415,7 @@
   "id": "80014C04",
   "kind": "place",
   "jp": "廊下　　　　",
-  "en": "",
+  "en": "Hallway",
   "ptr": [
    "800C4824",
    "800C487C",
@@ -2427,7 +2427,7 @@
   "id": "80014C14",
   "kind": "place",
   "jp": "？？？　　　",
-  "en": "",
+  "en": "???",
   "ptr": [
    "800C4820"
   ],
@@ -2437,7 +2437,7 @@
   "id": "80014C24",
   "kind": "place",
   "jp": "グラウンド　",
-  "en": "",
+  "en": "Schoolyard",
   "ptr": [
    "800C481C"
   ],
@@ -2447,7 +2447,7 @@
   "id": "80014C34",
   "kind": "place",
   "jp": "音楽室　　　",
-  "en": "",
+  "en": "Music Room",
   "ptr": [
    "800C4818"
   ],
@@ -2457,7 +2457,7 @@
   "id": "80014C44",
   "kind": "place",
   "jp": "屋上　　　　",
-  "en": "",
+  "en": "Rooftop",
   "ptr": [
    "800C4814"
   ],
@@ -2467,7 +2467,7 @@
   "id": "80014C54",
   "kind": "place",
   "jp": "校舎裏　　　",
-  "en": "",
+  "en": "Behind School",
   "ptr": [
    "800C4810"
   ],
@@ -2477,7 +2477,7 @@
   "id": "80014C64",
   "kind": "place",
   "jp": "司令室　　　",
-  "en": "",
+  "en": "Command Post",
   "ptr": [
    "800C480C"
   ],
@@ -2487,7 +2487,7 @@
   "id": "80014C74",
   "kind": "place",
   "jp": "保健室　　　",
-  "en": "",
+  "en": "Infirmary",
   "ptr": [
    "800C4808"
   ],
@@ -2497,7 +2497,7 @@
   "id": "80014C84",
   "kind": "place",
   "jp": "プール　　　",
-  "en": "",
+  "en": "Pool",
   "ptr": [
    "800C4804"
   ],
@@ -2507,7 +2507,7 @@
   "id": "80014C94",
   "kind": "place",
   "jp": "職員室　　　",
-  "en": "",
+  "en": "Staff Room",
   "ptr": [
    "800C4800"
   ],
@@ -2517,7 +2517,7 @@
   "id": "80014CA4",
   "kind": "place",
   "jp": "体育館　　　",
-  "en": "",
+  "en": "Gymnasium",
   "ptr": [
    "800C47FC"
   ],
@@ -2527,7 +2527,7 @@
   "id": "80014CB4",
   "kind": "place",
   "jp": "図書室　　　",
-  "en": "",
+  "en": "Library",
   "ptr": [
    "800C47F8"
   ],
@@ -2537,7 +2537,7 @@
   "id": "80014CC4",
   "kind": "place",
   "jp": "特別コース　",
-  "en": "",
+  "en": "Special Course",
   "ptr": [
    "800C47F4"
   ],
@@ -2547,7 +2547,7 @@
   "id": "80014CD4",
   "kind": "place",
   "jp": "３年生教室　",
-  "en": "",
+  "en": "3rd-Year Class",
   "ptr": [
    "800C47F0"
   ],
@@ -2557,7 +2557,7 @@
   "id": "80014CE4",
   "kind": "place",
   "jp": "２年生教室　",
-  "en": "",
+  "en": "2nd-Year Class",
   "ptr": [
    "800C47EC"
   ],
@@ -2567,7 +2567,7 @@
   "id": "80014CF4",
   "kind": "place",
   "jp": "１年生教室　",
-  "en": "",
+  "en": "1st-Year Class",
   "ptr": [
    "800C47E8"
   ],
@@ -2577,7 +2577,7 @@
   "id": "80014D04",
   "kind": "speaker",
   "jp": "ヒサメ",
-  "en": "",
+  "en": "Hisame",
   "ptr": [
    "800C49F4"
   ],
@@ -2587,7 +2587,7 @@
   "id": "80014D10",
   "kind": "speaker",
   "jp": "クラスメイト",
-  "en": "",
+  "en": "Classmate",
   "ptr": [
    "800C49E4",
    "800C49E8",
@@ -2600,7 +2600,7 @@
   "id": "80014D20",
   "kind": "speaker",
   "jp": "謎の少女",
-  "en": "",
+  "en": "Strange Girl",
   "ptr": [
    "800C49DC",
    "800C49E0"
@@ -2611,7 +2611,7 @@
   "id": "80014D2C",
   "kind": "speaker",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "ptr": [
    "800C4980",
    "800C49F8"
@@ -2622,7 +2622,7 @@
   "id": "80014D38",
   "kind": "speaker",
   "jp": "マリアンヌ",
-  "en": "",
+  "en": "Marianne",
   "ptr": [
    "800C497C"
   ],
@@ -2632,7 +2632,7 @@
   "id": "80014D48",
   "kind": "speaker",
   "jp": "メガネ",
-  "en": "",
+  "en": "Specs",
   "ptr": [
    "800C4974"
   ],
@@ -2642,7 +2642,7 @@
   "id": "80014D54",
   "kind": "speaker",
   "jp": "幽霊少女",
-  "en": "",
+  "en": "Ghost Girl",
   "ptr": [
    "800C48E0"
   ],
@@ -2652,7 +2652,7 @@
   "id": "80014D60",
   "kind": "speaker",
   "jp": "機械将軍",
-  "en": "",
+  "en": "Kaiser Kikai",
   "ptr": [
    "800C48D8"
   ],
@@ -2662,7 +2662,7 @@
   "id": "80014D6C",
   "kind": "speaker",
   "jp": "悪魔伯爵",
-  "en": "",
+  "en": "Count Akuma",
   "ptr": [
    "800C48D0"
   ],
@@ -2672,7 +2672,7 @@
   "id": "80014D78",
   "kind": "speaker",
   "jp": "影山零士",
-  "en": "",
+  "en": "Reiji Kageyama",
   "ptr": [
    "800C48CC"
   ],
@@ -2682,7 +2682,7 @@
   "id": "80014D84",
   "kind": "speaker",
   "jp": "フランシーヌ",
-  "en": "",
+  "en": "Francine",
   "ptr": [
    "800C48BC"
   ],
@@ -2692,7 +2692,7 @@
   "id": "80014D94",
   "kind": "speaker",
   "jp": "北条雪乃",
-  "en": "",
+  "en": "Yukino Hojo",
   "ptr": [
    "800C48B8"
   ],
@@ -2702,7 +2702,7 @@
   "id": "80014DA0",
   "kind": "speaker",
   "jp": "フェイ",
-  "en": "",
+  "en": "Fei",
   "ptr": [
    "800C48B4"
   ],
@@ -2712,7 +2712,7 @@
   "id": "80014DAC",
   "kind": "speaker",
   "jp": "ジュン",
-  "en": "",
+  "en": "June",
   "ptr": [
    "800C48B0"
   ],
@@ -2722,7 +2722,7 @@
   "id": "80014DB8",
   "kind": "speaker",
   "jp": "朝霧麗子",
-  "en": "",
+  "en": "Reiko Asagiri",
   "ptr": [
    "800C48AC"
   ],
@@ -2732,7 +2732,7 @@
   "id": "80014DC4",
   "kind": "speaker",
   "jp": "防人操",
-  "en": "",
+  "en": "Misao Sakimori",
   "ptr": [
    "800C48A8"
   ],
@@ -2742,7 +2742,7 @@
   "id": "80014DD0",
   "kind": "speaker",
   "jp": "近衛かおる",
-  "en": "",
+  "en": "Kaoru Konoe",
   "ptr": [
    "800C48A4"
   ],
@@ -2752,7 +2752,7 @@
   "id": "80014DE0",
   "kind": "speaker",
   "jp": "生沢ルリ子",
-  "en": "",
+  "en": "Ruriko Ikusawa",
   "ptr": [
    "800C48A0"
   ],
@@ -2762,7 +2762,7 @@
   "id": "80014DF0",
   "kind": "speaker",
   "jp": "浮矢瞬　　　",
-  "en": "",
+  "en": "Shun Ukiya",
   "ptr": [
    "800C489C"
   ],
@@ -2792,7 +2792,7 @@
   "id": "80015B24",
   "kind": "name entry prompt",
   "jp": "この名前で　　",
-  "en": "",
+  "en": "Use this name?",
   "ptr": [],
   "code": [
    "8006E2EC:8006E300"
@@ -2802,7 +2802,7 @@
   "id": "80015B38",
   "kind": "name entry prompt",
   "jp": "　　よろしいですか？",
-  "en": "",
+  "en": "Is that all right?",
   "ptr": [],
   "code": [
    "8006E32C:8006E330"
@@ -2812,7 +2812,7 @@
   "id": "80015B50",
   "kind": "name entry prompt",
   "jp": "隊員名登録を　　　",
-  "en": "",
+  "en": "Cancel the",
   "ptr": [],
   "code": [
    "8006E370:8006E374"
@@ -2822,7 +2822,7 @@
   "id": "80015B68",
   "kind": "name entry prompt",
   "jp": "　　　中止しますか？",
-  "en": "",
+  "en": "name entry?",
   "ptr": [],
   "code": [
    "8006E3A8:8006E3AC"
@@ -2832,7 +2832,7 @@
   "id": "80015B80",
   "kind": "name entry prompt",
   "jp": "姓の欄が未登録です",
-  "en": "",
+  "en": "No family name set.",
   "ptr": [],
   "code": [
    "8006E3EC:8006E3F0"
@@ -2842,7 +2842,7 @@
   "id": "80015B98",
   "kind": "name entry prompt",
   "jp": "名の欄が未登録です",
-  "en": "",
+  "en": "No given name set.",
   "ptr": [],
   "code": [
    "8006E424:8006E428"
@@ -2852,7 +2852,7 @@
   "id": "80015BB0",
   "kind": "name entry prompt",
   "jp": "登録を行って下さい",
-  "en": "",
+  "en": "Please enter one.",
   "ptr": [],
   "code": [
    "8006E45C:8006E460"
@@ -3013,7 +3013,7 @@
   "id": "80016768",
   "kind": "option",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "ptr": [],
   "code": [
    "8008EB4C:8008EB54"
@@ -3023,7 +3023,7 @@
   "id": "80016790",
   "kind": "option",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "ptr": [],
   "code": [
    "8009092C:80090934"
@@ -3033,7 +3033,7 @@
   "id": "800167E8",
   "kind": "option",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "ptr": [],
   "code": [
    "80093AEC:80093AF4",
@@ -3044,7 +3044,7 @@
   "id": "80016878",
   "kind": "option",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "ptr": [],
   "code": [
    "80097CDC:80097CE4",
@@ -3055,7 +3055,7 @@
   "id": "800CD4C8",
   "kind": "unit name",
   "jp": "司令",
-  "en": "",
+  "en": "Commander",
   "ptr": [
    "800C1760"
   ],
@@ -3065,7 +3065,7 @@
   "id": "800CD4D0",
   "kind": "unit name",
   "jp": "秘書",
-  "en": "",
+  "en": "Secretary",
   "ptr": [
    "800C175C"
   ],
@@ -3075,7 +3075,7 @@
   "id": "800CD4D8",
   "kind": "gate",
   "jp": "爆熱",
-  "en": "",
+  "en": "Gate of Heat and Explosion",
   "ptr": [
    "800C17A8"
   ],
@@ -3085,7 +3085,7 @@
   "id": "800CD4E0",
   "kind": "gate",
   "jp": "氷雪",
-  "en": "",
+  "en": "Gate of Ice and Snow",
   "ptr": [
    "800C17A4"
   ],
@@ -3095,7 +3095,7 @@
   "id": "800CD4E8",
   "kind": "gate",
   "jp": "百獣",
-  "en": "",
+  "en": "Gate of a Hundred Animals",
   "ptr": [
    "800C17A0"
   ],
@@ -3105,7 +3105,7 @@
   "id": "800CD4F0",
   "kind": "gate",
   "jp": "電光",
-  "en": "",
+  "en": "Gate of Lightning",
   "ptr": [
    "800C179C"
   ],
@@ -3115,7 +3115,7 @@
   "id": "800CD4F8",
   "kind": "gate",
   "jp": "幻惑",
-  "en": "",
+  "en": "Gate of Illusion",
   "ptr": [
    "800C1798"
   ],
@@ -3125,7 +3125,7 @@
   "id": "800CD500",
   "kind": "gate",
   "jp": "鉄壁",
-  "en": "",
+  "en": "Gate of Walls",
   "ptr": [
    "800C1794"
   ],
@@ -3135,7 +3135,7 @@
   "id": "800CD508",
   "kind": "gate",
   "jp": "迫撃",
-  "en": "",
+  "en": "Gate of Close Combat",
   "ptr": [
    "800C1790"
   ],
@@ -3145,7 +3145,7 @@
   "id": "800CD510",
   "kind": "gate",
   "jp": "生命",
-  "en": "",
+  "en": "Gate of Life",
   "ptr": [
    "800C178C"
   ],
@@ -3155,7 +3155,7 @@
   "id": "800CD518",
   "kind": "gate",
   "jp": "疾風",
-  "en": "",
+  "en": "Gate of Gales",
   "ptr": [
    "800C1788"
   ],
@@ -3165,7 +3165,7 @@
   "id": "800CD520",
   "kind": "weapon",
   "jp": "なし",
-  "en": "",
+  "en": "None",
   "ptr": [
    "800C1960"
   ],
@@ -3175,7 +3175,7 @@
   "id": "800CD528",
   "kind": "weapon",
   "jp": "体力",
-  "en": "",
+  "en": "Strength",
   "ptr": [
    "800C194C"
   ],
@@ -3185,7 +3185,7 @@
   "id": "800CD574",
   "kind": "status page",
   "jp": "長",
-  "en": "",
+  "en": "Captain",
   "ptr": [],
   "code": [
    "800362A0:800362A4"
@@ -3195,7 +3195,7 @@
   "id": "800CD578",
   "kind": "status page",
   "jp": "員",
-  "en": "",
+  "en": "Member",
   "ptr": [],
   "code": [
    "800362A8:800362AC"
@@ -3205,7 +3205,7 @@
   "id": "800CD57C",
   "kind": "status page",
   "jp": "歩行",
-  "en": "",
+  "en": "Walk",
   "ptr": [],
   "code": [
    "800362B0:800362B4"
@@ -3215,7 +3215,7 @@
   "id": "800CD584",
   "kind": "status page",
   "jp": "浮遊",
-  "en": "",
+  "en": "Float",
   "ptr": [],
   "code": [
    "800362D0:800362E8"
@@ -3225,7 +3225,7 @@
   "id": "800CD58C",
   "kind": "command",
   "jp": "移動",
-  "en": "",
+  "en": "Move",
   "ptr": [],
   "code": [
    "8003F330:8003F338"
@@ -3235,7 +3235,7 @@
   "id": "800CD594",
   "kind": "command",
   "jp": "行動",
-  "en": "",
+  "en": "Action",
   "ptr": [],
   "code": [
    "8003F39C:8003F3A4"
@@ -3245,7 +3245,7 @@
   "id": "800CD59C",
   "kind": "command",
   "jp": "通信",
-  "en": "",
+  "en": "Radio",
   "ptr": [],
   "code": [
    "8003F408:8003F410"
@@ -3255,7 +3255,7 @@
   "id": "800CD5A4",
   "kind": "command",
   "jp": "待機",
-  "en": "",
+  "en": "Wait",
   "ptr": [],
   "code": [
    "8003F474:8003F47C"
@@ -3265,7 +3265,7 @@
   "id": "800CD8AC",
   "kind": "story prompt",
   "jp": "移動",
-  "en": "",
+  "en": "Go",
   "ptr": [
    "800C47E4"
   ],
@@ -3275,7 +3275,7 @@
   "id": "800CD8B4",
   "kind": "story prompt",
   "jp": "会話",
-  "en": "",
+  "en": "Talk",
   "ptr": [
    "800C47E0"
   ],
@@ -3285,7 +3285,7 @@
   "id": "800CD8C0",
   "kind": "speaker",
   "jp": "司令",
-  "en": "",
+  "en": "Commander",
   "ptr": [
    "800C48C4"
   ],
@@ -3295,7 +3295,7 @@
   "id": "800CD8C8",
   "kind": "speaker",
   "jp": "秘書",
-  "en": "",
+  "en": "Secretary",
   "ptr": [
    "800C48C0"
   ],

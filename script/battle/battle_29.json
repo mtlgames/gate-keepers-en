@@ -3,25 +3,25 @@
   "id": "21D1000",
   "kind": "attack",
   "jp": "通常攻撃",
-  "en": ""
+  "en": "Attack"
  },
  {
   "id": "21D1001",
   "kind": "attack",
   "jp": "　　　死の影　　　　",
-  "en": ""
+  "en": "Shadow of Death"
  },
  {
   "id": "21D1002",
   "kind": "attack",
   "jp": "　　異次元移動　　　",
-  "en": ""
+  "en": "Dimension Shift"
  },
  {
   "id": "21D2000",
   "kind": "unit",
   "jp": "影山零士",
-  "en": ""
+  "en": "Reiji Kageyama"
  },
  {
   "id": "21D0000",

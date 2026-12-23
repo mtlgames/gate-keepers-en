@@ -5,6 +5,7 @@ edits(marker=False) -> (program, {(group, index): payload}, problems)
     A text without English stays Japanese, except that kanji not needed for names have no glyph any more.
 In script/ a `|` in the English separates the fields of a text that is cut into fixed cells (FIELDS).
 """
+import functools
 import json
 import re
 import struct
@@ -49,6 +50,7 @@ ROOM = {
     "technique help": Room(10, 4), "command help": Room(10, 4),
 }
 ALWAYS_MOVED = {"gate"}  # asm/text.asm uses the old place of one
+PROSE = {"technique help", "command help"}  # lines are broken here, as in the boxes of story and battle
 FILLER = "The quick brown fox jumps over the lazy dog. Pack my box with five dozen liquor jugs. "
 NARRATION = "11C0AC3"  # an ending's text on the whole screen, 13 lines. In a box the game drops line 4 (1102CA8 has one)
 TORTURE = "1040022"  # the message of the marker build that shows the whole font: scene story_05 opens with it
@@ -56,6 +58,37 @@ STORY, CHOICE = ({name: pair for pair, name in t.items()} for t in (gk.STORY, gk
 STORY["given"], STORY["family"] = b"\xb2\xb2", b"\xb3\xb3"  # the given name stands first now (asm/text.asm)
 PLAIN = {name: pair for pair, name in gk.PLAIN.items()}
 GRID = ["ABCDE", "KLMNO", "UVWXY", "12345", "-'.! ", "FGHIJ", "PQRST", "Z    ", "67890", "     "]  # left half, right half
+
+
+@functools.cache
+def _exe():
+    return arc.load()[0]
+
+
+def problem(e, text):
+    """Why the build would refuse this English for this entry, or None (tools/batches.py check asks)."""
+    try:
+        kind = e["kind"]
+        if kind == TITLE:
+            put_title(bytearray(_exe()), e, text, Moved())
+        elif kind == "choice":
+            for x in text.split("[opt]"):
+                entext.line(x, STORY, BOXES[kind].pairs)
+        elif kind in BOXES:
+            box = BOXES[kind]
+            if box.fixed:
+                entext.field(text, box.pairs, kind == "attack", entext.Long())
+            else:
+                lines(text, STORY if kind == "message" else PLAIN, box._replace(lines=14) if e["id"] == NARRATION else box)
+        elif len(e["id"]) == 9:  # option mode
+            entext.field(text, len(gk.encode(e["jp"])) // 2, long_texts=entext.Long())
+        elif e["id"] in (SURNAME, GIVEN_NAME):
+            single(text, 5)
+        elif e["id"] not in ENGINE_TEXT:
+            put_program_text(bytearray(_exe()), e, text, entext.Long(), Moved())
+    except ValueError as x:
+        return str(x).split(": " + repr(text))[0]
+    return None
 
 
 def script():
@@ -111,17 +144,22 @@ def marker(e):
     return "[nl]".join(out)
 
 
+def wrapped(text, cells):
+    """The lines a box of `cells` cells shows: script/ holds sentences, [nl] only where a line must end."""
+    return [y for x in text.split("[nl]") for y in entext.wrap(x, cells)]
+
+
 def lines(text, table, box):
     """A text of free length: its lines joined with the game's own break."""
-    parts = text.split("[nl]")
+    parts = wrapped(text, box.pairs)
     if len(parts) > box.lines:
         raise ValueError(f"{len(parts)} lines, the box shows {box.lines} and drops the rest: {text!r}")
-    raw = [entext.line(x, table, box.pairs) for x in parts]
-    out = table["nl"].join(raw)
     names = len(re.findall(r"\[(?:family|given)\]", text)) * (entext.NAME_BYTES - 2)
-    if len(out) + names > box.most:
-        raise ValueError(f"{len(out) + names} bytes with the names, the game keeps {box.most}: {text!r}")
-    return out
+    for tight in (False, True):
+        out = table["nl"].join(entext.line(x, table, box.pairs, tight) for x in parts)
+        if len(out) + names <= box.most:
+            return out
+    raise ValueError(f"{len(out) + names} bytes with the names, the game keeps {box.most}: {text!r}")
 
 
 def story(d, table, rows, texts):
@@ -212,9 +250,11 @@ def grown_text(e, text, long_texts):
     r = room(e)
     if r.fixed:
         return entext.field(text, r.cells, long_texts=long_texts)
-    parts = text.split("[nl]")
+    parts = wrapped(text, r.cells) if e["kind"] in PROSE else text.split("[nl]")
     if len(parts) > r.lines:
         raise ValueError(f"{e['id']}: {len(parts)} lines, the window has {r.lines}")
+    if len(parts) == 1 and entext.width(text) <= r.cells * entext.CELL and not entext.fits(text, r.cells):
+        return entext.field(text, r.cells, long_texts=long_texts)  # narrow letters: more of them than bytes
     return PLAIN["nl"].join(entext.line(x, PLAIN, r.cells) for x in parts)
 
 
@@ -260,8 +300,15 @@ def put_program_text(program, e, text, long_texts, moved):
     grow = room(e)
     if e["kind"] == "technique" and entext.width(text) > cells(e) * entext.CELL:
         raise ValueError(f"{e['id']}: {entext.width(text)} pixels, the status page has {cells(e) * entext.CELL}: {text!r}")
+    if e["kind"] in PROSE:
+        grown_text(e, text, long_texts)  # refuses too many lines
+        raw = PLAIN["nl"].join(entext.line(x, PLAIN, grow.cells, True) for x in wrapped(text, grow.cells)) + b"||"
+        if len(raw) <= old + 2:
+            at = arc.off(int(e["id"], 16))
+            program[at:at + len(raw)] = raw
+            return
     try:
-        if e["kind"] in ALWAYS_MOVED or grow and grow.fixed:
+        if e["kind"] in ALWAYS_MOVED or e["kind"] in PROSE or grow and grow.fixed:
             raise ValueError("another size than the Japanese")
         raw = program_text(e, text, long_texts)
     except ValueError:
@@ -321,9 +368,13 @@ def english(rows, make):
 
 
 def messages(marker_build):
-    """{scene: {id: English}} of what is shown in the message boxes of story and battle; objectives have a window."""
-    return {Path(p).stem: english([e for e in rows if not BOXES[e["kind"]].fixed and e["kind"] != "objective"],
-                                  marker if marker_build else None)
+    """{scene: {id: English, broken into lines}} of the message boxes of story and battle; objectives have a window."""
+    def shown(e):
+        text = marker(e) if marker_build else e["en"]
+        return text if e["kind"] == "choice" else "[nl]".join(wrapped(text, BOXES[e["kind"]].pairs))
+
+    return {Path(p).stem: {e["id"]: shown(e) for e in rows if not BOXES[e["kind"]].fixed and e["kind"] != "objective"
+                           and (marker_build or e.get("en"))}
             for p, rows in script().items() if p.startswith(("story/", "battle/"))}
 
 

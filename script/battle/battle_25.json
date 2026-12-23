@@ -3,247 +3,247 @@
   "id": "2191000",
   "kind": "attack",
   "jp": "　　ケースガン　　　",
-  "en": ""
+  "en": "Case Gun"
  },
  {
   "id": "2191001",
   "kind": "attack",
   "jp": "　ケースバルカン　　",
-  "en": ""
+  "en": "Case Vulcan"
  },
  {
   "id": "2191002",
   "kind": "attack",
   "jp": "　　ケースファイア　",
-  "en": ""
+  "en": "Case Fire"
  },
  {
   "id": "2191003",
   "kind": "attack",
   "jp": "　　　　剣　　　　　",
-  "en": ""
+  "en": "Sword"
  },
  {
   "id": "2191004",
   "kind": "attack",
   "jp": "　レーザービーム剣　",
-  "en": ""
+  "en": "Laser Beam Sword"
  },
  {
   "id": "2191005",
   "kind": "attack",
   "jp": "　　　　殴る　　　　",
-  "en": ""
+  "en": "Punch"
  },
  {
   "id": "2191006",
   "kind": "attack",
   "jp": "　　目から怪光線　　　",
-  "en": ""
+  "en": "Weird Eye Beam"
  },
  {
   "id": "2191007",
   "kind": "attack",
   "jp": "　　殺人パンチ　　　",
-  "en": ""
+  "en": "Killer Punch"
  },
  {
   "id": "2191008",
   "kind": "attack",
   "jp": "　　ラッシュパンチ　",
-  "en": ""
+  "en": "Punch Rush"
  },
  {
   "id": "2191009",
   "kind": "attack",
   "jp": "　　　はばたく　　　",
-  "en": ""
+  "en": "Wing Flap"
  },
  {
   "id": "219100A",
   "kind": "attack",
   "jp": "　　ショック光線　　",
-  "en": ""
+  "en": "Shock Ray"
  },
  {
   "id": "219100B",
   "kind": "attack",
   "jp": "　　デビル光線　　　",
-  "en": ""
+  "en": "Devil Ray"
  },
  {
   "id": "219100C",
   "kind": "attack",
   "jp": "　　サタン光線　　　",
-  "en": ""
+  "en": "Satan Ray"
  },
  {
   "id": "219100D",
   "kind": "attack",
   "jp": "サタンのするどいツメ",
-  "en": ""
+  "en": "Satan's Sharp Claw"
  },
  {
   "id": "219100E",
   "kind": "attack",
   "jp": "　　宇宙ビールス　　",
-  "en": ""
+  "en": "Space Virus"
  },
  {
   "id": "219100F",
   "kind": "attack",
   "jp": "　　サタンガス　　　",
-  "en": ""
+  "en": "Satan Gas"
  },
  {
   "id": "2191010",
   "kind": "attack",
   "jp": "　デビルファイヤー　",
-  "en": ""
+  "en": "Devil Fire"
  },
  {
   "id": "2191011",
   "kind": "attack",
   "jp": "　　　突撃銃　　　　",
-  "en": ""
+  "en": "Assault Rifle"
  },
  {
   "id": "2191012",
   "kind": "attack",
   "jp": "　　　空爆支援　　　",
-  "en": ""
+  "en": "Air Strike"
  },
  {
   "id": "2191013",
   "kind": "attack",
   "jp": "　　ガス弾投下　　　",
-  "en": ""
+  "en": "Gas Bomb Drop"
  },
  {
   "id": "2191014",
   "kind": "attack",
   "jp": "　８．８センチ砲　　",
-  "en": ""
+  "en": "8.8 cm Cannon"
  },
  {
   "id": "2192000",
   "kind": "unit",
   "jp": "パンチマシン",
-  "en": ""
+  "en": "Punch Machine"
  },
  {
   "id": "2192001",
   "kind": "unit",
   "jp": "パンチマシン",
-  "en": ""
+  "en": "Punch Machine"
  },
  {
   "id": "2192002",
   "kind": "unit",
   "jp": "パンチマシン",
-  "en": ""
+  "en": "Punch Machine"
  },
  {
   "id": "2192003",
   "kind": "unit",
   "jp": "神風バード",
-  "en": ""
+  "en": "Kamikaze Bird"
  },
  {
   "id": "2192004",
   "kind": "unit",
   "jp": "神風バード",
-  "en": ""
+  "en": "Kamikaze Bird"
  },
  {
   "id": "2192005",
   "kind": "unit",
   "jp": "神風バード",
-  "en": ""
+  "en": "Kamikaze Bird"
  },
  {
   "id": "2192006",
   "kind": "unit",
   "jp": "親衛隊",
-  "en": ""
+  "en": "Elite Guard"
  },
  {
   "id": "2192007",
   "kind": "unit",
   "jp": "親衛隊",
-  "en": ""
+  "en": "Elite Guard"
  },
  {
   "id": "2192008",
   "kind": "unit",
   "jp": "親衛隊",
-  "en": ""
+  "en": "Elite Guard"
  },
  {
   "id": "2192009",
   "kind": "unit",
   "jp": "親衛隊",
-  "en": ""
+  "en": "Elite Guard"
  },
  {
   "id": "219200A",
   "kind": "unit",
   "jp": "切断マシン",
-  "en": ""
+  "en": "Cutter Machine"
  },
  {
   "id": "219200B",
   "kind": "unit",
   "jp": "切断マシン",
-  "en": ""
+  "en": "Cutter Machine"
  },
  {
   "id": "219200C",
   "kind": "unit",
   "jp": "切断マシン",
-  "en": ""
+  "en": "Cutter Machine"
  },
  {
   "id": "219200D",
   "kind": "unit",
   "jp": "切断マシン",
-  "en": ""
+  "en": "Cutter Machine"
  },
  {
   "id": "219200E",
   "kind": "unit",
   "jp": "悪魔伯爵",
-  "en": ""
+  "en": "Count Akuma"
  },
  {
   "id": "219200F",
   "kind": "unit",
   "jp": "機械将軍",
-  "en": ""
+  "en": "Kaiser Kikai"
  },
  {
   "id": "2192010",
   "kind": "unit",
   "jp": "サタンガンマ",
-  "en": ""
+  "en": "Satan Gamma"
  },
  {
   "id": "2192011",
   "kind": "unit",
   "jp": "地獄パンツァ",
-  "en": ""
+  "en": "Hell Panzer"
  },
  {
   "id": "2192012",
   "kind": "unit",
   "jp": "悪魔伯爵",
-  "en": ""
+  "en": "Count Akuma"
  },
  {
   "id": "2192013",
   "kind": "unit",
   "jp": "機械将軍",
-  "en": ""
+  "en": "Kaiser Kikai"
  },
  {
   "id": "2190000",

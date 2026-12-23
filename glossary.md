@@ -1,53 +1,98 @@
 # Glossary - Gate Keepers
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
+`tools/batches.py check` reads the tables: every form in the JP column (parted by `/`) needs one of the EN forms.
 
-## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: kept, hyphenated (-san, -kun). Name order: Western, given name first (浮矢 瞬 is given name 瞬, family name 浮矢).
+## Rulings (options and reasons in docs/decisions.md)
+- Honorifics: kept, hyphenated (-san, -kun, -chan, -sama), also after titles where the Japanese has them (隊長さん = Captain-san). Name order: Western, given name first.
 - Romanisation source: official English names where they exist, else an earlier fan patch, else Hepburn without macrons.
 - Credits: English.
-- Register / flavour: <e.g. keep light JP flavour>. Sound effects: <*Slam!*>.
+- Register / flavour: 1969 Japan, a hot-blooded comedy adventure that turns dark. Period slang becomes English slang of the sixties (groovy, far out, outta sight), never slang newer than that. Sound effects: `*Slam!*`.
 - Abbreviations: full names and terms everywhere; prefer engine changes over shortening.
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
-- <voice notes per character, or point to docs/style-reference.md>
+- 「」 for speech or a term -> "...", inside them '...'. ・・・ and …… -> ..., at most three dots at a time (long silences of dots alone: `...`). ！？ -> !? (never ?!). （） -> (...) for thoughts. ー or ～ drawn out -> repeated letters ("Heyyy"). Full-width letters and digits -> plain ones. Dash: `--`.
+- Years and dates: Western only ("1969"); where the Japanese gives 昭和４４年（１９６９年), write the Western year once. Metres, kilometres, kilograms stay metric. Numbers in digits from 10 up, or where the Japanese counts something exactly.
+- `[family]`, `[given]` are the player's name (five letters or fewer). JP `[family]くん` = `[family]-kun`. Never rebuild the name in letters, except where the Japanese writes 浮矢 or 瞬 itself.
+- Voices: docs/style-reference.md. Plot: docs/synopsis.md.
 
 ## Characters
-Source W = the English Wikipedia article on the franchise (names of the English anime release), read 2026-12-24. "Check" = sources differ or none found: settle before phase 6 starts.
-
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 浮矢 瞬 | Shun Ukiya | - | W. Default name; the player can change it | Ukiya Shun |
-| 生沢 ルリ子 | Ruriko Ikusawa | - | W | - |
-| 近衛 かおる | Kaoru Konoe | - | W (written 薫 there, かおる in the game) | Konoye |
-| 防人 操 | Misao Sakimori | - | W | - |
-| 朝霧 麗子 | Reiko Asagiri | - | W | - |
-| ジュン・サンダース | June Thunders | - | Check: W has both "June" and "Jun"; Thunders is firm | Sanders |
-| フェイ | Fei | - | W: Feng Fei Ling | Fay |
-| 北条 雪乃 | Yukino Hojo | - | W, no macrons (D2) | Houjou |
-| フランシーヌ | Francine | - | W: Francine Allumage (game and manga only) | Francoise |
-| 影山 零士 | Reiji Kageyama | - | W | - |
-| 司令 | Commander | - | W | - |
-| 秘書, 落合 恵子 | Secretary, Keiko Ochiai | - | W for the name | - |
-| メガネ | Specs | - | W: the English version's name for him | Megane |
-| 悪魔伯爵 | Count Akuma | - | W; it adds that the English anime also says "Baron Akuma" | Baron |
-| 機械将軍 | Machine General | 72 px | Check: TheTVDB has "Machine General", W has "Kaiser Kikai". On name plates (72 px) "Machine General" is 6 px too wide and "Kaiser Kikai" fits | - |
-| 幽霊少女 | Ghost Girl | - | Literal; no official name found | - |
-| マリアンヌ | Marianne | - | Not in W | - |
+| 浮矢 | Ukiya / [family] | - | default family name of the player | - |
+| 瞬 | Shun / [given] | - | default given name | - |
+| 生沢 | Ikusawa | - | - | Ikuzawa |
+| ルリ子 | Ruriko | - | - | - |
+| ルリっぺ | Rurippe | - | Shun's nickname for her; a clue to their childhood, always this spelling | Ruri-ppe, Rurippé |
+| 近衛 | Konoe | - | - | Konoye |
+| かおる | Kaoru | - | - | - |
+| 防人 | Sakimori | - | the word is also an old "border guard" | - |
+| 操 | Misao | - | - | - |
+| 朝霧 | Asagiri | - | - | - |
+| 麗子 | Reiko | - | - | - |
+| ジュン | June | - | June Thunders (D17) | Jun, Sanders |
+| サンダース | Thunders | - | - | Sanders |
+| フェイ | Fei | - | - | Fay |
+| 北条 | Hojo | - | - | Houjou |
+| 雪乃 | Yukino | - | Fei calls her ユッキー = Yukky | - |
+| フランシーヌ | Francine | - | - | Francoise |
+| ジョニー | Johnny | - | June's fiance, killed in Vietnam | - |
+| 影山 | Kageyama | - | - | - |
+| 零士 | Reiji | - | - | - |
+| 司令 | Commander | - | also the school's principal | - |
+| 司令代理 | Acting Commander | - | the Secretary, late in the story | - |
+| 落合 | Ochiai | - | Keiko Ochiai, the Secretary | - |
+| 恵子 | Keiko | - | - | - |
+| 秘書さん | Secretary-san | - | - | - |
+| メガネ | Specs / glasses | - | the boy with the glasses; glasses for the object | Megane |
+| 悪魔伯爵 | Count Akuma | - | - | Baron |
+| 機械将軍 | Kaiser Kikai | - | D17 | Machine General |
+| 幽霊少女 | Ghost Girl | - | - | - |
+| マリアンヌ | Marianne | - | princess, Francine's double | - |
 | ヒサメ | Hisame | - | Yukino's stoat, also a technique | - |
+| 地獄パンツァ | Hell Panzer | - | Kaiser Kikai's last form | - |
+| サタンガンマ | Satan Gamma | - | Count Akuma's last form | - |
+| 光子脳 | Photon Brain | - | 結晶光子脳: the living moon rock; "crystal Photon Brain" where there is room | - |
+| ウサ次郎 | Usajiro | - | Reiko's rabbit puppet | - |
+| ウサ子 | Usako | - | Reiko's rabbit puppet | - |
 
-## Places
+## Forms of address
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| タイチョさん | Cap'n-san | - | Fei only | - |
+| 隊長 | Captain | - | captain of the Gate Keepers | Commander |
+| 先輩 | Senpai | - | capital S; 生沢先輩 = Ikusawa-senpai | Sempai |
+| しぇんぱい / しぇんぱーい | Shenpai / Shenpaaai / Shenpaai | - | Specs' lisp | - |
+| リーダー | Leader | - | Francine only | - |
+| お兄ちゃん | Big Brother / big brother | - | Fei to Shun when she forgets herself | - |
+
+## Places and organisations
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 極東支部 | Far East Branch | - | W | Far Eastern |
+| 北米支部 | North American Branch | - | - | - |
+| 盾神 | Tategami | - | 盾神高校 = Tategami High; the characters say "shield god", as Aegis | - |
+| 司令室 | Command Post | - | the room, also on the map | Command Room |
+| 保健室 | infirmary / Infirmary | - | - | - |
+| 特別コース | Special Course / special course | - | cover for the overseas girls' class | - |
+| 特別委員 | special committee / Special Committee | - | code word in the school's announcements | - |
+| 補給部隊 | Supply Unit / supply unit | - | Specs' unit | - |
+| 大雪山 | Daisetsuzan | - | mountains in Hokkaido | - |
+| 霞ヶ関ビル | Kasumigaseki Building / Kasumigaseki | - | Japan's first skyscraper; without "Building" only on the map | - |
+| 府中 | Fuchu | - | - | - |
+| 羽田 | Haneda | - | - | - |
+| 明神礁 | Myojin Reef | - | - | - |
+| 首都高 / 首都高速 | Metropolitan Expressway / Expressway / expressway | - | - | - |
+| 東名高速 / 東名 | Tomei | - | Tomei Expressway | - |
+| 万博 / 万国博覧会 | Expo | - | Expo '70, World Expo | - |
+| シンボルタワー | Symbol Tower | - | - | - |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| ゲートキーパーズ | Gate Keepers | - | Official title; two words | Gatekeepers |
+| ゲートキーパーズ | Gate Keepers / Gate Keeper | - | Official title; two words | Gatekeepers |
 | ゲートキーパー | Gate Keeper | - | W | Gatekeeper |
-| イージス | A.E.G.I.S. | - | W: Alien Exterminating Global Intercept System; also in the game's own artwork | Aegis |
+| イージス | A.E.G.I.S. | - | 地球防衛機構 = the Earth Defense Organization | Aegis, AEGIS |
 | インベーダー | Invader | - | W | - |
 | ゲートロボ | Gate Robo | - | W | Gate Robot |
 | 疾風のゲート | Gate of Gales | - | W | Gate of Wind |
@@ -59,6 +104,50 @@ Source W = the English Wikipedia article on the franchise (names of the English 
 | 百獣のゲート | Gate of a Hundred Animals | - | W | - |
 | 氷雪のゲート | Gate of Ice and Snow | - | W | - |
 | 爆熱のゲート | Gate of Heat and Explosion | - | W | - |
+| 漆黒のゲート | Jet-Black Gate | - | Kageyama's | - |
+| 時空のゲート | Gate of Space-Time | - | the Commander's | - |
+| ゲート技 | Gate Skill | - | - | Gate Technique |
+| 通常攻撃 | Attack / attack | - | the command and what it does | - |
+| 救急箱 | aid kit / Aid Kit | - | white: heals, yellow: cures | - |
+| プラズマストーン | Plasma Stone | - | - | - |
+| 経験値 | experience / Experience / EXP | - | - | - |
+| 地球防衛 | Earth defense / defend the Earth / Earth Defense / defending the Earth / defense of the Earth / Earth's defense / defends the Earth / defended the Earth | - | 地球防衛開始 = "Commence Earth defense!" | - |
+| 地球防衛体操服 | Earth Defense Gym Suit / Earth Defense gym suit | - | battle gear that looks like gym clothes | - |
+| 第一段階 | First Stage / first stage | - | - | - |
+| 第二段階 | Second Stage / second stage | - | second-stage Gate Keeper: summons a robo | - |
+| 第三段階 | Third Stage / third stage | - | - | - |
+| 月の石 | moon rock / Moon Rock | - | - | Moon Stone |
+| 月のかけら | Moon Fragment | - | Princess Marianne's pendant | - |
+| 暗黒の塔 | Dark Tower | - | - | Black Tower |
+| ハイル・ベーダー | Heil Invader | - | the Invaders' salute | - |
+| エロイムエッサイム | Eloim Essaim | - | Count Akuma's incantation | - |
+| バッジシステム | BADGE System | - | - | - |
+| アポロ | Apollo | - | - | - |
+| トヨタスポーツ | Toyota Sports | - | Toyota Sports 800, the hero's car | - |
+| プラズマ | Plasma / plasma | - | - | - |
+
+## Enemies (names on plates in battle; the same in talk)
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| ブラックマン | Man in Black / Men in Black | - | suits, hats and dark glasses | Black Man |
+| エージェント | Agent / agent | - | - | - |
+| 殺人ＵＦＯ | Killer UFO | - | - | - |
+| 切断マシン | Cutter Machine | - | - | - |
+| 兵隊マシン | Troop Machine | - | - | - |
+| 地獄スピッツ | Hell Spitz | - | - | - |
+| 悪魔フライ | Devil Fl | - | Devil Fly, Devil Flies | - |
+| 毒ハエ男 | Poison Fly M | - | Poison Fly Man, Men | - |
+| 神風バード | Kamikaze Bird | - | - | - |
+| ロケット人間 | Rocket M | - | Rocket Man, Rocket Men | - |
+| コンコルダー | Concorder | - | - | - |
+| 魔神パンダー / パンダー | Pander | - | Demon Pander | - |
+| 新幹線ロボ | Bullet Robo | - | - | Shinkansen Robo |
+| 漆黒のロボ | Jet-Black Robo | - | - | - |
+| 機怪兵 | Mecha-Fiend | - | - | - |
+| 親衛隊 | Elite Guard | - | - | - |
 
 ## Decisions from earlier batches
-- <batch> <JP> -> <EN> (reason)
+- 新幹線 -> Shinkansen, or bullet train where the words explain it; ひかり号 -> the Hikari.
+- Running phrases, always the same: 了解、イージス！ -> "Roger, A.E.G.I.S.!"; 地球防衛開始！ -> "Commence Earth defense!"; 必ず、これに勝て！ -> "You must win this!"; ゲート……オープン！ -> "Gate... Open!"; Kageyama's 『X』のゲートを開く者よ -> "Farewell, you who open the Gate of X!"
+- キビシー！ -> "Yeesh, harsh!"; バッハハーイ -> "Bye-byeee!"; シェー！ -> "Sheeeh!"; エッチ、スケッチ、ワンタッチ -> "Pervert! Creep! Peeping Pete!"; モーレツ -> "super-duper", "like mad".
+- 本作戦の目的は「...」です。頑張ってください。 -> `Mission objective: "...!" Good luck out there.`

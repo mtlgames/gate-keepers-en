@@ -3,337 +3,337 @@
   "id": "20B1000",
   "kind": "attack",
   "jp": "　　ケースガン　　　",
-  "en": ""
+  "en": "Case Gun"
  },
  {
   "id": "20B1001",
   "kind": "attack",
   "jp": "　ケースファイア　　",
-  "en": ""
+  "en": "Case Fire"
  },
  {
   "id": "20B1002",
   "kind": "attack",
   "jp": "　　マシンガン　　　",
-  "en": ""
+  "en": "Submachine Gun"
  },
  {
   "id": "20B1003",
   "kind": "attack",
   "jp": "　　目から怪光線　　",
-  "en": ""
+  "en": "Weird Eye Beam"
  },
  {
   "id": "20B1004",
   "kind": "attack",
   "jp": "　　万能ドリル　　　",
-  "en": ""
+  "en": "All-Purpose Drill"
  },
  {
   "id": "20B1005",
   "kind": "attack",
   "jp": "　　アームガン　　　",
-  "en": ""
+  "en": "Arm Gun"
  },
  {
   "id": "20B1006",
   "kind": "attack",
   "jp": "　　電気ショック　　",
-  "en": ""
+  "en": "Electric Shock"
  },
  {
   "id": "20B1007",
   "kind": "attack",
   "jp": "　　　はばたく　　　",
-  "en": ""
+  "en": "Wing Flap"
  },
  {
   "id": "20B1008",
   "kind": "attack",
   "jp": "　　デビル光線　　　",
-  "en": ""
+  "en": "Devil Ray"
  },
  {
   "id": "20B1009",
   "kind": "attack",
   "jp": "　　　かみつく　　　",
-  "en": ""
+  "en": "Bite"
  },
  {
   "id": "20B100A",
   "kind": "attack",
   "jp": "　　１万度の炎　　　",
-  "en": ""
+  "en": "10,000-Degree Flame"
  },
  {
   "id": "20B100B",
   "kind": "attack",
   "jp": "　　レーザー銃　　　",
-  "en": ""
+  "en": "Laser Gun"
  },
  {
   "id": "20B100C",
   "kind": "attack",
   "jp": "　　デスキッス　　　",
-  "en": ""
+  "en": "Death Kiss"
  },
  {
   "id": "20B100D",
   "kind": "attack",
   "jp": "　　ラブキッス　　　",
-  "en": ""
+  "en": "Love Kiss"
  },
  {
   "id": "20B100E",
   "kind": "attack",
   "jp": "　　サタンのツメ　　",
-  "en": ""
+  "en": "Satan Claw"
  },
  {
   "id": "20B100F",
   "kind": "attack",
   "jp": "　　宇宙ビールス　　",
-  "en": ""
+  "en": "Space Virus"
  },
  {
   "id": "20B1010",
   "kind": "attack",
   "jp": "　　　突撃銃　　　　",
-  "en": ""
+  "en": "Assault Rifle"
  },
  {
   "id": "20B1011",
   "kind": "attack",
   "jp": "　　　空爆支援　　　",
-  "en": ""
+  "en": "Air Strike"
  },
  {
   "id": "20B1012",
   "kind": "attack",
   "jp": "　　　少女の夢　　　",
-  "en": ""
+  "en": "Girl's Dream"
  },
  {
   "id": "20B1013",
   "kind": "attack",
   "jp": "　少女のほほえみ　　",
-  "en": ""
+  "en": "Girl's Smile"
  },
  {
   "id": "20B1014",
   "kind": "attack",
   "jp": "　　少女の怒り　　　",
-  "en": ""
+  "en": "Girl's Wrath"
  },
  {
   "id": "20B1015",
   "kind": "attack",
   "jp": "　　少女の秘密　　　",
-  "en": ""
+  "en": "Girl's Secret"
  },
  {
   "id": "20B2000",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "20B2001",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "20B2002",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "20B2003",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "20B2004",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "20B2005",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "20B2006",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "20B2007",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "20B2008",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "20B2009",
   "kind": "unit",
   "jp": "ブラックマン",
-  "en": ""
+  "en": "Man in Black"
  },
  {
   "id": "20B200A",
   "kind": "unit",
   "jp": "エージェント",
-  "en": ""
+  "en": "Agent"
  },
  {
   "id": "20B200B",
   "kind": "unit",
   "jp": "エージェント",
-  "en": ""
+  "en": "Agent"
  },
  {
   "id": "20B200C",
   "kind": "unit",
   "jp": "エージェント",
-  "en": ""
+  "en": "Agent"
  },
  {
   "id": "20B200D",
   "kind": "unit",
   "jp": "エージェント",
-  "en": ""
+  "en": "Agent"
  },
  {
   "id": "20B200E",
   "kind": "unit",
   "jp": "機械将軍",
-  "en": ""
+  "en": "Kaiser Kikai"
  },
  {
   "id": "20B200F",
   "kind": "unit",
   "jp": "ドリルマシン",
-  "en": ""
+  "en": "Drill Machine"
  },
  {
   "id": "20B2010",
   "kind": "unit",
   "jp": "ドリルマシン",
-  "en": ""
+  "en": "Drill Machine"
  },
  {
   "id": "20B2011",
   "kind": "unit",
   "jp": "ドリルマシン",
-  "en": ""
+  "en": "Drill Machine"
  },
  {
   "id": "20B2012",
   "kind": "unit",
   "jp": "ドリルマシン",
-  "en": ""
+  "en": "Drill Machine"
  },
  {
   "id": "20B2013",
   "kind": "unit",
   "jp": "悪魔伯爵",
-  "en": ""
+  "en": "Count Akuma"
  },
  {
   "id": "20B2014",
   "kind": "unit",
   "jp": "エアサタン",
-  "en": ""
+  "en": "Air Satan"
  },
  {
   "id": "20B2015",
   "kind": "unit",
   "jp": "エアサタン",
-  "en": ""
+  "en": "Air Satan"
  },
  {
   "id": "20B2016",
   "kind": "unit",
   "jp": "エアサタン",
-  "en": ""
+  "en": "Air Satan"
  },
  {
   "id": "20B2017",
   "kind": "unit",
   "jp": "エアサタン",
-  "en": ""
+  "en": "Air Satan"
  },
  {
   "id": "20B2018",
   "kind": "unit",
   "jp": "幽霊少女",
-  "en": ""
+  "en": "Ghost Girl"
  },
  {
   "id": "20B2019",
   "kind": "unit",
   "jp": "メリー",
-  "en": ""
+  "en": "Mary"
  },
  {
   "id": "20B201A",
   "kind": "unit",
   "jp": "バービー",
-  "en": ""
+  "en": "Barbie"
  },
  {
   "id": "20B201B",
   "kind": "unit",
   "jp": "ピンキー",
-  "en": ""
+  "en": "Pinky"
  },
  {
   "id": "20B201C",
   "kind": "unit",
   "jp": "ケメ子",
-  "en": ""
+  "en": "Kemeko"
  },
  {
   "id": "20B201D",
   "kind": "unit",
   "jp": "殺人ＵＦＯ",
-  "en": ""
+  "en": "Killer UFO"
  },
  {
   "id": "20B201E",
   "kind": "unit",
   "jp": "殺人ＵＦＯ",
-  "en": ""
+  "en": "Killer UFO"
  },
  {
   "id": "20B201F",
   "kind": "unit",
   "jp": "殺人ＵＦＯ",
-  "en": ""
+  "en": "Killer UFO"
  },
  {
   "id": "20B2020",
   "kind": "unit",
   "jp": "地獄スピッツ",
-  "en": ""
+  "en": "Hell Spitz"
  },
  {
   "id": "20B2021",
   "kind": "unit",
   "jp": "地獄スピッツ",
-  "en": ""
+  "en": "Hell Spitz"
  },
  {
   "id": "20B0000",
