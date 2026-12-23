@@ -26,6 +26,8 @@ def main():
         print("no dumps in rom/: hash check skipped")
     if (ROOT / "tools/batches.py").exists():
         steps.append(["tools/batches.py", "check"])
+    if (ROOT / "work/disc1/tree").is_dir():
+        steps.append(["tools/gfx.py"])
     failed = []
     with ThreadPoolExecutor(6) as pool:
         for step, r in zip(steps, pool.map(run, steps)):

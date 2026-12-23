@@ -176,6 +176,12 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 機怪兵 | Mecha-Fiend | - | - | - |
 | 親衛隊 | Elite Guard | - | - | - |
 
+## Songs and names in pictures (a list, not a table: 太陽 and the like are ordinary words elsewhere)
+- Songs: 永遠の少年 = Eternal Boy; 恋のＶｏｌｔａｇｅ・∞ = Love Voltage ∞ (in the roll "- Infinity"); 晩秋のトルストイ = Tolstoy in Late Autumn; 恋は風船のように = Love Like a Balloon; 長い髪のコマンドー = Long-Haired Commando; 杏仁豆腐的恋愛 = Annin Tofu Love; 夢が踊る大地 = Land Where Dreams Dance; 逢瀬ゆめみし = Dreaming of Our Tryst.
+- Magazines and books on the profile pages: 高一時代 = Koichi Jidai; 少女フレンド = Shojo Friend; キネマ旬報 = Kinema Junpo; スクリーン = Screen; ティーンルック = Teen Look; 赤旗 = Akahata; 文芸春秋 = Bungei Shunju; ガロ = Garo; キンダーブック = Kinder Book; 太陽 = Taiyo; 古今和歌集 = Kokin Wakashu. Also ダッコちゃん = Dakko-chan; 百人一首 = Hyakunin Isshu; 貝合わせ = shell matching; X攻撃 = X Attack.
+- Signs: 権操書店 = Gonzo Books; 佐渡酒店 = Sado Liquors; ゴンゾモーター = Gonzo Motor; スーパージェル = Super Jell; コケコーラ = Koke-Cola; スポビタンＤ = Spovitan D; さくらカラー = Sakura Color; ホワイトライアン = White Lyan; タバコはライアン = Tobacco Lyan; 多摩交通 = Tama Bus; インベーダー軍団 = Invader Army; 吹奏楽部 = Brass Band; 漫画研究部 = Manga Club. Guesses: 三河屋 = Mikawa Shop; デンソー = Denso.
+- 超科学デザイン = Superscience Design; 多摩川絶対防衛線 = Hold the Tama River Line (movie title and caption).
+
 ## Decisions from earlier batches
 - 新幹線 -> Shinkansen, or bullet train where the words explain it; ひかり号 -> the Hikari.
 - Running phrases, always the same: 了解、イージス！ -> "Roger, A.E.G.I.S.!"; 地球防衛開始！ -> "Commence Earth defense!"; 必ず、これに勝て！ -> "You must win this!"; ゲート……オープン！ -> "Gate... Open!"; Kageyama's 『X』のゲートを開く者よ -> "Farewell, you who open the Gate of X!"

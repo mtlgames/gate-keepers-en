@@ -30,4 +30,9 @@ One line each: the skill file it belongs in, then the fact.
 - platform-ps1.md: PCSX-Redux with `-fastboot` can't show the console's own memory card screen; read the save title back from the .mcd instead.
 - emulator-qa.md §Hooks: PCSX-Redux Lua is LuaJIT (5.1): no `//`, use math.floor.
 - pipeline.md §Identity: a build that packs from one fixed folder breaks the identity test when both run at once; give each run its own folder.
+- graphics.md §Edit: labels drawn by glyph number (not by text) escape every text scan; look for leftover Japanese in menus with a RAM dump of the sprite list, not only with string searches.
+- graphics.md §Edit: a 4bpp glyph sheet can run from ink (1) to paper (15) with 0 transparent; count the values of an original glyph before drawing, or the letters come out hollow in the game while every offline preview looks right.
+- graphics.md §Edit: 16-bit direct-colour pictures keep bit 15 set in every word; write new pixels with it, or they turn transparent.
+- graphics.md §Movies: a "clean" version of a movie (opening without credits) can differ in brightness and in whole shots: take only the letters' pixels from it and shift the colours, never a rectangle.
+- platform-ps1.md: before putting a jump over an instruction, check whether the next one is a branch target: its delay slot then runs in both paths, so the word there must stay.
 - emulator-qa.md §Debug tool: a name-entry screen needs a scene that types a name: confirming the default name skips the game's store routine, and a wrong offset there stored garbage while every other scene passed.

@@ -2,8 +2,7 @@
 
 Parts left in Japanese inside redrawn rows: the two labels cut off beside the runners' boxes of the scoreboard (10/33,
 one 8-pixel character each; what words they end cannot be told), the upright platform sign (10/7, 4-pixel characters),
-the vending machine fronts (10/7), the round bus stop and its timetable and the destination boards of the buses (10/31),
-the small red shop sign at the left of the circuit (10/35, 3-pixel characters).
+the vending machine fronts (10/7), the round bus stop and its timetable and the destination boards of the buses (10/31).
 """
 import numpy as np
 from PIL import Image, ImageFilter
@@ -205,6 +204,10 @@ def circuit(open_):
 
     coke = s.sign((92, 225, 34, 13), step=22)
     s.paint(coke, dots("KOKE-COLA", {**TALL, "L": "10 10 10 10 10 10 11"}), y=229)
+
+    # the plate that repeats round the pit building; by its strokes デンソープラグ, best guess
+    plate = s.sign((1, 183, 22, 8), ink=lambda old: s.red[old] > 14)
+    s.paint(plate, dots("DENSO", TALL), y=183)
 
     # the script on the red label, in two lines
     red = s.sign((75, 227, 16, 13), ink=lambda old: s.light[old] > 75)

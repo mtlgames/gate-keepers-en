@@ -32,7 +32,7 @@ import tim
 
 ROOT = Path(__file__).resolve().parent.parent
 GFX, FONTS, SURVEY = ROOT / "gfx", ROOT / "fonts", ROOT / "docs/re/graphics-text.tsv"
-KEPT = {"none", "company-logo", "movie", "copy"}  # kinds of the survey without a redraw here (movies: phase 7)
+KEPT = {"none", "company-logo", "copy"}  # kinds of the survey without a redraw; movies: tools/movietext.py
 
 
 @functools.cache
@@ -434,7 +434,10 @@ def main():
         return 0
     pics = draw()
     rows = survey()
-    done = {r for m in groups().values() for r in m.ROWS}
+    import movietext                                   # it uses this module, so not at the top
+    for entry in (e for titles in movietext.TITLES.values() for e in titles):
+        movietext.lettering(entry[6])                  # stops here when a line does not fit
+    done = {r for m in groups().values() for r in m.ROWS} | set(movietext.ROWS)
     bad = [f"unknown row {r}" for r in sorted(done - {r["id"] for r in rows})]
     kept = {k for m in groups().values() for k in getattr(m, "KEPT", {})}
     bad += [f"{r['id']} ({r['files']}): not redrawn: {r['japanese'][:60]}" for r in rows

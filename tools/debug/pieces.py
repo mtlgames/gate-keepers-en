@@ -2,7 +2,7 @@
 
     python -X utf8 tools/debug/pieces.py [ROUTINE ...] [--program FILE]     (needs `pip install unicorn`)
 Every routine takes the work area, sets the places of some of its 79 sprites (tables at 0x80015DA4 / DF4 / E44 = u, v,
-width) and links them into the drawing list with 8A3368. Prints piece@x,y and its texture rectangle. gfx/save_messages.py
+width) and links them into the drawing list with 8A3368. Prints piece@x,y and its texture rectangle. gfx/file_screen.py
 holds the list with the English.
 """
 import argparse

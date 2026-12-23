@@ -37,11 +37,11 @@ option-name-tags	26/0-4,6-7	tag	The same tags; gym shirt 近衛 (1)	LZSS copies 
 bg-classrooms	30/3-6,15	scenery	Framed calligraphy, timetables, blackboard notes	Too small to read
 bg-library	30/7	scenery	Shelf labels and a paper notice	Notice partly readable
 bg-corridor	30/18	scenery	非常用 / ２－Ｂ	Red box, class sign
-bg-shop	30/21	scenery	Shop sign	Small
+bg-shop	30/21	scenery	三… shop sign	Small; read as 三河屋, a guess
 bg-tower	30/24	scenery	Notice boards at Tokyo Tower	Too small to read
 bg-airport	30/25,31	scenery	禁煙 NO SMOKING	The same sign in both
 bg-street	30/33,35,37	scenery	Shop, wall and rooftop signs	Too small to read
-bg-hall	30/43	scenery	廊下禁煙 / 避難バシゴ / 警…	Poster, notice and red box
+bg-hall	30/43	scenery	漫画研究部 / 募集 吹奏楽部 / 避難バシゴ / 警…	Poster (its reading is a guess), notice and red box
 map-shops	10/3,29	scenery	権操書店 / 佐渡酒店	Battle map textures, 8 palettes
 map-station	10/7	scenery	Train and kiosk signs, キヨスク	Battle map texture
 map-street	10/15	scenery	Small sign	Battle map texture
@@ -62,7 +62,7 @@ none-character-art	31/12,14,16-23,25-27	none	-	-
 none-event-pictures	32/0,3-5,7,9-10,13-14,16,19-22,24,26-27,29-31,34,36,38-39,41-44,48,50	none	-	Photos in the round screen and scenes without writing; 32/46 has English on its blackboard
 none-effects	40/1,4-69	none	-	Battle effects; 40/0, 2 and 3 are the same kind with a header the parser rejects
 movie-opening	MO00	movie	Staff credits through the whole song, ゲートキーパーズ logo, 製作 角川書店 ESP GONZO	D3: English. MO32 is the same movie without credits: a clean source for new titles
-movie-prologue	MO01	movie	Subtitles under the English-language radio talk; それと同じ頃 / 日本は… / 昭和四十四年 三月十一日	Burned in; -VIETNAM- 1969 is already English
+movie-prologue	MO01	movie	Subtitles under the English-language radio talk; それと同じ頃 / 日本は… / 昭和四十四年 三月十二日	Burned in; -VIETNAM- 1969 is already English
 movie-shinjuku	MO05	movie	昭和44年6月28日 / 新宿駅西口 / 地下広場	Captions on black; protest posters behind the singers
 movie-tama	MO19	movie	多摩川絶対防衛線	Caption
 movie-logo	MO32	movie	ゲートキーパーズ logo	Opening without credits

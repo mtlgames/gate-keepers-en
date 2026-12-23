@@ -11,6 +11,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
   - Scenes: `python -X utf8 tools/debug/scenes.py` (all, with states and shots in `work/states/`); one: `emu.py CUE --out DIR --script tools/debug/warp.lua --var "SCENE='story_05'" --var STOP=1 --frames 9000`
   - Text: `python -X utf8 tools/debug/viewer.py show 1010161 2010014 800101D4` (story, battle, program string), `all`; saves: `tools/debug/save.py`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (from phase 9; never publish without the user)
+- Pictures: `python -X utf8 tools/gfx.py` (draws every group of `gfx/`, checks the survey; `show 0/8` = original beside English); movies: `tools/movietext.py`; see them in the game: `python -X utf8 tools/debug/look.py SCENE... [--disc 2]`
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`, then the skill's `scripts/fetch_emu.py` for each of `pcsx psx-bios mkpsxiso armips xdelta3`
 

@@ -17,5 +17,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [script.md](script.md) | Story scripts: commands, addresses, control codes in messages | verified; some command meanings unknown |
 | [text.md](text.md) | Encoding, font, battle scripts and their sizes, text and pointers in the program, other text files, what `script/` holds | verified; the code that cuts technique cells is not read yet |
 | [font-engine.md](font-engine.md) | The English text engine: drawing, byte codes, names and dates, memory, what stays at six cells | verified in the marker build |
-| [graphics.md](graphics.md) | How the graphics-text survey was made, chapter cards, staff roll, movies | verified; piece rectangles not found yet |
+| [graphics.md](graphics.md) | How the graphics-text survey was made, chapter cards, staff roll, 16-bit pictures, movies | verified in the game |
 | [graphics-text.tsv](graphics-text.tsv) | The survey: every image and movie, with its Japanese | complete, checked by `tests/test_recon.py` |
