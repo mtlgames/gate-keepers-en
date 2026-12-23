@@ -1,0 +1,70 @@
+id	files	kind	japanese	notes
+title-logo	0/0	logo	ゲートキーパーズ	Title logo in pieces, plus the A.E.G.I.S. emblem. D5: redraw as GATE KEEPERS (the opening movie's last card has the English logo)
+title-messages	0/3	ui	セーブに必要な空きブロックが、不足しています / しますか？ / ゲームを１回以上クリアしたデータがないと、できません / ゲームを始めてもよろしいですか？ / にアクセス中です / はい / オプションモードには入れませんが、 / 差込口１にありません / ゲーム中にセーブすることが / セーブデータがありません / を / このままでは、 / されていません / フォーマット / このまま / が、 / セーブがメモリーカードを抜かないで下さい / いいえ / 交換 / DISC 違 / システム / ©1999 角川書店/ESP	Sentence pieces the code joins; PUSH START, NEW GAME, LOAD, OPTION, ADJUST, button are already English
+battle-ui	0/4	ui	ターン / はい / いいえ / 地球防衛開始！！ / 完了！ / 失敗 / 続行	Window parts, digits and A-Z on the same sheet; banner words are joined by code
+name-entry-ui	0/8	ui	隊員名登録 / 姓 / 名 / 削除 / すすむ / もどる / 決定 / キャンセル / カナ / 英数 / 漢字 / かな	YES, NO, ATTENTION!!, Enter, Delete, Back are already English
+file-select-ui	0/11	ui	レベル / クリア / 回 / まで終了 / ＝決定 / ＝終了 / ＝ブロック選択 / ＝データ削除 / ＝ページ送り	Time, KEY, BLOCK, ATTENTION, L1/R1 are already English
+save-messages	0/12	ui	セーブしますか？ / はい / いいえ / キーパーズの / メモリーカードが / 差込口１に差さっていません / フォーマットされて / 中です / が終了しました / しないとセーブできませんが、よろしいですか？ / システムファイルを作成します / 削除しても / するための空きブロックがありません / 違います / がないとオプションを見ることができません / ゲームを再開しても / セーブが終わりました / セーブ中です / の抜き差しはしないで下さい / のチェック中です / ファイルを選択して下さい / 上書きしても / ロード中です / このデータを / このファイルにセーブしますか？ / が見られ / DISC １に交換 / DISC ２に交換 / ゲート / しなくても / 失敗 / セット / チェック中	Sentence pieces. Invisible in palettes 0 and 1: render with palette 6
+adjust-screen	0/13	ui	×ボタン…基準値。 / START／○ボタン…決定。 / カラー / ゲートキーパーズ (small logo)	One full-screen picture
+file-select-titles	0/15	ui	The 29 chapter titles in small type (戦いの序曲 to 最後の戦い), （前編）（後編） shared	Black in palette 0. Shared pieces, so a second tile layout exists in the code (not located yet)
+logo-esp-gonzo	0/17	company-logo	GONZO's mark	Company logo: kept as it is
+logo-kadokawa	0/18	company-logo	角川書店	Company logo: kept as it is
+disclaimer	0/19	ui	このゲームはフィクションであり / 登場する個人名、団体名などは、 / 実在のものとは関係ありません。	Shown at boot
+chapter-cards	15/0-28	title	戦いの序曲 / 君がゲートキーパーだ!! / 初めての戦い / 新幹線大爆破 / 東京タワー殺人電波作戦 / 中国からのお客様 / 東名高速大爆走（前編） / 東名高速大爆走（後編） / 潜入！フォークゲリラ / 消えた超音速旅客機 / 消えた水爆 / アポロ11号を守り抜け!! / 超高層の激突!!（前編） / 超高層の激突!!（後編） / 東京の休日 / 魔のニュータウン計画 / 野球の敵を場外に飛ばせ!! / 日本グランプリを救え！ / Ｘ－15出撃せよ / 月の石のひみつ / 首都高大決戦 / 謎の消失事件を追え！ / 毒ガス作戦ＳＯＳ!! / 104号応答せよ!! / 奪われた月の石…… / ゲートキーパーズ西へ!! / 暗黒の塔 / 最後の戦い / ゲートキーパーズ	One 240x60 sheet per chapter, tiles composed by the table at 0x800130D8 (graphics.md); preview: tools/cards.py
+option-ui	20/0	ui	オプション / はい / いいえ / ムービーリプレイ / うたのさんぽ道 / アルバム / ゲートキーパーズ / 防人 操 and the other names / 達成度 / ゲート年表	Option-mode menu
+profile-cards	20/3	ui	Nine cards: 昭和… 年 月 日生 / 才 / 血液型 / 星座 / 出身地 / ゲートロボ / DISC １に交換 / DISC ２に交換 / DISCが違います / して下さい / セット / DISCをチェック中です / されていません	The disc-change pieces at the bottom are black in palette 0
+song-titles	23/0	title	永遠の少年 / 晩秋のトルストイ / 恋は風船のように / 杏仁豆腐的恋愛 / 夢が踊る大地 / 逢瀬ゆめみし / 恋のＶｏｌｔａｇｅ・∞ / 長い髪のコマンドー	LZSS; character sprites on the same sheet
+lyrics	25/0-7	lyrics	Song lyrics, one sheet per song, up to 10 lines each	LZSS; 256x120
+school-ui	30/2	ui	昭和 / 年 / 月 / 日	MOVE, TALK, ACTION are already English
+staff-roll	34/1-3	credits	Staff roll glyphs	Glyph strips; 34/0 lays them out (graphics.md): redraw glyphs and rewrite the layout
+end-card	34/4	title	終	Ending card
+licence	32/1	picture	AEGIS AGENT 地球防衛免許証 and its form fields	Event picture
+car-sheet	32/6	picture	Spec tables of the TOYOTA SPORT 800, ゲートキーパーズ mark	Small type
+health-poster	32/8	picture	健康週間 / 食事の前に手を洗いましょう	Wall poster
+jet-sheet	32/11	picture	Spec tables of the DF-104D and callouts, ゲートキーパーズ mark	Small type
+doodle	32/23	picture	ひこうき / たいちょう	Hand-drawn labels
+robot-sheet	32/28	picture	ゲートキーパーズ mark	Tables are already English
+magazine	32/32	picture	モーターグラフィック ６	Magazine cover
+world-map	32/35	picture	Map captions	Staff names on it are already English
+battleship-sheet	32/40	picture	Spec table and a paragraph of text, ゲートキーパーズ mark	Small type
+plan-photo	32/49	picture	完成予想図	Caption over a photo
+profile-pages	32/51-66	picture	Eight characters, two pages each: （CV／…） 所属 趣味 特技 部活 読書 宝物 家族, then three paragraphs of biography	Full-page text; the largest redraw job
+all-clear	32/67	picture	全員クリア おめでとう！	Bonus picture
+event-name-tags	32/2,12,15,17,18,25,33,37,45-47	tag	Name tags and gym shirts: 生沢, 近衛, 防人, 朝霧, 浮矢 and others	A few pixels each
+album-pictures	24/0-67	copy	The same pictures as group 32	Byte-identical after unpacking; the build writes each redraw to both, LZSS here
+art-name-tags	31/0-11,13,15,24,28-33	tag	Name tags; gym shirts 生沢 (3), 近衛 (5), 防人 (7), 朝霧 (9)	Conversation art
+option-name-tags	26/0-4,6-7	tag	The same tags; gym shirt 近衛 (1)	LZSS copies of the group 31 art
+bg-classrooms	30/3-6,15	scenery	Framed calligraphy, timetables, blackboard notes	Too small to read
+bg-library	30/7	scenery	Shelf labels and a paper notice	Notice partly readable
+bg-corridor	30/18	scenery	非常用 / ２－Ｂ	Red box, class sign
+bg-shop	30/21	scenery	Shop sign	Small
+bg-tower	30/24	scenery	Notice boards at Tokyo Tower	Too small to read
+bg-airport	30/25,31	scenery	禁煙 NO SMOKING	The same sign in both
+bg-street	30/33,35,37	scenery	Shop, wall and rooftop signs	Too small to read
+bg-hall	30/43	scenery	廊下禁煙 / 避難バシゴ / 警…	Poster, notice and red box
+map-shops	10/3,29	scenery	権操書店 / 佐渡酒店	Battle map textures, 8 palettes
+map-station	10/7	scenery	Train and kiosk signs, キヨスク	Battle map texture
+map-street	10/15	scenery	Small sign	Battle map texture
+map-roads	10/31	scenery	止マレ / bus stop signs	Battle map texture
+map-stadium	10/33	scenery	スポビタンＤ / さくらカラー / チョコレート / タバコはライアン / ゲートキーパーズ対インベーダー軍団 / innings row 一 to 十五	Scoreboard and advertisements
+map-circuit	10/35	scenery	ゴンゾモーター / スーパージェル / コケコーラ	Track advertisements
+map-crowd	10/62	scenery	Banners held by the crowd	Too small to read
+none-system	0/5-6,14	none	-	Battle sprites, unit numbers, faces
+none-maps	10/1,5,9,11,13,17,19,21,23,25,27,37,39,41,43,45,47,49,51,53,55,57-61	none	-	Terrain, vehicles, sky, fire
+none-battle-sprites	11/0-74	none	-	-
+none-battle-faces	12/0-56	none	-	-
+none-card-29	15/29	none	-	The same sheet as 27; its layout row is blank
+none-option	20/1	none	-	Faces
+none-option-sprites	23/1	none	-	Character sprites
+none-option-art	26/5,8	none	-	-
+none-backgrounds	30/8-14,16-17,19-20,22-23,26-30,32,34,36,38-42,44-45	none	-	Numbers and English only (FAN AMERICAN)
+none-character-art	31/12,14,16-23,25-27	none	-	-
+none-event-pictures	32/0,3-5,7,9-10,13-14,16,19-22,24,26-27,29-31,34,36,38-39,41-44,48,50	none	-	Photos in the round screen and scenes without writing; 32/46 has English on its blackboard
+none-effects	40/1,4-69	none	-	Battle effects; 40/0, 2 and 3 are the same kind with a header the parser rejects
+movie-opening	MO00	movie	Staff credits through the whole song, ゲートキーパーズ logo, 製作 角川書店 ESP GONZO	D3: English. MO32 is the same movie without credits: a clean source for new titles
+movie-prologue	MO01	movie	Subtitles under the English-language radio talk; それと同じ頃 / 日本は… / 昭和四十四年 三月十一日	Burned in; -VIETNAM- 1969 is already English
+movie-shinjuku	MO05	movie	昭和44年6月28日 / 新宿駅西口 / 地下広場	Captions on black; protest posters behind the singers
+movie-tama	MO19	movie	多摩川絶対防衛線	Caption
+movie-logo	MO32	movie	ゲートキーパーズ logo	Opening without credits
+movie-scenery	MO03,MO20,MO23-MO31	scenery	Book spines and a route display (MO03), street and shop signs	Moving artwork; no captions
+none-movies	MO02,MO04,MO06,MO14-MO18,MO21-MO22	none	-	Voiced or silent, nothing written

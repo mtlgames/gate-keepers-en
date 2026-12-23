@@ -17,3 +17,5 @@ D1-D9 are the user's standing answers for unattended runs, given at the start of
 | D7 | 2026-12-24 | Existing saves, cards or savestates | - | None provided; build the debug tool as usual. |
 | D8 | 2026-12-24 | Review agent | claude, codex, opencode, antigravity | `claude:claude-opus-5-6:high`, run with the skill's `scripts/review_agent.py`. |
 | D9 | 2026-12-24 | Publishing | - | Commits are pushed to main. Never `gh release create`, never change the repo's visibility; the run ends at a built and verified release zip. |
+| D10 | 2026-12-24 | Source of the official names (the agent's default under D2, not asked) | anime release names, literal | Two web searches found no earlier English patch of the game. Names follow the English anime release as listed on Wikipedia; `glossary.md` marks two to check (June/Jun, Machine General/Kaiser Kikai). |
+| D11 | 2026-12-24 | Signs in scenery (the agent's default under D5, not asked) | redraw all, readable ones only | Redraw every sign that can be read in the original. Marks too small to read stay as they are. Company logos stay. |

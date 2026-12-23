@@ -12,4 +12,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [archive.md](archive.md) | Discs, `MAIN.TIM` file index, LZSS, free space and memory | verified; heap room is a guess |
+| [script.md](script.md) | Story scripts: commands, addresses, control codes in messages | verified; some command meanings unknown |
+| [text.md](text.md) | Encoding, font, battle scripts, text and pointers in the program, other text files | verified; fixed-width records and buffer sizes are guesses |
+| [graphics.md](graphics.md) | How the graphics-text survey was made, chapter cards, staff roll, movies | verified; piece rectangles not found yet |
+| [graphics-text.tsv](graphics-text.tsv) | The survey: every image and movie, with its Japanese | complete, checked by `tests/test_recon.py` |
