@@ -19,7 +19,7 @@ from collections import namedtuple
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image
 
 import arc
 import gfx
@@ -35,12 +35,11 @@ RAW, DATA = 2352, 24   # sector of a disc image, where its data starts
 
 # The files, in the order of the index in asm/subs_data.asm: the game's table of movies, then the partner endings
 ORDER = [f"MO{n:02d}" for n in (*range(7), *range(14, 33))] + [f"A9-{n:03X}" for n in range(0x176, 0x17E)]
-FONT, SPACING = "SairaExtraCondensed-SemiBold", 0.4
 ROWS, ROW = 32, 15     # rows of a line's picture (two lines of text, one bit each in a word), from one line to the next
 # top: first row on the screen; width: most pixels. A movie has 256 columns on a screen 320 wide; an ending has 304 x 216
-# pixels, and its sprite stands in the middle
-Style = namedtuple("Style", "top size xscale width")
-MOVIE, ENDING = Style(190, 16, 0.92, 220), Style(150, 16, 1.12, 250)
+# pixels, and its sprite stands in the middle. The letters are the game's own (D29)
+Style = namedtuple("Style", "top width")
+MOVIE, ENDING = Style(190, 220), Style(150, 250)
 
 
 def load():
@@ -53,10 +52,8 @@ def style(source):
 
 def wrap(text, how):
     """The English as at most LINES balanced lines, `[nl]` where the writer forced a break; ValueError if it can't fit."""
-    letters = gfx.font(FONT, how.size * 4)
-
     def width(line):
-        return round(sum(letters.getlength(ch) / 4 + SPACING for ch in line) * how.xscale)
+        return gfx.pixel(line).shape[1]
 
     if "[nl]" in text:
         out = text.split("[nl]")
@@ -82,32 +79,20 @@ def problem(entry, text):
 
 
 # ---------------------------------------------------------------------------------------------------- drawing
-def letters(line, how):
-    """The letters of a line 0..1, ROW rows: 12 above the foot and 3 for tails, all that size 16 needs."""
-    f = gfx.font(FONT, how.size * 4)
-    im = Image.new("L", (int(sum(f.getlength(ch) + 4 * SPACING for ch in line)) + 8, 8 * how.size), 0)
-    pen, d = 4.0, ImageDraw.Draw(im)
-    for ch in line:
-        d.text((pen, 6 * how.size), ch, font=f, fill=255, anchor="ls")
-        pen += f.getlength(ch) + 4 * SPACING
-    im = im.crop((0, 6 * how.size - 48, im.width, 6 * how.size + 12))
-    return np.asarray(im.resize((round(im.width / 4 * how.xscale), ROW), Image.LANCZOS)) / 255
-
-
 @functools.cache
 def picture(text, how):
-    """The lines of a text as ROWS x 256 pixels: 0 nothing, 1 black, 2 grey, 3 white. Letters with a black edge."""
-    face = np.zeros((ROWS, 256))
+    """The lines of a text as ROWS x 256 pixels: 0 nothing, 1 black, 3 white (2, grey, is free). Letters with a black edge."""
+    face = np.zeros((ROWS, 256), bool)
     lines = wrap(text, how)
     for k, line in enumerate(lines):
-        m = letters(line, how)
-        x, y = 128 - m.shape[1] // 2, 1 + ROW * (k + LINES - len(lines))  # one line stands in the lower place
-        face[y:y + m.shape[0], x:x + m.shape[1]] = np.maximum(face[y:y + m.shape[0], x:x + m.shape[1]], m)
+        m = gfx.pixel(line)
+        x, y = 128 - m.shape[1] // 2, 4 + ROW * (k + LINES - len(lines))  # one line stands in the lower place
+        face[y:y + m.shape[0], x:x + m.shape[1]] |= m
     edge = np.zeros_like(face)
     for dy in (-1, 0, 1):
         for dx in (-1, 0, 1):
-            edge = np.maximum(edge, np.roll(face, (dy, dx), (0, 1)))
-    return np.select([face > 0.66, face > 0.33, edge > 0.33], [3, 2, 1], 0).astype(np.uint8)
+            edge |= np.roll(face, (dy, dx), (0, 1))
+    return np.select([face, edge], [3, 1], 0).astype(np.uint8)
 
 
 def strips(pic):

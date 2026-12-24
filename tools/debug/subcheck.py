@@ -42,12 +42,12 @@ def differs(shot, pic, source):
     return float((np.abs(a - want[..., None]).max(2) > 24)[pic > 0].mean())
 
 
-def play(source, data):
+def play(source, data, discs):
     disc, name = scene(source)
     out = OUT / source
     shutil.rmtree(out, ignore_errors=True)
     r = subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"),
-                        str(ROOT / f"build/gatekeepers_en_disc{disc}.cue"), "--out", str(out),
+                        str(ROOT / discs / f"gatekeepers_en_disc{disc}.cue"), "--out", str(out),
                         "--script", str(ROOT / "tools/debug/warp.lua"), "--script", str(ROOT / "tools/debug/subs.lua"),
                         "--var", f"SCENE='{name}'", "--var", f"HEAD={int.from_bytes(data[8:12], 'little')}",
                         "--frames", "18000"], capture_output=True, text=True, encoding="utf-8",
@@ -77,6 +77,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("sources", nargs="*")
     ap.add_argument("--jobs", type=int, default=8)
+    ap.add_argument("--discs", default="build", help="folder of the discs, e.g. build/next while build/ is being played")
     a = ap.parse_args()
     todo = {subs.ORDER[k]: d for k, d in subs.files().items() if not a.sources or subs.ORDER[k] in a.sources}
     if set(a.sources) - set(todo):
@@ -84,7 +85,7 @@ def main():
     problems = []
     longest_first = sorted(todo, key=lambda s: -subs.unpack(todo[s])[-1][1] * (4 if s.startswith("MO") else 0.4))
     with ThreadPoolExecutor(a.jobs) as pool:
-        for bad, text in pool.map(lambda s: play(s, todo[s]), longest_first):
+        for bad, text in pool.map(lambda s: play(s, todo[s], a.discs), longest_first):
             print("\n".join([text, *bad]), flush=True)
             problems += bad
     print(f"subtitles in the game: {len(problems)} problems" if problems else "subtitles in the game: ok")
