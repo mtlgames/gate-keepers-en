@@ -58,6 +58,8 @@ Standing non-bugs, `ok`:
   close to the plate's corner, as in the original;
 - in `talk_*`: an empty box, or one with only the name, right after a tile of the same text: the portrait is changing;
 - a line that ends just under the shield icon, as long as every pixel of the last letter shows;
+- the tail of a g, j, p, q or y that touches the top of a capital in the line below (lines are 12 pixels apart): look for the
+  letter it belongs to before calling it a stray mark;
 - choices without a full stop (the Japanese has none), "B-But" beside "b-but", "senpai" as a common word in small letters,
   Specs' "-senpai" behind a full name (the Japanese has the plain word there), Yukino's pauses ("Ghosts, of the past?");
 - "Early M16", "Kimono Hem" and "Robo Punch" at the left end of the attack banner, "No entry" and the places at the left

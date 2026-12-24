@@ -208,6 +208,8 @@ No issue. The coloured sliver at the top edge in battles is there on the origina
   fixed: see there
 - [x] talk_story_06_06 - "a color anyone can tell is a toy at a glance"
   fixed: "so anyone can tell at a glance that they're toys."
+- [x] talk_story_06_06, seen again after that fix - a small mark above the C of "Course" (t_10536CE_3336_1)
+  ruled: the tail of the y of "lively" in the line above, looked at in the shot at full size; `boxpixels.py` finds no stray pixel
 - [x] talk_story_15_07 - a lone "I?" at the start of line 3
   fixed: the sentences changed places
 - [x] talk_story_18_02, 19_03, 19_08 - "fit as a fiddler", "ze high jump", "the captain", choices with a full stop
