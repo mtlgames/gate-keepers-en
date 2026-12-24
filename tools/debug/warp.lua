@@ -13,6 +13,9 @@
 --   SNAP=1 the viewer keeps a shot of each box | STRINGS='8001013C ...' the viewer shows these program strings
 --   UNLOCK=1 everything seen (option mode, clear save) | GOD=1 the party's HP stays full | STOP=1 end when reached
 --   KEYS_AFTER='6 circle;60 -' more keys after the scene's own
+--   GALLERY='A31616 9F7B00;A505 9E03' with VIEW=1 SNAP=1 in a story: a message box behind each group of script commands
+--     (A3 background, 9F portrait, A5 place, 9E speaker), one shot each: g_000.png, g_001.png ... (tools/tour.py)
+--   ATTACK='<hex>', ENEMY='<hex>' battle_attack: every attack and every enemy gets this name; the enemy's window is mid.png
 --   HEAP=1 fill the free heap at boot and log "HEAP low <address>", the lowest byte ever allocated, at the end
 
 local mem = PCSX.getMemPtr()
@@ -82,7 +85,7 @@ SCENES.story_menu = { story = 4, keys = ("6 circle;34 -;"):rep(8) .. "1000 -;6 c
 SCENES.story_menu_places = { story = 4, keys = SCENES.story_menu.keys .. "6 circle;120 -;" }
 SCENES.story_menu_moved = { story = 4, keys = SCENES.story_menu_places.keys .. "6 circle;700 -;" }  -- the way it leads
 for n = 0, 29 do SCENES[string.format("battle_%02d", n)] = { battle = n } end
-for n = 1, 28 do SCENES[string.format("card_%02d", n)] = { battle = n, state = 8, hold = 200 } end
+for n = 1, 28 do SCENES[string.format("card_%02d", n)] = { battle = n, state = 8, hold = 120 } end
 SCENES.battle_00.state, SCENES.battle_00.hold = 0x1E, 300  -- a four-minute movie, then talk without a fight
 SCENES.battle_29.after = FILE                                -- no fight: it goes on to the save screen
 for n = 1, 12 do SCENES[string.format("message_%02d", n)] = { title = 0, msg = n } end
@@ -96,6 +99,9 @@ local function tap(key, times) return ("6 " .. key .. ";14 -;"):rep(times or 1) 
 SCENES.name_typed = { title = 0, named = true, keys = "200 -;" .. tap("square", 6) .. tap("circle") .. tap("right", 2)
   .. tap("circle") .. tap("right", 2) .. tap("circle") .. "6 start;200 -;" .. tap("square", 6) .. tap("left") .. tap("circle")
   .. tap("left", 2) .. tap("circle") .. "6 start;100 -;" .. tap("left") .. tap("circle") .. "500 -;" }
+SCENES.name_no_last = { title = 0, keys = "200 -;" .. tap("square", 6) .. "6 start;120 -;" }
+SCENES.name_no_first = { title = 0, keys = "200 -;6 start;200 -;" .. tap("square", 6) .. "6 start;120 -;" }
+SCENES.name_cancel = { title = 0, keys = "200 -;6 cross;120 -;" }
 SCENES.save_ask = { save = 1, keys = "400 -;" }
 SCENES.save_files = { save = 1, keys = "400 -;6 circle;120 -;" }
 local SAVE = "400 -;6 circle;90 -;6 circle;90 -;6 up;40 -;6 circle;400 -;"
@@ -120,6 +126,7 @@ SCENES.option_chronicle = { title = 3, keys = OPT .. DOWN .. DOWN .. DOWN .. OK 
 SCENES.option_locked = { title = 3, locked = true, keys = OPT .. OK .. "120 -;" }  -- ??? for what wasn't seen
 SCENES.option_disc = { title = 3, keys = OPT .. OK .. "120 -;" .. DOWN:rep(20) .. OK .. "400 -;" }  -- on the other disc
 SCENES.option_movie_play = { title = 3, keys = OPT .. OK .. "120 -;" .. OK .. "900 -;" }
+SCENES.option_movie_special = { title = 3, keys = OPT .. OK .. "120 -;" .. DOWN:rep(29) .. OK .. "900 -;" }  -- MO32, disc 2: the last of the list, which stops there
 SCENES.option_chronicle_play = { title = 3, keys = OPT .. DOWN .. DOWN .. DOWN .. OK .. "160 -;" .. OK .. "900 -;" }
 for n = 0, 8 do  -- album: nine lists, each with its first and last picture
   local list = OPT .. DOWN .. OK .. "160 -;" .. DOWN:rep(n) .. OK .. "200 -;"
@@ -128,6 +135,22 @@ for n = 0, 8 do  -- album: nine lists, each with its first and last picture
   local bottom = list .. DOWN:rep(16)  -- the list stops at its end: おまけ1, then おまけ2, the character's profile page
   SCENES["album_" .. n .. "_extra"] = { title = 3, keys = bottom .. "6 up;40 -;" .. OK .. "200 -;" }
   SCENES["album_" .. n .. "_last"] = { title = 3, keys = bottom .. OK .. "200 -;" }
+end
+-- walks: many pictures from one boot. Every picture of an album list, opened from the first on; the list itself scrolled
+local SHOT = "0 shot;"
+for n = 0, 8 do
+  local walk = OPT .. DOWN .. OK .. "160 -;" .. DOWN:rep(n) .. OK .. "200 -;" .. SHOT
+  for _ = 1, n == 8 and 24 or 10 do walk = walk .. OK .. "190 -;" .. SHOT .. "6 cross;190 -;" .. SHOT .. DOWN end
+  SCENES["walk_album_" .. n] = { title = 3, keys = walk }
+end
+for name, at in pairs { movies = 0, chronicle = 3 } do
+  SCENES["walk_" .. name] = { title = 3, keys = OPT .. DOWN:rep(at) .. OK .. "160 -;" .. SHOT .. (DOWN:rep(4) .. SHOT):rep(8) }
+end
+-- the camera over each battle's map: it follows the cursor
+for n = 1, 28 do
+  local function go(way, times) return (("5 " .. way .. ";9 -;"):rep(4) .. "20 -;" .. SHOT):rep(times) end
+  SCENES[string.format("walk_map_%02d", n)] = { battle = n, keys = SHOT .. go("up", 4) .. go("right", 4) .. go("down", 8)
+    .. go("left", 8) .. go("up", 8) }
 end
 for n = 0, 7 do  -- songs play from disc 2
   SCENES["song_" .. n] = { title = 3, keys = OPT .. DOWN .. DOWN .. OK .. "160 -;" .. DOWN:rep(n) .. OK .. "900 -;" }
@@ -148,11 +171,20 @@ SCENES.battle_objective = { battle = 1, keys = "6 start;80 -;6 circle;160 -;" }
 SCENES.battle_members = { battle = 1, keys = "6 start;80 -;" .. DOWN .. "6 circle;160 -;" }
 SCENES.battle_phase_end = { battle = 1, keys = "6 start;80 -;6 up;40 -;6 circle;100 -;" }
 SCENES.battle_enemy_phase = { battle = 1, keys = "6 start;80 -;6 up;40 -;6 circle;100 -;6 left;40 -;6 circle;90 -;" }
+SCENES.battle_mission_start = { battle = 1, keys = SCENES.battle_enemy_phase.keys .. "380 -;" }  -- the banner of turn 2
 local TURN_2 = SCENES.battle_enemy_phase.keys .. "1400 -;" .. SCENES.battle_enemy_phase.keys  -- the enemies are in reach
 SCENES.battle_attack_units = { battle = 1, god = true, keys = TURN_2 .. "610 -;" }
 SCENES.battle_attack = { battle = 1, god = true, keys = TURN_2 .. "690 -;" }
+for n = 1, 3 do  -- the help of the menus' other entries
+  SCENES["battle_unit_menu_help_" .. n] = { battle = 1, keys = MOVE_MENU .. DOWN:rep(n) .. HELP }
+  SCENES["battle_radio_help_" .. n] = { battle = 14, gates = true, keys = MOVE_MENU .. DOWN:rep(n) .. HELP }
+  SCENES["battle_action_help_" .. n] = { battle = 14, unit = "13=8D", keys = ACT_MENU .. DOWN:rep(n) .. HELP }
+  if n < 3 then SCENES["battle_turn_help_" .. n] = { battle = 1, keys = "6 start;80 -;" .. DOWN:rep(n) .. HELP } end
+end
+for n = 1, 28 do SCENES[string.format("objective_%02d", n)] = { battle = n, keys = SCENES.battle_objective.keys } end
 SCENES.battle_items = { battle = 14, unit = "13=8D", keys = OK .. DOWN .. DOWN .. OK .. "40 -;" }
 SCENES.battle_items_help = { battle = 14, unit = "13=8D", keys = OK .. DOWN .. DOWN .. OK .. "40 -;" .. HELP }
+SCENES.battle_items_help_2 = { battle = 14, unit = "13=8D", keys = OK .. DOWN .. DOWN .. OK .. "40 -;" .. DOWN .. HELP }
 SCENES.battle_technique = { battle = 1, unit = "28=40 29=1", level = 60, keys = GATE_LIST .. "6 up;60 -;6 circle;80 -;6 circle;200 -;" }
 SCENES.battle_robo_help = { battle = 14, gates = true, keys = GATE_LIST .. "6 up;60 -;" .. HELP }
 SCENES.battle_robo_partner = { battle = 14, gates = true, keys = GATE_LIST .. "6 up;60 -;6 circle;100 -;" }
@@ -160,8 +192,9 @@ SCENES.battle_robo = { battle = 14, gates = true, keys = GATE_LIST .. "6 up;60 -
 SCENES.battle_robo_return = { battle = 14, gates = true, god = true, keys = SCENES.battle_robo.keys
   .. "6 cross;60 -;6 start;80 -;6 up;40 -;6 circle;100 -;6 left;40 -;6 circle;2400 -;" .. GATE_LIST .. "6 up;60 -;" .. HELP }
 SCENES.battle_sortie = { battle = 14, state = 201, hold = 100 }
+SCENES.battle_sortie_chosen = { battle = 14, state = 201, keys = "100 -;10 circle;60 -;10 right;60 -;10 circle;80 -;" }
 SCENES.battle_start = { battle = 1, state = 11, hold = 60 }
-SCENES.battle_won = { battle = 1, win = true, state = 61, hold = 40 }
+SCENES.battle_won = { battle = 1, win = true, state = 61, hold = 170 }  -- sparks gather into the banner
 SCENES.battle_lost = { battle = 1, lose = true, state = 61, hold = 40 }
 SCENES.battle_27_won = { battle = 27, win = true, after = STORY, hold = 900 }
 -- Techniques, their help and the status pages of the 9 members (0-8) and the Gate Robos (9, B-10; A is empty)
@@ -194,7 +227,7 @@ for id, at in pairs {
 } do
   SCENES[string.format("movie_%02d", id)] = { story = at[1], cmd = at[2], hold = id > 16 and 1800 or 900 }
 end
-SCENES.epilogue_alone = { story = 29, cmd = 194, hold = 900, mash = true }  -- the narration 11C0AC3, on the whole screen
+SCENES.epilogue_alone = { story = 29, cmd = 194, hold = 1020 }  -- the narration stands whole from 860 to 1080  -- the narration 11C0AC3, on the whole screen
 SCENES.staff_roll = { story = 29, cmd = 229, hold = 1500, mash = true }
 SCENES.staff_roll_end = { story = 29, cmd = 229, after = FILE, mash = true }
 
@@ -205,7 +238,14 @@ if scene then
 end
 
 ------------------------------------------------------------------------------------------------------------- helpers
-local function keys(s) for n, b in s:gmatch("(%d+) ([^;]+)") do L.press(b, tonumber(n)) end end
+local shots_at = {}                 -- frame -> number: "0 shot" among the keys takes shot_00.png, shot_01.png ... there
+local function keys(s)
+  local at, count = L.frame, 0
+  for n, b in s:gmatch("(%d+) ([^;]+)") do
+    if b == "shot" then shots_at[at] = count; count = count + 1
+    else L.press(b, tonumber(n)); at = at + tonumber(n) end
+  end
+end
 
 local since, held = -1, 0           -- mode and step now, frames in them with the file loader idle
 local bstate, bheld = -1, 0         -- battle state, frames in it
@@ -321,12 +361,23 @@ local function program_strings(out)
   end
 end
 
+-- GALLERY = "A31616 9F7B00;...": the commands of each group, then a box that waits
+local function gallery(out)
+  local page = 0
+  for group in GALLERY:gmatch("[^;]+") do
+    for b in group:gmatch("%x%x") do out[#out + 1] = tonumber(b, 16) end
+    ids[#out] = page
+    for _, b in ipairs { 0xB1, 0x2E, 0x2E, 0 } do out[#out + 1] = b end
+    page = page + 1
+  end
+end
+
 local function only_messages(base)
   local out, p = {}, base
   ids = {}
-  if STRINGS then program_strings(out) end
+  if STRINGS then program_strings(out) elseif GALLERY then gallery(out) end
   local face = {}  -- op -> where it last stood: 9E speaker, 9F portrait, A0 expression
-  while not STRINGS and u8(p) ~= 0xFF and not (AT and p - base > AT) do
+  while not (STRINGS or GALLERY) and u8(p) ~= 0xFF and not (AT and p - base > AT) do
     local op, e = u8(p), op_end(p)
     if not e then L.log("viewer: no size for op " .. op .. " at " .. (p - base)) break end
     if op == 0x9E or op == 0x9F or op == 0xA0 then face[op] = p end
@@ -374,10 +425,11 @@ local function view_story()
   if SNAP and at then
     local rows = 1
     for p = base + at + 1, after - 3, 2 do if u8(p) == 0xB1 and u8(p + 1) == 0xB1 then rows = rows + 1 end end
-    page, pages = 4 * math.min(pairs_left, 60) + 60, rows <= 3 and 1 or math.ceil(rows / 3) + 1
+    page, pages = 4 * math.min(pairs_left, 60) + (GALLERY and 240 or 60), rows <= 3 and 1 or math.ceil(rows / 3) + 1
   end
   if SNAP and at and waiting > 0 and waiting % page == 0 and waiting <= page * pages then
-    L.shot(string.format("t_1%02X%04X_%04X_%d.png", u16(STORY_NO) - 1, ids[at] % 0x10000, pc, waiting / page))
+    L.shot(GALLERY and string.format("g_%03d.png", ids[at])
+           or string.format("t_1%02X%04X_%04X_%d.png", u16(STORY_NO) - 1, ids[at] % 0x10000, pc, waiting / page))
   end
   if SNAP and waiting > 0 and waiting < page * pages then
     if waiting % page == 2 and waiting > page then L.press("circle", 4) end
@@ -433,6 +485,10 @@ local function view_battle()
 end
 
 -------------------------------------------------------------------------------------------------------------- battle
+local ATTACK_NAME = BW + 0x60F26  -- 0x62 bytes a record, 20 of them the name
+local ENEMY_NAME = 0x8014ECEE     -- battle 1 only: 0x82 bytes a record, 12 of them the name
+local function rename(a, hex) for i = 1, #hex / 2 do p8(a + i - 1, tonumber(hex:sub(2 * i - 1, 2 * i), 16)) end end
+
 local function battle(n)
   if u32(BW) ~= CTX then return end
   if u8(BW + 4) ~= bstate then bstate, bheld = u8(BW + 4), 0 end
@@ -458,6 +514,8 @@ local function battle(n)
   if quiet == 30 then
     for i = 0, scene.gates and 2 or -1 do p16(UNIT + i * UNIT_SIZE + 0x28, 0x140) end
     for o, v in (scene.unit or ""):gmatch("(%x+)=(%x+)") do p8(UNIT + tonumber(o, 16), tonumber(v, 16)) end
+    for i = 0, ATTACK and 34 or -1 do rename(ATTACK_NAME + 0x62 * i, ATTACK) end
+    for i = 0, ENEMY and 3 or -1 do rename(ENEMY_NAME + 0x82 * i, ENEMY) end  -- four records; drawing data stands behind them
   end
 end
 
@@ -530,6 +588,12 @@ L.on_frame(function(n)
       if scene.keys then keys(scene.keys) end
       if KEYS_AFTER then keys(KEYS_AFTER) end
       if stage ~= 1 then stage = 2 end
+    end
+    if shots_at[n] then L.shot(string.format("shot_%02d.png", shots_at[n])) end
+    if ENEMY and up_at then
+      local at = up_at
+      for t in SCENES.battle_attack_units.keys:gmatch("(%d+) ") do at = at + tonumber(t) end
+      if n == at then L.shot("mid.png") end
     end
     if (up_at or moved) and scene.mash and n % 30 == 0 then L.press("circle", 6) end
   end

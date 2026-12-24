@@ -47,4 +47,18 @@ One line each: the skill file it belongs in, then the fact.
 - pipeline.md §Build: iterating over a set of strings makes the build differ from run to run (hash seed): build twice and compare before the release step.
 - graphics.md §Checks: compare a drawn sheet with the game's frames pixel by pixel (`tools/debug/rollcheck.py`): two of 76 staff pages looked at by eye were right while names on others were rubbish.
 - pipeline.md §Checks: a test that never saw its bug proves nothing: put the bug back once (a staff-roll test looked for the wrong code and passed on the broken layout).
+- emulator-qa.md §Visual QA: `qa_gate.py` knows one built image a manifest: a game on two discs needs one manifest a disc.
+- emulator-qa.md §Text coverage: where no hook sees the texts, find them in the shots by the font's own pixels (`tools/debug/seen.py`, 2 s a shot): any one ink colour, exact shape. It can't see half-transparent banners or text over a picture.
+- emulator-qa.md §Text coverage: the uncovered list is worth reading line by line: "never shown" was a real loss once (line 14 of a narration that the game drops; the box limit had counted the original's closing line break as a line).
+- pipeline.md §Width gate: take the limit of a list row from where the row ends on the screen, not from the cells the game reads: five album titles ran over the scroll bar and passed the gate.
+- emulator-qa.md §Debug tool: a warp that walks a list with n presses can lose one: press more often than needed where the list stops at its end, and compare the pair with the original (a wrong movie was reviewed otherwise).
+- emulator-qa.md §Debug tool: before a hook renames records in RAM, count the records: behind the four units of a battle stood drawing data, and a test name in it looked like a crash of the text.
+- graphics.md §Checks: map geometry can draw a part of a texture twice ("SA SAKURA COLOR"): look at a redrawn sign in the map, not on its sheet.
+- graphics.md §Edit: when a redraw changes a piece's width, look for an x table beside the width table: titles stayed where the Japanese began.
+- pipeline.md §Extract: a date or number can hold a "not known" value (99): the code that writes it anew needs that case too.
+- emulator-qa.md §Hooks: ten emulators and ten picture workers together run out of 16 GB: draw sheets after the tour, with six.
 - emulator-qa.md §Hooks: `--var FRAMES=` is refused by emu.py (its own global); a tour's 8 GB of savestates fit into 0.8 GB with `compact /c /s:FOLDER` on Windows; a full disk shows as a scene_states.py traceback.
+- graphics.md §Survey: a drawn sound effect (ゴー as four red strokes beside a flame) was filed as "no writing" in the survey; the visual-QA reviewer reported it twice before anyone looked. Search a survey's pictures for hand-drawn strokes near fire, speed lines and impacts, and look at every "might be Japanese" note.
+- graphics.md §Edit: one drawing can serve two layouts (Yes/No in a cursor and in a list): before centring it, list every routine that draws the piece.
+- emulator-qa.md §Visual QA: a second full round with the original beside each picture found about 20 more real points, some made by the fixes of the first; plan for two rounds.
+- pipeline.md §Insert: a text that grows can move and its pointer with it: the write-range check then names the pointer's place, not the text's.

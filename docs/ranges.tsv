@@ -64,6 +64,7 @@ program	8003F330-8003F339	address of a string that has moved
 program	8003F39C-8003F3A5	address of a string that has moved
 program	8003F408-8003F411	address of a string that has moved
 program	8003F588-8003F591	address of a string that has moved
+program	800448D0-800448D7	pointer to the banner "Mission Start", which stands in the new text area (longer than its old place)
 program	8004511C-8004512B	battle text: size of the texture from a variable
 program	800455DC-800455DF	battle text: size of the texture from a variable
 program	8004568C-8004568F	battle text: size of the texture from a variable
@@ -84,6 +85,8 @@ program	80066C08-80066C0B	story: size of the texture, date and place
 program	80066C64-80066C9C	story: size of the texture, date and place
 program	80067E6C-80067E73	subtitles: hooks in the movie player and the voice player
 program	80068094-80068096	subtitles: hooks in the movie player and the voice player
+program	80068A58-80068A5B	staff roll: y of the first line, left column
+program	80068AA0-80068AA3	staff roll: y of the first line, right column
 program	80068DB0-80068DB7	staff roll: proportional letters
 program	80069C4C-80069C8B	staff roll: proportional letters
 program	8006A1FC-8006A1FE	subtitles: hooks in the movie player and the voice player
@@ -125,7 +128,7 @@ program	800CD4E0-800CD4F3	the engine's own words, in the places of names that ha
 program	800CD520-800CD523	short strings and pointers to strings
 program	800CD57C-800CD5A7	short strings and pointers to strings
 program	800CD8AC-800CD8B7	short strings and pointers to strings
-program	800CD924-800CDAB7	file screen: the pieces of each message
+program	800CD924-800CDABF	file screen: the pieces of each message; option mode: width, place on the sheet and x of the song titles
 archive	0/1-2	letters; character table with the payload in front of it (asm/text.asm)
 archive	0/9-10	name entry: the pages of letters
 archive	14/0-29	battle scripts
@@ -136,12 +139,12 @@ archive	10/3,7,29,31,33,35	pictures redrawn in English (docs/re/graphics.md)
 archive	15/0-28	pictures redrawn in English (docs/re/graphics.md)
 archive	20/0,3	pictures redrawn in English (docs/re/graphics.md)
 archive	23/0	pictures redrawn in English (docs/re/graphics.md)
-archive	24/1-2,6,8,11,23,28,32,35,37,40,45,49,51-67	pictures redrawn in English (docs/re/graphics.md)
+archive	24/1-2,6,8,11,23,28,32,34-35,37,40,45,49,51-67	pictures redrawn in English (docs/re/graphics.md)
 archive	25/0-7	pictures redrawn in English (docs/re/graphics.md)
 archive	26/1	pictures redrawn in English (docs/re/graphics.md)
 archive	30/2,7,18,21,25,31,43	pictures redrawn in English (docs/re/graphics.md)
 archive	31/0,3-5,7,9,29	pictures redrawn in English (docs/re/graphics.md)
-archive	32/1-2,6,8,11,23,28,32,35,37,40,45,49,51-67	pictures redrawn in English (docs/re/graphics.md)
+archive	32/1-2,6,8,11,23,28,32,34-35,37,40,45,49,51-67	pictures redrawn in English (docs/re/graphics.md)
 archive	34/0-4	pictures redrawn in English (docs/re/graphics.md)
 movie	MO00	titles in the picture (tools/movietext.py)
 movie	MO01	titles in the picture (tools/movietext.py)

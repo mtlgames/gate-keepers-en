@@ -18,6 +18,7 @@ ROWS = ["save-messages", "file-select-ui", "file-select-titles"]
 U, V, W, COUNT = 0x80015DA4, 0x80015DF4, 0x80015E44, 79
 MIDDLE, LEFT = 152, 64  # the window's middle; the left edge of the text beside the face
 YES, NO, YES2, NO2 = 1, 2, 57, 58  # Yes and No keep their pieces and places: the cursor is drawn there by code
+CURSOR = {"Yes": 4, "No": 12}  # to the middle of the cursor, which is as wide as the Japanese words: 24 and 36
 REMOVE = 97, ["Don't remove", "the memory card."]
 BLOCKS = 81, ["There aren't enough free blocks"]
 
@@ -113,6 +114,9 @@ def messages(program):
     for k in range(COUNT):
         for table, value in zip((U, V, W), rects[what[k]] if what[k] else (255, 0, 0)):
             gfx.poke(program, table + k, [value])
+    for k, t in ((YES2, "Yes"), (NO2, "No")):  # these two stand in lists, under the question's left edge
+        gfx.poke(program, U + k, [rects[t][0] + CURSOR[t]])
+        gfx.poke(program, W + k, [rects[t][2] - CURSOR[t]])
 
     def get(table, n):
         return list(program[arc.off(table):arc.off(table) + n])
@@ -159,8 +163,7 @@ def draw_messages(p):
     p.fill((0, 0, 256, 156), 0)
     for box in ((192, 200, 28, 14), (220, 201, 36, 13), (192, 216, 64, 14), (0, 216, 56, 14)):
         p.fill(box, 0)
-    # Yes and No stand in the middle of the cursor, which is as wide as the Japanese words
-    before = {"Yes": 4, "No": 5} | {FIXED[k]: pad for k, pad in PAD.items()}
+    before = CURSOR |{FIXED[k]: pad for k, pad in PAD.items()}
     at = sheet()
     for t in cells():
         p.mask(gfx.pixel(t), at[t][0] + before.get(t, 0), at[t][1] + 1, 1)

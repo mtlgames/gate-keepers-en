@@ -401,7 +401,7 @@ draw_cells_return:
 	addiu	sp, sp, 0x28
 
 ; ---- write_date(year of Showa, month, day) > v0 = "Apr 21, 1969"; without a month or day only the year ----
-; The gaps are three pixels like a space, but two in March and May: so the widest, "May 30, 1969", is just 60 pixels.
+; The gaps are three pixels like a space, but two in May and from March 20 on: so the widest, "May 30, 1969", is just 60 pixels.
 write_date:
 	la	v0, date_text
 	li	t0, 0x01010101
@@ -424,14 +424,18 @@ write_date:
 	lbu	t3, 1(t1)
 	lbu	t4, 2(t1)
 	li	t5, 0x06		; "move on by the next byte's pixels"
-	addiu	t6, a1, -3
-	andi	t6, t6, 0xFD		; 0 for months 3 and 5
-	sltiu	t6, t6, 1
-	xori	t6, t6, 3		; 2 for those, else 3
 	sb	t2, 0(t0)
 	sb	t3, 1(t0)
 	sb	t4, 2(t0)
 	sb	t5, 3(t0)
+	xori	t6, a1, 5
+	sltiu	t6, t6, 1		; 1 in May
+	xori	t3, a1, 3
+	sltiu	t2, a2, 20
+	or	t3, t3, t2
+	sltiu	t3, t3, 1		; 1 from March 20 on
+	or	t6, t6, t3
+	xori	t6, t6, 3		; 2 for those, else 3
 	sb	t6, 4(t0)
 	li	t3, 10
 	divu	a2, t3
@@ -445,19 +449,24 @@ write_date:
 @@ones:
 	addiu	t2, t2, '0'
 	sb	t2, 0(t0)
+	sltiu	t1, a2, 10		; a day of one digit leaves room for three pixels in every month
+	or	t6, t6, t1
 	li	t1, ','
 	sb	t1, 1(t0)
 	sb	t5, 2(t0)
 	sb	t6, 3(t0)
 	addiu	t0, t0, 4
 @@year:
-	addiu	a0, a0, 25		; Showa 1 = 1926
-	li	t3, 10
-	divu	a0, t3
 	li	t1, '1'
 	sb	t1, 0(t0)
 	li	t1, '9'
 	sb	t1, 1(t0)
+	li	t3, 99			; not known: Yukino Hojo's
+	beq	a0, t3, @@unknown
+	li	t1, '?'
+	addiu	a0, a0, 25		; Showa 1 = 1926
+	li	t3, 10
+	divu	a0, t3
 	mflo	t1
 	mfhi	t2
 	addiu	t1, t1, '0'
@@ -465,6 +474,10 @@ write_date:
 	sb	t1, 2(t0)
 	jr	ra
 	sb	t2, 3(t0)
+@@unknown:
+	sb	t1, 2(t0)
+	jr	ra
+	sb	t1, 3(t0)
 
 ; ---- status_date(battle work area, member): the birthday, in place of three numbers between labels ----
 status_date:

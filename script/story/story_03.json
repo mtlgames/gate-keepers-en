@@ -472,7 +472,7 @@
   "kind": "message",
   "speaker": "メガネ",
   "jp": "あ、申し遅れやした！　あっしは１年生で、イージスの補給部隊に所属する、[nl]メガネでヤンス！　以後お見知りおきを！",
-  "en": "Oh, beg pardon! Yours truly is a 1st year in the A.E.G.I.S. Supply Unit. Specs is the name! Pleased to make your acquaintance!"
+  "en": "Oh, beg pardon! Yours truly is a first-year in the A.E.G.I.S. Supply Unit. Specs is the name! Pleased to make your acquaintance!"
  },
  {
   "id": "1021283",
@@ -604,14 +604,14 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（ルリっぺと操ちゃんがオレと同じ２年。[nl]かおるちゃんが１年。[nl]麗子さんが３年だったよな、たしか……）",
-  "en": "(Rurippe and Misao-chan are 2nd years like me. Kaoru-chan's a 1st year, and Reiko-san's a 3rd year, I think...)"
+  "en": "(Rurippe and Misao-chan are second-years like me. Kaoru-chan's a first-year, and Reiko-san's a third-year, I think...)"
  },
  {
   "id": "1021825",
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（この１年生の教室には、[nl]近衛かおるちゃんがいるはずだ）",
-  "en": "(Kaoru Konoe-chan should be here in this 1st year classroom.)"
+  "en": "(Kaoru Konoe-chan should be here in this first-year classroom.)"
  },
  {
   "id": "1021881",
@@ -653,7 +653,7 @@
   "kind": "message",
   "speaker": "近衛かおる",
   "jp": "えっと、たしか先輩は２年生だから、[nl]ほかの高校から、[nl]この学校に転校して来たんですよね。",
-  "en": "Umm, you're a 2nd year, Senpai, so you must have transferred here from another high school, right?"
+  "en": "Umm, you're a second-year, Senpai, so you must have transferred here from another high school, right?"
  },
  {
   "id": "1021A2E",
@@ -785,7 +785,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（２年生の教室。つまりオレの教室だ。[nl]同じ２年のルリっぺと操ちゃんは、[nl]オレのクラスメートってことになる）",
-  "en": "(The 2nd year classroom. In other words, mine. Rurippe and Misao-chan are 2nd years too, so that makes them my classmates.)"
+  "en": "(The second-year classroom. In other words, mine. Rurippe and Misao-chan are second-years too, so they're my classmates.)"
  },
  {
   "id": "1021FB3",
@@ -1196,7 +1196,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "（うん。ここが３年生の教室だな。[nl]ここに、朝霧麗子さんがいるはずだ）",
-  "en": "(Yep. This is the 3rd year classroom. Reiko Asagiri-san should be here.)"
+  "en": "(Yep. This is the third-year classroom. Reiko Asagiri-san should be here.)"
  },
  {
   "id": "1022C60",
@@ -1300,7 +1300,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "そうは言っても、先輩は先輩です。[nl]年下の２年生相手に、[nl]ペコペコすることないですよ。",
-  "en": "Even so, a senpai is a senpai. You don't have to bow to a 2nd year who's younger than you."
+  "en": "Even so, a senpai is a senpai. You don't have to bow to a second-year who's younger than you."
  },
  {
   "id": "1023066",

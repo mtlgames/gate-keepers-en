@@ -211,11 +211,11 @@ def facts(pic, voice, values, edges):
         parts = wrap(value, room - INDENT, room - int(width(head) + 1))
         lines.append((left, head + parts[0]))
         lines += [(left + INDENT, line) for line in parts[1:]]
-    pitch = min(PITCH, (bh - 2 * MARGIN - 13) // (len(lines) - 1))
+    pitch = min(PITCH, (bh - 2 * MARGIN - 13) / (len(lines) - 1))
     if pitch < 11:
         raise ValueError(f"{pic.key}: {len(lines)} rows of facts don't fit")
     for k, (x, text) in enumerate(lines):
-        write(pic, text, x, by + MARGIN + 10 + k * pitch, FACTS)
+        write(pic, text, x, by + MARGIN + 10 + int(k * pitch), FACTS)
 
 
 def story(pic, paragraphs, edges):

@@ -25,14 +25,14 @@ command	px	72	work/qa/shots/box_command.png	battle_unit_menu: the unit and actio
 command help	px	120	work/qa/shots/box_command_help.png	battle_unit_menu_help: 4 lines
 turn menu	px	84	work/qa/shots/box_turn_menu.png	battle_turn_menu: 3 entries
 end of phase	px	120	work/qa/shots/box_end_of_phase.png	battle_phase_end: a question and yes, no
-battle banner	px	84	work/qa/shots/box_battle_banner.png	battle_enemy_phase: 108 px for the enemy's turn; battle start 84
+battle banner	px	108	work/qa/shots/box_battle_banner.png	battle_enemy_phase: nine cells for both turns, spaces in front centre the text
 sortie prompt	px	96	work/qa/shots/box_sortie_prompt.png	battle_sortie: 3 rows of 8 cells
 name entry prompt	px	84	work/qa/shots/box_name_entry_prompt.png	name_confirm: two rows, 84 to 120 px
 default name	px	36	work/qa/shots/box_default_name.png	name_entry: given name and surname, one letter a cell, five each (60 px)
 save title	none	21	work/qa/shots/box_save_title.png	save_done: full-width characters behind "Gate Keep". Only the console's own card screen shows it, and the emulator can't: the shot is the finished save, boxcheck.py --shots reads the title back from its card (64 bytes, 32 characters)
 option	px	36	work/qa/shots/box_option.png	option_locked: ??? for what was not seen yet
 movie title	px	156	work/qa/shots/box_movie_title.png	option_movies
-picture title	px	156	work/qa/shots/box_picture_title.png	album_0: titles in a member's album
+picture title	px	118	work/qa/shots/box_picture_title.png	album_2: titles in a member's album; the row ends at 120, the scroll bar stands behind it
 album name	px	120	work/qa/shots/box_album_name.png	option_album: the members, to choose an album
 chapter title	px	156	work/qa/shots/box_chapter_title.png	option_chronicle
 disc message	px	144	work/qa/shots/box_disc_message.png	song_stop: "stop playing?"; the two others have the same box, the game shows an image for the wrong disc

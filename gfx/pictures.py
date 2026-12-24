@@ -3,7 +3,7 @@ import numpy as np
 
 import gfx
 
-ROWS = ["health-poster", "doodle", "magazine", "all-clear"]
+ROWS = ["health-poster", "doodle", "magazine", "flame", "all-clear"]
 
 # 3x5 capitals for the poster's small lines, row by row.
 SMALL = {
@@ -55,16 +55,36 @@ def doodle(p):
         ink &= a[:, :, 2] - a[:, :, 0] < 16  # not the plane
         p.px[y:y + h, x:x + w][ink] = gfx.word((240, 240, 240))
     ink = (78, 50, 42)
-    write(p, "Airplane", 186, 13, "PatrickHand-Regular", 13, ink, weight=0.3, width=35)
-    write(p, "Captain", 283, 68, "PatrickHand-Regular", 14, ink, weight=0.3, width=36)
+    write(p, "Airplane", 187, 13, "PatrickHand-Regular", 13, ink, weight=0.3, width=32)
+    write(p, "Captain", 285, 71, "PatrickHand-Regular", 13, ink, weight=0.3, width=30)
 
 
 def magazine(p):
     # the title only; the 6 stays
     p.heal((104, 129, 57, 12), ink=lambda a: (a[:, :, 2] < 170) & (a.sum(2) < 560), grow=1, grain=2.0)
-    grey = gfx.letters("MOTOR GRAPHIC", "SairaExtraCondensed-Bold", 12, slant=0.2, smooth=True, width=54)
+    grey = gfx.letters("MOTOR GRAPHIC", "SairaExtraCondensed-Bold", 12, slant=0.2, smooth=True, width=57)
     p.blend(grey, 105, 130, (88, 98, 34))
     p.blend(grey, 105, 130, (88, 98, 34), strength=0.4)
+
+
+def flame(p):
+    """ゴー, drawn in red up the left side of a flame. Below it runs a pipe: what a stroke hides is as it is 27 pixels
+    further left and 8 higher, along the pipe."""
+    a = p.rgb(px=p.jp).astype(int)
+    red = (a[:, :, 0] - a[:, :, 1] > 12) & (a[:, :, 0] - a[:, :, 2] > 8)
+    near = np.zeros(red.shape, bool)
+    near[41:76, 43:74] = True
+    near[64:76, 69:74] = False       # the flame's tip
+    for y in range(13, 52):          # the long stroke, from its foot at 67, 49 to 98, 15
+        x = round(np.interp(y, (15, 25, 36, 49), (97, 87, 77, 67)))
+        near[y, x - 5:x + 6] = True
+    ys, xs = np.nonzero(red & near)
+    for y, x in {(y + j, x + i) for y, x in zip(ys, xs) for j in (-1, 0, 1) for i in (-1, 0, 1)}:
+        p.px[y, x] = p.jp[y - 10, x] if y < 50 and x < 60 else p.jp[y - 8, x - 27]  # the two dots stand on plain white
+    m = gfx.letters("FWOOSH", "PatrickHand-Regular", 19, smooth=True, spacing=1, width=68)
+    turned = np.asarray(gfx.Image.fromarray(m).rotate(49, gfx.Image.BICUBIC, expand=True))
+    turned = np.minimum(turned.astype(int) * 3 // 2, 255).astype(np.uint8)
+    p.blend(turned, 40, 13, (126, 20, 28))
 
 
 def all_clear(p):
@@ -80,4 +100,5 @@ def draw(open_):
     health_poster(open_(32, 8))
     doodle(open_(32, 23))
     magazine(open_(32, 32))
+    flame(open_(32, 34))
     all_clear(open_(32, 67))

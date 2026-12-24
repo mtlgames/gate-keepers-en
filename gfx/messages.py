@@ -10,10 +10,10 @@ import gfx
 ROWS = ["title-messages"]
 BLOB_AT, HOOK, SKIP = 0x80072BFC, 0x800738A4, 0x80072BF4
 
-FONT, SIZE, XSCALE, HIGH = "SairaExtraCondensed-SemiBold", 21, 0.67, 20
+FONT, SIZE, XSCALE, HIGH = "SairaExtraCondensed-SemiBold", 21, 0.66, 20
 RAMP = range(1, 16)
 ANYWAY = ["You won't be able to save during the game.", "Start the game anyway?"]
-INSERT = "Please insert DISC 1."
+INSERT = "Please insert DISC  1."  # one space of this narrow font is hardly seen before a 1
 # message: its lines, and the pieces (quads) the game links into the frame for it
 MESSAGES = {
     1: (["There is no memory card in slot 1.", *ANYWAY], [3, 4, 8, 9, 16, 18]),

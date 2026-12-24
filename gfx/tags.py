@@ -98,7 +98,7 @@ def draw(open_):
     surname(p, "KONOE", (119.5, 129.5), 13, 28, [(103, 123, 17, 13), (120, 124, 14, 11)], angle=2,
             colour=(70, 66, 74), weight=0.4, keep=lambda x, y: x > 102.5 + (y - 123) * 0.5)
     p = open_(32, 37)
-    surname(p, "IKUSAWA", (74.5, 98), 10, 24, [(64, 90, 22, 15)], angle=29, colour=(84, 80, 92), weight=0.5)
+    surname(p, "IKUSAWA", (74.5, 98), 10, 24, [(64, 90, 22, 15)], angle=29, colour=(84, 80, 92))
     surname(p, "SAKIMORI", (189, 104), 13, 30, [(176, 94, 15, 17), (188, 100, 13, 17)], angle=30,
             colour=(84, 80, 92), weight=0.5)
     surname(open_(32, 45), "SAKIMORI", (220.5, 158.5), 10, 22, [(214, 151, 17, 13)], angle=28, colour=(56, 52, 62),

@@ -25,6 +25,7 @@ jet-sheet	32/11	picture	Spec tables of the DF-104D and callouts, ゲートキー
 doodle	32/23	picture	ひこうき / たいちょう	Hand-drawn labels
 robot-sheet	32/28	picture	ゲートキーパーズ mark	Tables are already English
 magazine	32/32	picture	モーターグラフィック ６	Magazine cover
+flame	32/34	picture	ゴー	Sound of the fire, drawn in red beside the flame; missed in the survey, found by the visual QA
 world-map	32/35	picture	Map captions	Staff names on it are already English
 battleship-sheet	32/40	picture	Spec table and a paragraph of text, ゲートキーパーズ mark	Small type
 plan-photo	32/49	picture	完成予想図	Caption over a photo
@@ -59,7 +60,7 @@ none-option-sprites	23/1	none	-	Character sprites
 none-option-art	26/5,8	none	-	-
 none-backgrounds	30/8-14,16-17,19-20,22-23,26-30,32,34,36,38-42,44-45	none	-	Numbers and English only (FAN AMERICAN)
 none-character-art	31/12,14,16-23,25-27	none	-	-
-none-event-pictures	32/0,3-5,7,9-10,13-14,16,19-22,24,26-27,29-31,34,36,38-39,41-44,48,50	none	-	Photos in the round screen and scenes without writing; 32/46 has English on its blackboard
+none-event-pictures	32/0,3-5,7,9-10,13-14,16,19-22,24,26-27,29-31,36,38-39,41-44,48,50	none	-	Photos in the round screen and scenes without writing; 32/46 has English on its blackboard
 none-effects	40/1,4-69	none	-	Battle effects; 40/0, 2 and 3 are the same kind with a header the parser rejects
 movie-opening	MO00	movie	Staff credits through the whole song, ゲートキーパーズ logo, 製作 角川書店 ESP GONZO	D3: English. MO32 is the same movie without credits: a clean source for new titles
 movie-prologue	MO01	movie	Subtitles under the English-language radio talk; それと同じ頃 / 日本は… / 昭和四十四年 三月十二日	Burned in; -VIETNAM- 1969 is already English

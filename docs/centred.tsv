@@ -1,0 +1,71 @@
+# Boxes whose text stands in the middle: tools/check_qa.py measures them with the skill's inkbox.py on the shots of tools/tour.py
+# shot under work/qa/run/	x,y,w,h	tolerance	more options	what it is
+en/1/message_01/final.png	52,150,536,150	8	--ink 213,197,172 --diff 40	title message 1 (640 pixels wide)
+en/1/message_02/final.png	52,150,536,150	4	--ink 213,197,172 --diff 40	title message 2 (640 pixels wide)
+en/1/message_03/final.png	52,150,536,150	4	--ink 213,197,172 --diff 40	title message 3 (640 pixels wide)
+en/1/message_04/final.png	52,150,536,150	4	--ink 213,197,172 --diff 40	title message 4 (640 pixels wide)
+en/1/message_05/final.png	52,150,536,150	4	--ink 213,197,172 --diff 40	title message 5 (640 pixels wide)
+en/1/message_06/final.png	52,150,536,150	4	--ink 213,197,172 --diff 40	title message 6 (640 pixels wide)
+en/1/message_07/final.png	52,150,536,150	4	--ink 213,197,172 --diff 40	title message 7 (640 pixels wide)
+en/1/message_08/final.png	52,150,536,150	4	--ink 213,197,172 --diff 40	title message 8 (640 pixels wide)
+en/1/message_09/final.png	52,150,536,150	4	--ink 213,197,172 --diff 40	title message 9 (640 pixels wide)
+en/1/message_10/final.png	52,150,536,150	4	--ink 213,197,172 --diff 40	title message 10 (640 pixels wide)
+en/1/message_11/final.png	52,150,536,150	4	--ink 213,197,172 --diff 40	title message 11 (640 pixels wide)
+en/1/message_12/final.png	52,150,536,150	4	--ink 213,197,172 --diff 40	title message 12 (640 pixels wide)
+en/1/card_01/final.png	10,60,300,120	5		title card 1
+en/1/card_02/final.png	10,60,300,120	5		title card 2
+en/1/card_03/final.png	10,60,300,120	5		title card 3
+en/1/card_04/final.png	10,60,300,120	5		title card 4
+en/1/card_05/final.png	10,60,300,120	5		title card 5
+en/1/card_06/final.png	10,60,300,120	5		title card 6
+en/1/card_07/final.png	10,60,300,120	5		title card 7
+en/1/card_08/final.png	10,60,300,120	5		title card 8
+en/1/card_09/final.png	10,60,300,120	5		title card 9
+en/1/card_10/final.png	10,60,300,120	5		title card 10
+en/1/card_11/final.png	10,60,300,120	5		title card 11
+en/1/card_13/final.png	10,60,300,120	8		title card 13
+en/1/card_14/final.png	10,60,300,120	5		title card 14
+en/1/card_15/final.png	10,60,300,120	5		title card 15
+en/1/card_17/final.png	10,60,300,120	5		title card 17
+en/1/card_18/final.png	10,60,300,120	5		title card 18
+en/1/card_19/final.png	10,60,300,120	5		title card 19
+en/1/card_20/final.png	10,60,300,120	5		title card 20
+en/1/card_21/final.png	10,60,300,120	5		title card 21
+en/1/card_22/final.png	10,60,300,120	5		title card 22
+en/1/card_23/final.png	10,60,300,120	5		title card 23
+en/1/card_24/final.png	10,60,300,120	5		title card 24
+en/1/card_25/final.png	10,60,300,120	5		title card 25
+en/2/card_26/final.png	10,60,300,120	5		title card 26
+en/2/card_27/final.png	10,60,300,120	5		title card 27
+en/2/card_28/final.png	10,60,300,120	5		title card 28
+en/2/song_0/final.png	10,165,300,30	3	--ink 255,131,205	title of song 0
+en/2/song_1/final.png	10,165,300,30	3	--ink 255,131,205	title of song 1
+en/2/song_2/final.png	10,165,300,30	3	--ink 255,131,205	title of song 2
+en/2/song_3/final.png	10,165,300,30	3	--ink 255,131,205	title of song 3
+en/2/song_4/final.png	10,165,300,30	3	--ink 255,131,205	title of song 4
+en/2/song_5/final.png	10,165,300,30	3	--ink 255,131,205	title of song 5
+en/2/song_6/final.png	10,165,300,30	3	--ink 255,131,205	title of song 6
+en/2/song_7/final.png	10,165,300,30	3	--ink 255,131,205	title of song 7
+en/1/save_ask/final.png	116,110,34,9	3	--ink 0,0,0 --diff 60	Yes in the cursor
+en/1/save_delete/final.png	160,119,36,12	3	--ink 0,0,0 --diff 60	No in the cursor
+en/1/save_leave/final.png	160,119,36,12	3	--ink 0,0,0 --diff 60	No in the cursor
+en/1/battle_phase_end/final.png	184,84,34,11	3	--ink 0,0,0 --diff 60	No in the cursor
+en/1/battle_enemy_phase/final.png	99,87,121,15	4	--ink 120,0,30	Invader Attack
+en/1/battle_mission_start/final.png	99,87,121,15	4	--ink 57,41,189 --diff 40	Mission Start
+en/1/battle_technique/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of the attack
+en/1/battle_attack/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of the attack
+names/04/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/10/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/16/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/22/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/28/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/34/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/40/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/46/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/52/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/58/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/64/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/70/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/76/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/82/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack
+names/88/final.png	99,36,121,14	3	--ink 0,0,0 --diff 60	name of an attack

@@ -1,8 +1,7 @@
 """Textures of the battle maps, group 10 (256x256, 256 colours, eight palettes; a map uses only some of them).
 
-Parts left in Japanese inside redrawn rows: the two labels cut off beside the runners' boxes of the scoreboard (10/33,
-one 8-pixel character each; what words they end cannot be told), the upright platform sign (10/7, 4-pixel characters),
-the vending machine fronts (10/7), the round bus stop and its timetable and the destination boards of the buses (10/31).
+Parts left in Japanese inside redrawn rows: the upright platform sign (10/7, 4-pixel characters), the
+vending machine fronts (10/7), the round bus stop and its timetable and the destination boards of the buses (10/31).
 """
 import numpy as np
 from PIL import Image, ImageFilter
@@ -135,7 +134,8 @@ def shops(open_):
         s = Sheet(open_(10, i))
         s.paper((134, 50, 4, 12), [139, 140])
         sign = s.sign((137, 52, 39, 9))
-        s.paint(sign, dots("GONZO BOOKS", TALL), 135, 52)
+        narrow = {**TALL, "N": "110 101 101 101 101 101 101"}  # the board ends at 175: a column stays free on both sides
+        s.paint(sign, dots("GONZO BOOKS", narrow, space=1), 135, 52)
     sign = s.sign((193, 3, 51, 8))  # s: 10/29
     s.paint(sign, dots("SADO LIQUORS", TALL), y=3)
 
@@ -173,7 +173,12 @@ def stadium(open_):
     s.paint(strip, dots("GO FOR IT!", SMALL), 134, 75)
     s.paint(strip, dots("SPOVITAN D", TALL), 174, 73)
 
-    s.paint(s.sign((130, 85, 62, 14), polarity=1, step=24), smooth("SAKURA COLOR", 11, 59), y=88)
+    # one blurred character each beside two name boxes, read as 主 and 塁 (a guess): the plate umpire, the base umpires
+    for y, text in ((8, "PU"), (22, "BU")):
+        s.paint(s.sign((128, y, 8, 11), polarity=1, step=30), dots(text, TALL), 128, y + 2)
+
+    # the game draws the strip left of x = 142 twice: no letter may stand there (it read "SA SAKURA COLOR")
+    s.paint(s.sign((130, 85, 62, 14), polarity=1, step=24), smooth("SAKURA COLOR", 11, 48), 143, 88)
     s.paint(s.sign((128, 110, 64, 13), polarity=1, step=24), smooth("CHOCOLATE", 11, 60, 1.2), y=111)
     s.paint(s.sign((202, 139, 22, 10), polarity=1, step=30), dots("GATE", TALL), y=140)
     s.paint(s.sign((128, 219, 106, 11), polarity=1, step=30), smooth("KEEPERS VS INVADER ARMY", 11, 103))
@@ -197,17 +202,17 @@ def circuit(open_):
 
     blue = s.rgb[0][:, 2] - s.rgb[0][:, 0]
     jell = s.sign((23, 225, 39, 12),ink=lambda old: blue[old] > 14)
-    s.paint(jell, dots("SUPER JELL", {**TALL, "L": "10 10 10 10 10 10 11"}), 27, 228)
+    s.paint(jell, dots("SUPER JELL", {**TALL, "L": "10 10 10 10 10 10 11"}), 25, 228)
     burnt = (s.light[p.jp] < 45) & (blue[p.jp] < 14)
     second = s.sign((23, 241, 39, 12),ink=lambda old: blue[old] > 14, keep=burnt)
-    s.paint(second, dots("SUPER", TALL), 27, 244, colour=jell[1])
+    s.paint(second, dots("SUPER", TALL), 25, 244, colour=jell[1])
 
     coke = s.sign((92, 225, 34, 13), step=22)
     s.paint(coke, dots("KOKE-COLA", {**TALL, "L": "10 10 10 10 10 10 11"}), y=229)
 
     # the plate that repeats round the pit building; by its strokes デンソープラグ, best guess
     plate = s.sign((1, 183, 22, 8), ink=lambda old: s.red[old] > 14)
-    s.paint(plate, dots("DENSO", TALL), y=183)
+    s.paint(plate, dots("DENSO", TALL), y=183, colour=np.array([[136.0, 8.0, 16.0]]))  # the strokes' darkest red: thin letters
 
     # the script on the red label, in two lines
     red = s.sign((75, 227, 16, 13), ink=lambda old: s.light[old] > 75)

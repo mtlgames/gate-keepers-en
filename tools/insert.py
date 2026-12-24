@@ -46,14 +46,16 @@ SURNAME, GIVEN_NAME = "80015B04", "80015B14"
 # One that needs more than the place of the Japanese stands in the engine's payload, and its pointer is changed.
 Room = namedtuple("Room", "cells lines fixed", defaults=(1, False))
 ROOM = {
-    "gate": Room(11, fixed=True), "800CD574": Room(4, fixed=True), "800CD578": Room(4, fixed=True),  # gate, rank
+    "80013A88": Room(9),  # turn banner, as wide as the other one: spaces centre the text
+    "gate": Room(11, fixed=True),"800CD574": Room(4, fixed=True), "800CD578": Room(4, fixed=True),  # gate, rank
     "unit name": Room(6), "speaker": Room(6), "command": Room(6), "talk name": Room(6), "weapon": Room(7, 2),
     "technique help": Room(10, 4), "command help": Room(10, 4),
 }
 ALWAYS_MOVED = {"gate"}  # asm/text.asm uses the old place of one
 PROSE = {"technique help", "command help"}  # lines are broken here, as in the boxes of story and battle
 FILLER = "The quick brown fox jumps over the lazy dog. Pack my box with five dozen liquor jugs. "
-NARRATION = "11C0AC3"  # an ending's text on the whole screen, 13 lines. In a box the game drops line 4 (1102CA8 has one)
+NARRATION = "11C0AC3"  # an ending's text on the whole screen. In a box the game drops line 4 (1102CA8 has one)
+NARRATION_LINES = 13  # the game drops line 14 (the original ends line 13 with a line break, which looks like one more)
 TORTURE = "1040022"  # the message of the marker build that shows the whole font: scene story_05 opens with it
 STORY, CHOICE = ({name: pair for pair, name in t.items()} for t in (gk.STORY, gk.CHOICE))
 STORY["given"], STORY["family"] = b"\xb2\xb2", b"\xb3\xb3"  # the given name stands first now (asm/text.asm)
@@ -80,7 +82,7 @@ def problem(e, text):
             if box.fixed:
                 entext.field(text, box.pairs, kind == "attack", entext.Long())
             else:
-                lines(text, STORY if kind == "message" else PLAIN, box._replace(lines=14) if e["id"] == NARRATION else box)
+                lines(text, STORY if kind == "message" else PLAIN, box._replace(lines=NARRATION_LINES) if e["id"] == NARRATION else box)
         elif len(e["id"]) == 9:  # option mode
             entext.field(text, len(gk.encode(e["jp"])) // 2, long_texts=entext.Long())
         elif e["id"] in (SURNAME, GIVEN_NAME):
@@ -139,7 +141,7 @@ def marker(e):
         return filler(id_, box.pairs)[:2 * box.pairs - 3]
     if e["kind"] == "choice":
         return "[opt]".join(filler(f"{id_}-{k + 1}", box.pairs - 2) for k in range(len(jp.split("[opt]"))))
-    lines = len(jp.split("[nl]")) if id_ == NARRATION else min(len(jp.split("[nl]")), box.lines)
+    lines = NARRATION_LINES if id_ == NARRATION else min(len(jp.split("[nl]")), box.lines)
     width = 5 if lines > 4 else min(18, box.pairs)  # three full lines of a battle would pass its 122 bytes
     out = [filler(id_, box.pairs)] + [filler(f"line {k + 2}", width, id_) for k in range(lines - 1)]
     return "[nl]".join(out)
@@ -172,7 +174,7 @@ def story(d, table, rows, texts):
         if e["kind"] == "choice":
             raw = CHOICE["opt"].join(entext.line(x, STORY, box.pairs) for x in text.split("[opt]"))
         else:
-            raw = lines(text, STORY, box._replace(lines=14) if e["id"] == NARRATION else box)
+            raw = lines(text, STORY, box._replace(lines=NARRATION_LINES) if e["id"] == NARRATION else box)
         new[int(e["id"][3:], 16)] = raw
     return gk.story_insert(d, table, new) if new else d
 
@@ -293,6 +295,8 @@ def limit(e):
         return BOXES[e["kind"]].pairs * entext.CELL
     if e["kind"] == TITLE:
         return TITLE_MOST - TITLE_START - 2
+    if e["kind"] == "picture title":
+        return 118  # the row of the album's list ends before its thirteen cells do
     return min((n for n in FIELDS.get(e["id"], ()) if n > 0), default=cells(e)) * entext.CELL
 
 

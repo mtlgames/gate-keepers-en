@@ -17,11 +17,12 @@ NAMES = ["Kaoru Konoe", "Francine Allumage", "Ruriko Ikusawa", "Misao Sakimori",
          "Feng Feiling", "Yukino Hojo", "Keiko Ochiai, Secretary"]
 
 
-def title(p, text, box, size, xscale=1.0, red=True, slant=0.3):
+def title(p, text, box, size, xscale=1.0, red=True, slant=0.3, right=None):
+    """right = so many pixels free at the right end, instead of the middle of the box."""
     x, y, w, h = box
     border = 2 if red else 1
-    m = gfx.letters(text, "RacingSansOne-Regular", size, xscale=xscale, slant=slant, width=w - 2 * border)
-    x += (w - m.shape[1]) // 2
+    m = gfx.letters(text, "RacingSansOne-Regular", size, xscale=xscale, slant=slant, width=w - 2 * border - (right or 0))
+    x += (w - m.shape[1]) // 2 if right is None else w - m.shape[1] - border - right
     y += (h - m.shape[0]) // 2
     for reach, index in ((2, DARK), (1, RED)) if red else ((1, DARK),):
         for dx in range(-reach, reach + 1):
@@ -51,7 +52,7 @@ def menu(p):
     title(p, "YES", (128, 32, 56, 32), 26, red=False)
     title(p, "NO", (176, 0, 80, 32), 26, red=False)
     for text, (x, y, w) in MENU_TEXT.items():
-        title(p, text, (x, y, w, 16), 15)
+        title(p, text, (x, y, w, 16), 15, right=0 if text == "CHRONICLE" else 2)  # whose box ends 2 pixels before the others
     title(p, "GATE KEEPERS", (100, 80, 87, 16), 14)
     widths, at = plate_cells()
     for n, (x, y) in at.items():
@@ -66,7 +67,7 @@ def menu(p):
         p.mask(grey > 165, x + 2, y + 2, 1)
     # 達成度 on its paper
     p.tile((4, 210, 60, 18), (4, 144, 60, 16))
-    p.shades("Complete", (4, 211, 60, 16), "CrimsonText-SemiBold", 17, [13, 12, 1], width=57)
+    p.shades("Complete", (8, 211, 56, 16), "CrimsonText-SemiBold", 17, [13, 12, 1], width=53)
 
 
 # -- 20/3: profile cards -----------------------------------------------------------------------------------------------
@@ -93,7 +94,7 @@ DISC_CODE = [
     (0x8008AA1C, li("t0", 0x52), li("t0", 0x68)),                    # x of it and of "Please insert DISC n."
     (0x8008AA30, li("s3", 0x39), li("s3", 0)),                       # して下さい, twice: no width
     (0x8008AA40, li("s0", 0x21), li("s0", 0)),                       # セット, twice
-    (0x8008AA68, li("v1", 0x58), li("v1", 0x60)),                    # "Please insert DISC n.": width
+    (0x8008AA68, li("v1", 0x58), li("v1", 0x62)),                   # "Please insert DISC n.": width
     (0x8008AAE0, li("v0", 0x5A), li("v0", 0x6C)),                    # "Checking the disc...": x
     (0x8008AAE4, li("t0", 0x4C), li("t0", 0x68)),                    # y of it, and x of the messages without a disc
     (0x8008AAFC, store("sh", "t0", 0xA, "v1"), store("sh", "t5", 0xA, "v1")),
@@ -134,7 +135,7 @@ def cards(p):
 # -- 23/0: song titles -------------------------------------------------------------------------------------------------
 SONGS = ["Eternal Boy", "Love Voltage \u221e", "Tolstoy in Late Autumn", "Love Like a Balloon", "Long-Haired Commando",
          "Annin Tofu Love", "Land Where Dreams Dance", "Dreaming of Our Tryst"]  # in the order of the tables
-SONG_W, SONG_U, SONG_V = 0x800CDAA0, 0x800CDAA8, 0x800CDAB0
+SONG_W, SONG_U, SONG_V, SONG_X = 0x800CDAA0, 0x800CDAA8, 0x800CDAB0, 0x800CDAB8  # x: the middle is 152
 
 
 def song_cells():
@@ -218,7 +219,7 @@ def patch(program):
         gfx.poke(program, table, column)
     widths, at = song_cells()
     for table, column in ((SONG_W, [widths[n] for n in SONGS]), (SONG_U, [at[n][0] for n in SONGS]),
-                          (SONG_V, [at[n][1] for n in SONGS])):
+                          (SONG_V, [at[n][1] for n in SONGS]), (SONG_X, [152 - widths[n] // 2 for n in SONGS])):
         gfx.poke(program, table, column)
     for address, old, new in DISC_CODE:
         if struct.unpack_from("<I", program, arc.off(address))[0] != old:

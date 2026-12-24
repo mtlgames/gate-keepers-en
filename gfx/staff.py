@@ -21,6 +21,7 @@ ROWS = ["staff-roll"]
 FONT = "CrimsonText-SemiBold"
 KINDS = {"big": (1, 20, 40, 528, 31, 7), "small": (3, 16, 32, 272, 27, 2)}  # sheet, width, rows, glyphs, letter size, top
 LEFT, RIGHT, SCREEN, SPRITES = 12, 152, 304, 143
+TOP = 56  # y of a page's first line. It was 16, with an empty line at the head of every page; the file has no room for those
 HOOK = 0x80069C4C
 BLANKS = {"\1": 40, "\2": 80}                        # empty glyphs that move the pen far, to centre lines
 
@@ -120,7 +121,7 @@ PAGES = [
      ["Yoshiaki Tsubata", "Yasuhiro Saiki", "Yoshiharu Sugai", "", "Tomomichi Shimonobo", "", "T. Nishimura"]),
     (["^-Production Assistants", "", "Takayuki Sakai", "Yuji Hori", "Tomoyuki Ogata", "Tetsuo Fujisawa", "Tsuyoshi Kanbayashi",
       "Takashi Sadayama"],
-     ["", "", "Kenshiro Fukuju", "Yukio Takahashi", "Masato Hasegawa", "Keiju Gondo", "Kohei Shimizu", "Kenichiro Suzuki"]),
+     ["", "", ">Kenshiro Fukuju", ">Yukio Takahashi", ">Masato Hasegawa", ">Keiju Gondo", ">Kohei Shimizu", ">Kenichiro Suzuki"]),
     "Music Staff",
     (["", "", "", "-Composer", "-Music Producer"], ["", "", "", "", "Kohei Tanaka"]),
     (["-Music Production", "", "", "-Production Support"],
@@ -318,11 +319,13 @@ def layout():
 
 
 def ending(old_file):
-    """The codes of the last page of the original."""
+    """The codes of the last page of the original, without its first empty line (TOP)."""
     codes = [v for v, in struct.iter_unpack("<H", old_file)]
     codes = codes[:codes.index(0)]
     last = [k for k, c in enumerate(codes) if c == 0xFFFB][-1 if codes[-1] != 0xFFFB else -2]
-    return codes[last + 1:]
+    page = codes[last + 1:]
+    page.remove(0xFFFE)
+    return page
 
 
 def sheets():
@@ -352,3 +355,5 @@ def patch(program):
     big = tables(len(arc.payload(gfx.loaded()[1], *gfx.loaded()[2][34, 0])))
     gfx.poke(program, HOOK, gfx.assemble("staff.asm", {"BIG": big, "SMALL": big + KINDS["big"][3]}))
     gfx.replace(program, 0x80068DB0, (0x8E820064, 0x8E83005C), (gfx.jump(HOOK), 0))
+    for column in 0x80068A58, 0x80068AA0:                # li v0, y of the first line
+        gfx.replace(program, column, (0x24020010,), (0x24020000 + TOP,))

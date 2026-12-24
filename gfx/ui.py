@@ -43,7 +43,7 @@ def banner(p, text, box, face, soft, edge=7, size=22):
     m = gfx.letters(text, "RacingSansOne-Regular", size, xscale=0.8, slant=0.25, width=w - 6)
     mh, mw = m.shape
     c = gfx.Canvas(w, h)
-    left, top = w - mw - 2, (h - mh) // 2
+    left, top = w - mw - 3, (h - mh) // 2  # the edge needs two pixels: with one, its end stood alone behind the word
     c.mask(grow(m), left - 1, top - 1, edge)
     around = c.px == edge
     c.mask(m, left, top, face)
@@ -61,7 +61,7 @@ def banner(p, text, box, face, soft, edge=7, size=22):
 
 def battle(p):
     p.fill((0, 192, 212, 49), 0)
-    banner(p, "EARTH DEFENSE", (0, 192, 114, 24), 13, 12)
+    banner(p, "EARTH  DEFENSE", (0, 192, 114, 24), 13, 12)
     banner(p, "START", (114, 192, 68, 24), 13, 12)
     banner(p, "!!", (182, 192, 22, 24), 13, 12)
     banner(p, "COMPLETE", (0, 217, 68, 24), 11, 10)
@@ -69,7 +69,7 @@ def battle(p):
     banner(p, "CONTINUES", (144, 217, 68, 24), 9, 8)
     dark = 1
     p.rows((168, 53, 38, 14), [52, 53, 54, 67])                       # ターン
-    p.put(gfx.pixel("Turn"), (170, 54, 34, 12), dark, align="left")
+    p.mask(gfx.pixel("Turn"), 170, 56, dark)                          # on one line with the number
     p.rows((160, 129, 72, 11), [128, 140])                            # はい　いいえ
     p.mask(gfx.pixel("Yes"), 165, 130, dark)
     p.mask(gfx.pixel("No"), 202, 130, dark)
@@ -89,10 +89,10 @@ def names(p):
     for text, box in BUTTONS:
         p.fill(box, 9)
         p.put(gfx.letters(text, "SairaExtraCondensed-Bold", 13, xscale=1.1, width=26), box, 5)
-    p.fill((58, 138, 28, 11), 9)
+    p.fill((58, 138, 28, 11), 8)        # red, unlike the others
     p.put(gfx.letters("Cancel", "SairaExtraCondensed-Bold", 13, width=27), (58, 138, 28, 11), 5)
     for x in (98, 138, 178, 218):       # カナ, 英数, 漢字, かな: every page shows the same letters now
-        p.fill((x, 139, 22, 10), 7)
+        p.fill((x - 4, 139, 26, 10), 7)
         p.put(gfx.pixel("ABC"), (x, 139, 22, 11), 5)
 
 
@@ -107,9 +107,17 @@ def adjust(p):
     writing[:, 270:] &= np.isin(p.jp[:, 270:], (4, 6))                # the lines of the corner frame stay
     p.px[writing] = np.roll(p.jp, 22, 0)[writing]
     p.put(gfx.letters("GATE KEEPERS", "RacingSansOne-Regular", 15, slant=0.25, width=74), (195, 186, 78, 14), 4)
-    # カラー in its bubble
-    p.fill((43, 181, 25, 11), 5)
-    p.put(gfx.letters("COLOR", "SairaExtraCondensed-Bold", 11, width=24), (43, 181, 25, 11), 14)
+    # カラー in its bubble, whose outline stands at 38..41 and 65..68
+    for y in range(181, 192):
+        p.px[y, 42:65 if y < 188 else 61] = [(2, 1, 1, 2, 1, 2, 2)[(x * 3 + y * 5) % 7] for x in range(42, 65 if y < 188 else 61)]
+    word = [".##.......#.........",     # narrower than the game's font, whose r ran into the outline
+            "#..#......#.........",
+            "#.....##..#..##..#.#",
+            "#....#..#.#.#..#.##.",
+            "#....#..#.#.#..#.#..",
+            "#..#.#..#.#.#..#.#..",
+            ".##...##..#..##..#.."]
+    p.mask(np.array([[c == "#" for c in row] for row in word]), 43, 182, 14)
 
 
 def disclaimer(p):

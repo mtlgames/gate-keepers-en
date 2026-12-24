@@ -54,7 +54,7 @@ def pages(data):
 def picture(page, sheets, widths=None):
     im = np.zeros((480, 320), np.uint8)
     for side, _, lines in page:
-        y = 16
+        y = 56 if widths else 16  # ours starts one line down by code (gfx/staff.py, TOP), the original by an empty line
         for kind, codes in lines:
             x = 160 if side else 20
             low = y + 4 if kind == "small" else y

@@ -2114,7 +2114,7 @@
   "id": "80013A88",
   "kind": "battle banner",
   "jp": "　　　作戦開始",
-  "en": "       Mission Start",
+  "en": "          Mission Start",
   "ptr": [],
   "code": [
    "800448D0:800448D4"
@@ -2124,7 +2124,7 @@
   "id": "80013A9C",
   "kind": "battle banner",
   "jp": "インベーダーの攻撃",
-  "en": "      Invader Attack",
+  "en": "        Invader Attack",
   "ptr": [],
   "code": [
    "800448DC:800448E0"
@@ -2802,7 +2802,7 @@
   "id": "80015B38",
   "kind": "name entry prompt",
   "jp": "　　よろしいですか？",
-  "en": "with this name?",
+  "en": "        with this name?",
   "ptr": [],
   "code": [
    "8006E32C:8006E330"
@@ -2822,7 +2822,7 @@
   "id": "80015B68",
   "kind": "name entry prompt",
   "jp": "　　　中止しますか？",
-  "en": "name entry?",
+  "en": "            name entry?",
   "ptr": [],
   "code": [
    "8006E3A8:8006E3AC"

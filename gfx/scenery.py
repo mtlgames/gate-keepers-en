@@ -132,15 +132,15 @@ def warped(p, text, font, quad, spacing=0.0, gain=1.0):
 
 # -- 30/7: library notice -----------------------------------------------------------------------------------------------
 def library(p):
-    # the paper, 107..127, grows to 104..131 so that LIBRARY fits
+    # the paper, 107..127, grows to 103..133 so that LIBRARY fits
     paper = p.jp[113:147].copy()
     inner = [108, 109, 125, 126]
-    p.px[113:147, 104] = paper[:, 107]
-    for k, x in enumerate(range(105, 131)):
+    p.px[113:147, 103] = paper[:, 107]
+    for k, x in enumerate(range(104, 133)):
         p.px[113:147, x] = paper[:, inner[(k * 3 + k // 4) % 4]]
-    p.px[113:147, 131] = paper[:, 127]
-    p.px[146, 104:132] = paper[33, 115]
-    for text, y in (("PLEASE", 116), ("BE QUIET", 123), ("IN THE", 130), ("LIBRARY", 137)):
+    p.px[113:147, 133] = paper[:, 127]
+    p.px[146, 103:134] = paper[33, 115]
+    for text, y in (("QUIET", 116), ("PLEASE", 123), ("IN THE", 130), ("LIBRARY", 137)):
         m = dots(text, {**SMALL, "I": "111 010 010 010 111"} if text == "IN THE" else SMALL)
         stamp(p, m, 118 - m.shape[1] // 2, y, (14, 4, 4))
 
@@ -152,7 +152,7 @@ def corridor(p):
     opened = np.asarray(im.filter(ImageFilter.MinFilter(7)).filter(ImageFilter.MaxFilter(7)), float)
     strokes = (light - opened > 6) & rect(p, 229, 120, 286, 142)
     heal(p, grown(strokes) & rect(p, 228, 120, 287, 143))
-    quad = ((228, 123), (287, 119), (287, 139.5), (228, 140))
+    quad = ((234, 122.6), (292, 118.7), (292, 139.4), (234, 140))  # right of the original's: the first E clear of who stands there
     ink(p, warped(p, "EMERGENCY", "SairaExtraCondensed-Bold", quad, spacing=0.05, gain=1.2) * 0.9, (158, 138, 143))
 
 

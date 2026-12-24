@@ -67,7 +67,7 @@ R ##. #.# ##. #.#
 S .## ##. ..# ##.
 T ### .#. .#. .#.
 U #.# #.# #.# ###
-V #.# #.# #.# .#.
+V #...# #...# .#.#. ..#..
 W #...# #.#.# #.#.# .#.#.
 X #.# .#. .#. #.#
 Y #.# #.# .#. .#.
@@ -155,7 +155,7 @@ def table(p, side, rows):
 def car(p):
     table(p, "left", [("LENGTH", 133, 184), ("WIDTH", 133, 189), ("HEIGHT", 133, 193), ("WHEELBASE", 133, 198),
                       ("TREAD (F/R)", 125, 203), ("CURB WEIGHT", 136, 207)])
-    table(p, "right", [("ENGINE", "2U AIR-COOLED FLAT TWIN OHV", 175), ("BORE X STROKE", 281, 180),
+    table(p, "right", [("ENGINE", "2U AIR-COOLED FLAT-2 OHV", 175), ("BORE X STROKE", 281, 180),
                        ("DISPLACEMENT", 287, 184), ("MAX POWER", 276, 189), ("MAX TORQUE", 273, 194),
                        ("FUEL TANK", 290, 198)])
     logo(p)
@@ -193,7 +193,7 @@ def jet(p):
     for box, text, x, y, align in (
             ((69, 19, 33, 5), "ENERGY DEVICE", 86, 19, "center"),
             ((47, 60, 30, 5), "M61 20MM VULCAN", 62, 60, "center"),
-            ((203, 60, 28, 5), "70MM ROCKETS", 217, 60, "center"),
+            ((203, 60, 28, 5), "70MM ROCKETS", 214, 60, "center"),
             ((255, 89, 18, 5), "FUEL DUMP", 264, 89, "center"),
             ((43, 124, 36, 5), "CANOPY RELEASE", 61, 124, "center"),
             ((156, 134, 24, 5), "A.E.G.I.S. EMBLEM", 157, 134, "left"),
@@ -245,12 +245,12 @@ def licence(p):
             near = [p.jp[r, c] for r in range(y - 2, y + 3) for c in range(x - 3, x + 4) if c < edge.get(r, 158)]
             light = grey(p.rgb(px=np.array([near]))[0].astype(int))
             p.px[y, x] = near[np.argsort(light)[len(near) * 4 // 5]]
-    write(p, "TO 1971", 116, 66, (16, 16, 8))
+    write(p, "TO 1971", 116, 65, (16, 16, 8))
     for y, x in edge.items():  # the pistol as it was
         p.px[y, x:158] = p.jp[y, x:158]
     p.heal((124, 71, 32, 5), ink=lambda a: a[:, :, 0] - a[:, :, 1] > 40)
-    red = gfx.letters("AEGIS FAR EAST", "SairaExtraCondensed-Bold", 8, smooth=True, width=39)
-    p.blend(np.minimum(red.astype(int) * 4 // 3, 255).astype(np.uint8), 156 - red.shape[1], 71, (192, 40, 24))
+    red = gfx.letters("AEGIS FAR EAST", "SairaExtraCondensed-Bold", 7, smooth=True, width=39)
+    p.blend(np.minimum(red.astype(int) * 4 // 3, 255).astype(np.uint8), 156 - red.shape[1], 72, (192, 40, 24))
     # photo box
     p.heal((90, 71, 25, 9), ink=dark_on_cream(225))
     for k, word in enumerate(("PASTE", "PHOTO", "HERE!!")):

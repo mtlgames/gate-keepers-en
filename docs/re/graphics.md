@@ -36,7 +36,7 @@ and map textures), `movie`, `copy` (same pixels as another group), `company-logo
 | 10000-19999 | Glyph of the heading set: `80069C4C` |
 
 - **verified (in game)** Big glyphs are 20x40 (34/1), small ones 16x32 (34/3); 1 = ink, 15 = paper, 0 = transparent. A page holds 143 sprites at most; the pen starts 8 pixels right of the column.
-- The English roll (`gfx/staff.py`, `asm/staff.asm`; preview: `tools/staff.py draw FOLDER --build`) has glyphs of one to four letters, each with its own width, in a table at the end of 34/0.
+- The English roll (`gfx/staff.py`, `asm/staff.asm`; preview: `tools/staff.py draw FOLDER --build`) has glyphs of one to four letters, each with its own width, in a table at the end of 34/0. Its pages start one row lower than y = 16: the build writes 56 into the code at 80068A58 and 80068AA0, which costs no layout values (34/0 is full).
 
 ## Sentence sheets
 0/3, 0/12, 0/15 and 20/3 hold pieces of sentences that code puts together. **verified (in game)** The rectangles are tables in
@@ -53,3 +53,8 @@ the file screen's message routines draw.
 - 256x240, 15 frames a second, 26 different files, opened by name.
 - MO32 is the opening without credits, but not a clean copy of MO00: colours differ a little and frames 666-702 show another picture. MO24 to MO31 are the eight versions of the ending.
 - `tools/movietext.py` has the frame numbers of every title and draws the English frames.
+
+## Places that stand in the program
+- Song titles (23/0): x of each title at 800CDAB8 (one byte each), beside the tables of their widths; the English is centred on x = 152.
+- File screen: Yes and No have two pairs of pieces. 1 and 2 stand in a cursor of 24 and 36 pixels (word in the middle), 57 and 58 in lists under the question (word at the left). Both show the same drawing; U and width in the tables 80015DA4 and 80015E44 differ.
+- Map textures: the geometry can show a part of a texture twice or cut it (the stadium's wall in 10/33, the band round the pit building in 10/35). Look at a redrawn sign in the map: `tour.py` walks through every map.
