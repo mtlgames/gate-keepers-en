@@ -54,11 +54,11 @@ Order of play: battles 0-5 lead to story b + 1; most stories end on the save scr
 - Windows: +0x5F03C talk (2 = waits for a button), +0x5CF28 unit (2 = the player has control), +0x606B4 help box (2 = open), +0x5A8F4 how many command menus are open.
 - Units: +0x36E60 + 0x3A8 i: +0x0B has acted, +0x10 who (0-8 members, 9 and 0xB-0x10 their Gate Robos, 0x12 up enemies), +0x12 u16 commands offered (0x8000 first-aid kits), +0x14 u16 attacks offered, +0x1C HP (FFFF = no unit), +0x28 gate energy (at 0 ゲート技 is greyed out), +0x29 gate open (else the technique list only holds オープン). ロボ召喚 appears for the hero from battle 13 on (not 18) when another member's gate is open too.
 - Controls: circle on a unit = 移動 / 行動 / 待機 / ステータス; start = 作戦目的 / メンバー確認 / フェイズ終了; select = help for the marked entry. Presses closer than about 40 frames get lost.
-- Leftover debug: 8002A56C wins the battle when the pad word at ctx+0x100F8 matches 0x0C09.
+- Leftover debug: 8002A56C wins the battle (state 0x3C) when controller 2 holds select, start, L1 and R1 (the upper half of the word at ctx+0x100F8). `cheat.lua` does the same with L2 and R2 of controller 1, whose first byte is ctx+0x100F4 (a bit is 0 while its button is down).
 
 ## Saves
 - One card block, `BISLPS-02246GKSYS`, with 15 files. Offsets and an editor: `tools/debug/save.py`. **verified**: the seven edited cards load to their story (`scenes.py`), and its `sign()` gives back the keys of game-written cards.
-- No checksum. Each of three records (system, file list, game) ends in "GATEKEEPERS" and a 16-byte key repeating some fields; a wrong key gives ロードに失敗しました (80083A7C).
+- No checksum. Each of three records (system, file list, game) ends in "GATEKEEPERS" and a 16-byte key repeating some fields. The key's place changes from save to save: the byte behind the mark is 0x80 + its distance from there (**verified** on cards written by the original and by our build). A wrong key gives ロードに失敗しました (80083A7C).
 - The name field in a save is Shift-JIS, six characters at most. A build that stores names another way still has to read old saves.
 
 ## Not known

@@ -1,0 +1,9 @@
+# file (regular expression)	pattern in the run, or *	why this Japanese may stay on the disc (tools/jpleft.py)
+0/2	*	the font's list of characters in the font's order, not text
+0/7	*	number table with the developers' notes, never shown (docs/re/text.md)
+0/20	*	number table with the developers' notes, never shown (docs/re/text.md)
+program	^昭和年月日$	five empty cells of the story date; story_date writes "Apr 21, 1969" over them (docs/re/font-engine.md)
+program	^刻当$	no text: a table of rising numbers, 97 99 9C A0
+program	^(あけだはまろ|ェザヅフャヲ)$	no text: a table of numbers in steps of 15
+10/13	^ャャャラ演演鋭$	no text: pixels of a battle map's texture
+10/53	^緒緒純ャャャ$	no text: pixels of a battle map's texture

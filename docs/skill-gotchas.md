@@ -62,3 +62,8 @@ One line each: the skill file it belongs in, then the fact.
 - graphics.md §Edit: one drawing can serve two layouts (Yes/No in a cursor and in a list): before centring it, list every routine that draws the piece.
 - emulator-qa.md §Visual QA: a second full round with the original beside each picture found about 20 more real points, some made by the fixes of the first; plan for two rounds.
 - pipeline.md §Insert: a text that grows can move and its pointer with it: the write-range check then names the pointer's place, not the text's.
+- pipeline.md §Release: assets/release.py's xdelta3 call (`-B <image size>` with `-C 8,1,4,65536,8192,1024,1024`) took 6.5 GB of memory for a 628 MB disc and swapped a 16 GB host for minutes; `-9 -S lzma -B 268435456` took 25 s, the audit passed, and a plain `xdelta3 -d -s` applies it. Discs that keep the original's layout don't need the deep search.
+- emulator-qa.md §Debug tool: a save key can move from save to save (here a byte behind the mark holds 0x80 + its distance). A save editor built from one card then breaks on the next: test it on two cards the game wrote.
+- emulator-qa.md §Agent playtest: a tactics game needs a "win now" button in the cheat (L2+R2 here, the state byte the game's own win code sets), or a playtester spends the whole budget on two battles.
+- pipeline.md §Release: `release/` in .gitignore also hides `docs/release/`: keep the zip's README elsewhere (docs/release_readme.md).
+- A gate that looks for something that must not be there (marker texts) needs one run on a build that has it: the first version passed the marker disc too.

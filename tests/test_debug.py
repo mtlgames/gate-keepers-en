@@ -35,6 +35,8 @@ def card():
     d = bytearray(0x20000)
     d[save.BLOCK + 0x22B:save.BLOCK + 0x236] = b"GATEKEEPERS"
     d[save.LIST_BATTLE:save.LIST_BATTLE + 15] = b"\x30" * 15
+    for (end, *_), distance in zip(save.KEYS, (9, 13, 28)):
+        d[end] = 0x80 + distance
     return bytes(d)
 
 
@@ -43,7 +45,8 @@ def test_edited_save_repeats_its_fields_in_the_keys():
     name = "早乙女慎太郎||".encode("cp932").ljust(16, b"\0")
     assert d[save.GAME:save.GAME + 16] == name
     assert d[save.FLAGS + 0x28] == 1 << 5
-    game, files = d[save.GAME + 0x14F:save.GAME + 0x15F], d[save.BLOCK + 0x3D5:save.BLOCK + 0x3E5]
+    # each save has its keys in another place, behind the mark: 0x80 + distance
+    game, files = d[save.GAME + 0x145 + 28:save.GAME + 0x145 + 44], d[save.BLOCK + 0x3C8 + 13:save.BLOCK + 0x3C8 + 29]
     assert game == bytes([1, 14, 0, 0, 24, 0, 100, 0]) + name[1::2]
     assert files == bytes([13]) + b"\x30" * 14 + b"\0"
 

@@ -10,7 +10,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Any scene, text or save from a cold boot (`--build` = our build, `--marker` = the marker discs; how: top of each file; never ask the user for a save):
   - Scenes: `python -X utf8 tools/debug/scenes.py` (all, with states and shots in `work/states/`); one: `emu.py CUE --out DIR --script tools/debug/warp.lua --var "SCENE='story_05'" --var STOP=1 --frames 9000`
   - Text: `python -X utf8 tools/debug/viewer.py show 1010161 2010014 800101D4` (story, battle, program string), `all`; saves: `tools/debug/save.py`
-- Release:  `python -X utf8 tools/release.py --version X.Y` (from phase 9; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (builds, runs every check, patches, `release/*.zip`; `--force` makes a version again; never publish without the user). Japanese left on the discs: `tools/jpleft.py`, kept on purpose: `docs/jp_kept.tsv`
+- Playtest: `docs/playtester-brief.md`; start at any story: `python -X utf8 tools/debug/playstart.py 14`, cheats `tools/debug/cheat.lua`; findings: `docs/bugs.md`
 - Pictures: `python -X utf8 tools/gfx.py` (draws every group of `gfx/`, checks the survey; `show 0/8` = original beside English); movies: `tools/movietext.py`, back into the STR: `tools/strmovie.py [check]`; see them in the game: `python -X utf8 tools/debug/look.py SCENE... [--disc 2]`
 - Speech:   `python -X utf8 tools/subs.py show MO17` (the subtitles of `voice/lines.json`; without arguments: the check); in the game: `tools/debug/subcheck.py [MO17]`, staff roll: `tools/debug/rollcheck.py`; how: `docs/re/voice.md`
 - Phase 7:  `python -X utf8 tools/check_insert.py` (texts, boxes, pictures, speech, titles in the source, and `tools/built.py`: both discs in `build/` are exactly what the source gives, so build first; `docs/ranges.tsv` = all the build may change)
