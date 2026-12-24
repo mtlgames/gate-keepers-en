@@ -15,8 +15,8 @@ Jobs: en/DISC/SCENE and jp/DISC/SCENE  every scene of scenes.py and the walks of
 A job is skipped while its key is unchanged: the hash of the program and of all archive files it can show. Texts of
 stories and battles count only for the jobs whose log says they were loaded, so a changed line plays that scene again.
 
-Sheets: work/qa/disc1|2/tour/*.png, manifests beside them (one a disc: qa_gate.py knows one image each). Scenes are pairs,
-ours left, the original right. Coverage: work/qa/cover/*/log.txt for textcover.py, from what tools/debug/seen.py
+Sheets: work/qa/disc1|2/tour/*.png, manifests beside them (one a disc: qa_gate.py knows one image each;
+after the reviews qa_all.py makes one of both, work/qa/manifest.tsv). Scenes are pairs, ours left, the original right. Coverage: work/qa/cover/*/log.txt for textcover.py, from what tools/debug/seen.py
 and boxpixels.py found in the pictures, not from what the game read.
 """
 import argparse

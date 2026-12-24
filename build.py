@@ -5,7 +5,9 @@ taken from make(). Both discs hold the same program and archive, so one pair ser
 English in with the subtitles (tools/subs.py), tools/gfx.py the redrawn graphics, tools/strmovie.py the five movies with
 text in the picture (ffmpeg; about a minute the first time, then kept in work/movies/str). --marker builds
 build/marker_disc<N> instead: every text shows its id and fills its box.
+build/gatekeepers_en_discs.sha1 names both discs as they are now; tools/qa_all.py ties the visual QA to it.
 """
+import hashlib
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -54,6 +56,11 @@ def source(marker=False):
     return *make(new, bytes(program)), movies
 
 
+def sha1(path):
+    with open(path, "rb") as f:
+        return hashlib.file_digest(f, "sha1").hexdigest()
+
+
 def main(args):
     discs = [int(a) for a in args if a in ("1", "2")] or [1, 2]
     marker = "--marker" in args
@@ -68,6 +75,10 @@ def main(args):
     with ThreadPoolExecutor(2) as ex:
         for image in ex.map(lambda n: write(n, *game, ROOT / f"build/{name}_disc{n}.bin", movies), discs):
             print(image.relative_to(ROOT))
+    if not marker:
+        images = [p for n in (1, 2) if (p := ROOT / f"build/{name}_disc{n}.bin").exists()]
+        lines = [f"{sha1(p)} {p.name}\n" for p in images]
+        (ROOT / f"build/{name}_discs.sha1").write_text("".join(lines), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

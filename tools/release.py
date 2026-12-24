@@ -24,6 +24,7 @@ import zlib
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import qa_all
 from skill import SCRIPTS
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -88,6 +89,7 @@ def reviews():
         if code:
             return f"{' '.join(cmd[:2])}: {out[-400:]}"
     ours = {p for _, b in PAIRS for p in ((ROOT / b).resolve(), (ROOT / b).resolve().with_suffix(".cue"))}
+    ours.add((ROOT / qa_all.SUMS).resolve())  # both discs in one file: the gate for both, work/qa/manifest.tsv
     for m in map(Path, found):
         record = Path(f"{m}.build")
         if record.exists():

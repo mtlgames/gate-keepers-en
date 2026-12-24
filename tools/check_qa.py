@@ -4,7 +4,8 @@
 
 tour      every run of tools/tour.py is of this build (run `tour.py run`, then `tour.py sheets`)
 built     the discs are what the source gives now
-sheets    every sheet of both discs has a reviewer's verdict (qa_gate.py)
+sheets    every sheet of both discs has a reviewer's verdict (qa_gate.py), a disc at a time and then in the one gate
+          work/qa/manifest.tsv + work/qa/verdicts, which qa_all.py makes from the two
 coverage  every text of script/ was found in a picture (textcover.py), or docs/text_unshown.tsv says why not
 messages  every line of the message boxes, pixel by pixel; the date box through every scene
 centred   docs/centred.tsv: boxes whose text stands in the middle, measured (inkbox.py)
@@ -40,6 +41,14 @@ def centred():
     return int(bool(bad)), "\n".join([*bad, f"centred: {count - len(bad)} of {count} boxes"])
 
 
+def sheets():
+    """One after the other: qa_all.py reads the records the first two write."""
+    done = [run(SCRIPTS / "qa_gate.py", "check", "work/qa/disc1/manifest.tsv", "work/qa/disc1/verdicts", "--polish", "docs/polish.md"),
+            run(SCRIPTS / "qa_gate.py", "check", "work/qa/disc2/manifest.tsv", "work/qa/disc2/verdicts"),
+            run("tools/qa_all.py")]
+    return int(any(code for code, _ in done)), "\n".join(ln for _, out in done for ln in out.rstrip().splitlines()[-2:])
+
+
 def smoke(disc):
     return run(SCRIPTS / "emu.py", f"build/gatekeepers_en_disc{disc}.cue", "--out", f"work/qa/smoke{disc}", "--route",
                "tools/routes/boot.txt", "--smoke")
@@ -48,9 +57,7 @@ def smoke(disc):
 PARTS = {
     "tour": lambda: run("tools/tour.py", "check"),
     "built": lambda: run("tools/built.py"),
-    "sheets, disc 1": lambda: run(SCRIPTS / "qa_gate.py", "check", "work/qa/disc1/manifest.tsv", "work/qa/disc1/verdicts", "--polish",
-                                  "docs/polish.md"),
-    "sheets, disc 2": lambda: run(SCRIPTS / "qa_gate.py", "check", "work/qa/disc2/manifest.tsv", "work/qa/disc2/verdicts"),
+    "sheets": sheets,
     "coverage": lambda: run(SCRIPTS / "textcover.py", "work/qa/cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"),
     "messages": lambda: run("tools/debug/boxpixels.py", "--build"),
     "date box": lambda: run("tools/debug/datebox.py"),
