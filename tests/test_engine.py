@@ -10,6 +10,7 @@ sys.path[:0] = [str(ROOT / "tools")]
 import arc  # noqa: E402
 import engine  # noqa: E402
 import entext  # noqa: E402
+import gfx  # noqa: E402
 import insert  # noqa: E402
 
 FORBIDDEN = {0x00, 0x0A, 0x0D, 0x22, 0x5F, 0x7C}  # end marks, line ends and quotes: the game's loops look for them
@@ -198,3 +199,26 @@ def test_the_payload_fits_the_memory_it_was_measured_for(built):
     as long as the boxes allow and took 2 KB more than the original's (HEAP=1), so that much must stay free there."""
     for marker, spare in (False, 4096), (True, 2048):
         assert len(built[marker][1][0, 2]) + 17352 <= 39552 - spare
+
+
+def test_every_character_a_japanese_save_can_name_the_player_with_is_in_the_font(whole):
+    table = engine.font_sheet()[1]
+    have = {table[k:k + 2] for k in range(0, len(table), 2)}
+    files = engine._files()
+    rows = [ln[:10] for n in (9, 10) for ln in files[n].split(b"\r\n") if len(ln) == 12 and ln.endswith(b"||")]
+    assert len(rows) > 200
+    assert {ln[k:k + 2] for ln in rows for k in range(0, 10, 2)} | {c.encode("cp932") for c in engine.DEFAULT_NAME} <= have
+
+
+def test_the_white_of_a_song_ends_with_its_line(built, whole):
+    option = gfx.groups()["option"]
+    d = built[False][1][20, 2]
+    for song, lines in enumerate(option.LYRICS):
+        x, width, first, last = (struct.unpack_from("<50h", d, option.PARTS + 400 * song + 100 * k) for k in range(4))
+        ends = [a + b for a, b in zip(x, width) if a >= 0]
+        starts = [k for k in range(len(ends)) if not k or x[k] < ends[k - 1]]  # the parts of a line touch each other
+        assert len(starts) == len(lines)
+        for k, after, text in zip(starts, [*starts[1:], len(ends)], lines):
+            wide = gfx.pixel(text).shape[1]
+            assert x[k] == (256 - wide) // 2 and ends[after - 1] >= (256 + wide) // 2
+            assert all(last[n] > first[n] for n in range(k, after))

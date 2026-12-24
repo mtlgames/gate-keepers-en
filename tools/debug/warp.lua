@@ -99,6 +99,10 @@ local function tap(key, times) return ("6 " .. key .. ";14 -;"):rep(times or 1) 
 SCENES.name_typed = { title = 0, named = true, keys = "200 -;" .. tap("square", 6) .. tap("circle") .. tap("right", 2)
   .. tap("circle") .. tap("right", 2) .. tap("circle") .. "6 start;200 -;" .. tap("square", 6) .. tap("left") .. tap("circle")
   .. tap("left", 2) .. tap("circle") .. "6 start;100 -;" .. tap("left") .. tap("circle") .. "500 -;" }
+-- five letters for each name, from both pages: "ACEaa" twice
+local FIVE = tap("circle") .. tap("right", 2) .. tap("circle") .. tap("right", 2) .. tap("circle") .. tap("r1") .. tap("circle", 2)
+SCENES.name_long = { title = 0, keys = "200 -;" .. tap("square", 6) .. FIVE .. "6 start;200 -;" .. tap("square", 6) .. tap("l1")
+  .. FIVE .. "60 -;" }
 SCENES.name_no_last = { title = 0, keys = "200 -;" .. tap("square", 6) .. "6 start;120 -;" }
 SCENES.name_no_first = { title = 0, keys = "200 -;6 start;200 -;" .. tap("square", 6) .. "6 start;120 -;" }
 SCENES.name_cancel = { title = 0, keys = "200 -;6 cross;120 -;" }
@@ -193,6 +197,9 @@ SCENES.battle_robo_return = { battle = 14, gates = true, god = true, keys = SCEN
   .. "6 cross;60 -;6 start;80 -;6 up;40 -;6 circle;100 -;6 left;40 -;6 circle;2400 -;" .. GATE_LIST .. "6 up;60 -;" .. HELP }
 SCENES.battle_sortie = { battle = 14, state = 201, hold = 100 }
 SCENES.battle_sortie_chosen = { battle = 14, state = 201, keys = "100 -;10 circle;60 -;10 right;60 -;10 circle;80 -;" }
+SCENES.battle_sortie_one = { battle = 9, state = 201, hold = 100 }  -- only one member can go
+-- every member shown twice: about 700 cells of text while the prompt and Shun's name stay as they are
+SCENES.battle_sortie_all = { battle = 14, state = 201, keys = "100 -;" .. ("6 right;60 -;"):rep(18) }
 SCENES.battle_start = { battle = 1, state = 11, hold = 60 }
 SCENES.battle_won = { battle = 1, win = true, state = 61, hold = 170 }  -- sparks gather into the banner
 SCENES.battle_lost = { battle = 1, lose = true, state = 61, hold = 40 }

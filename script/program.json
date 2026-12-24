@@ -2134,7 +2134,7 @@
   "id": "80013C34",
   "kind": "sortie prompt",
   "jp": "出撃させる２名を方向キーの左右で選んで下さい。　",
-  "en": "Choose two|members to sortie|with left and right.",
+  "en": "Use left and right|to choose two|members to sortie.",
   "ptr": [],
   "code": [
    "80047250:80047254"

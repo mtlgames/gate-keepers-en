@@ -68,6 +68,8 @@ program	800448D0-800448D7	pointer to the banner "Mission Start", which stands in
 program	8004511C-8004512B	battle text: size of the texture from a variable
 program	800455DC-800455DF	battle text: size of the texture from a variable
 program	8004568C-8004568F	battle text: size of the texture from a variable
+program	80047268-80047273	choice of members: another prompt when only one can go
+program	800472F4-80047387	choice of members: another prompt when only one can go
 program	8005F9B4-8005F9B5	story: speaker, names, drawing hooks
 program	800612F0-800612F2	story: speaker, names, drawing hooks
 program	8006258C-8006258E	story: speaker, names, drawing hooks
@@ -93,7 +95,15 @@ program	8006A1FC-8006A1FE	subtitles: hooks in the movie player and the voice pla
 program	8006A39C-8006A39E	subtitles: hooks in the movie player and the voice player
 program	8006A698-8006A69A	subtitles: hooks in the movie player and the voice player
 program	8006AA78-8006AA7F	subtitles: hooks in the movie player and the voice player
+program	8006AC70-8006AC73	name screen: five letters for the given name, two pages of letters
+program	8006CF04-8006CF07	name screen: five letters for the given name, two pages of letters
+program	8006D078-8006D07B	name screen: five letters for the given name, two pages of letters
+program	8006D09C-8006D09F	name screen: five letters for the given name, two pages of letters
+program	8006F644-8006F647	name screen: five letters for the given name, two pages of letters
 program	8006F778-8006F787	name screen: stores the confirmed name
+program	8006FAA8-8006FAAB	name screen: five letters for the given name, two pages of letters
+program	8007031C-8007031F	name screen: five letters for the given name, two pages of letters
+program	80070388-8007038B	name screen: five letters for the given name, two pages of letters
 program	80072BF4-80072EB6	title messages: drawing code in the place of the old one
 program	800738A4-800738A7	title messages: drawing code in the place of the old one
 program	80075F70-80075F70	file screen: places and sizes of picture pieces
@@ -109,6 +119,7 @@ program	80085D54-80085D55	address of a string that has moved
 program	80086AE0-80086AE0	address of a string that has moved
 program	80086B20-80086B21	address of a string that has moved
 program	8008AA0C-8008AA40	option mode: places and sizes of the disc messages
+program	80091998-80091D47	songs of option mode: the white that follows the singing
 program	8008AA68-8008AA68	option mode: places and sizes of the disc messages
 program	8008AAE0-8008AB1A	option mode: places and sizes of the disc messages
 program	8008AB52-8008AB70	option mode: places and sizes of the disc messages

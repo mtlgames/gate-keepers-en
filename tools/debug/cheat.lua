@@ -10,7 +10,7 @@ local function p16(a, v) mem[a % 0x200000] = v % 256; mem[(a + 1) % 0x200000] = 
 
 local CTX = 0x801E0EC0
 local BW = CTX - (math.floor((0x6C9C4 + 7) / 8) + 1) * 8
-local UNIT, SIZE, UNITS = BW + 0x36E60, 0x3A8, 40
+local UNIT, SIZE, UNITS = BW + 0x36E60, 0x3A8, 21  -- the game's own loops: slti v0, i, 0x15; behind them lies other data
 local TALK_WINDOW, PAD = BW + 0x5F03C, CTX + 0x100F4  -- the pad's first byte: bit 0 L2, bit 1 R2, 0 while down
 
 L.on_frame(function()
@@ -21,7 +21,7 @@ L.on_frame(function()
     if hp ~= 0xFFFF and hp > 0 then
       if who <= 0x10 and GOD then
         p16(u + 0x1C, u16(u + 0x1E))
-        p16(u + 0x28, 0x140)
+        if who <= 8 then p16(u + 0x28, 0x140) end  -- on a Gate Robo it empties the technique list
       elseif who >= 0x12 and WEAK and hp > 1 then
         p16(u + 0x1C, 1)
       end

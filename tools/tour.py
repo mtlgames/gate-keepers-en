@@ -87,7 +87,8 @@ def scene_rows():
         out[1, f"battle_radio_help_{n}"] = out[1, f"battle_action_help_{n}"] = (scenes.BATTLE, 14, 20000)
     out[1, "battle_turn_help_1"] = out[1, "battle_turn_help_2"] = out[1, "battle_mission_start"] = (scenes.BATTLE, 1, 20000)
     out[1, "battle_sortie_chosen"] = out[1, "battle_items_help_2"] = (scenes.BATTLE, 14, 20000)
-    out[1, "name_no_last"] = out[1, "name_no_first"] = out[1, "name_cancel"] = (scenes.MODE, 3, 20000)
+    out[1, "battle_sortie_one"], out[1, "battle_sortie_all"] = (scenes.BATTLE, 9, 20000), (scenes.BATTLE, 14, 20000)
+    out[1, "name_no_last"] = out[1, "name_no_first"] = out[1, "name_cancel"] = out[1, "name_long"] = (scenes.MODE, 3, 20000)
     return out
 
 

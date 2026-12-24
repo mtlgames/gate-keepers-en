@@ -26,14 +26,15 @@ MESSAGES = {
     8: (["Accessing the memory card.", "Please don't remove it."], [5, 18, 19, 21]),
     9: (["This is the wrong disc.", INSERT], [24, 25, 26, 27, 28, 34, 35, 36, 37]),
     10: (["Accessing the disc."], [29, 30]),
-    11: (["There is no system block."], [31, 32, 33]),
+    11: (["No system data found."], [31, 32, 33]),
     12: (["There is no disc.", INSERT], [24, 27, 28, *range(38, 47)]),
     13: (["Accessing the memory card.", "Please don't remove it."], [5, 18, 19, 21]),  # 7 on the way to option mode
 }
 TOP = {1: [158], 2: [146, 170], 3: [121, 145, 169]}  # y of the lines, by their number
 MIDDLE = 305
 # Yes and No: piece, width, place on the sheet. u and v of the pieces stand in two tables, in the order of the pieces.
-CHOICE = {"Yes": (6, 24, 200, 216), "No": (20, 32, 224, 216)}
+# The strip of the line (C)1998 GONZO reaches from y 216 to x 206: nothing else may stand there.
+CHOICE = {"Yes": (6, 24, 208, 192), "No": (20, 32, 224, 216)}
 PIECE_U, PIECE_V = 0x80015C24, 0x80015C54
 
 

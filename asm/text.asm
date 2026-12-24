@@ -20,6 +20,7 @@ PLACES       equ (168)
 FIRST_ROW    equ (15)           ; font rows 15-22
 PER_ROW      equ (21)
 KEEP         equ (450)          ; a cell looked up within the last KEEP lookups is not replaced
+KEEP_TEXT    equ (200)          ; ... when labels take so much room that none is older: more than any page of text has
 NONE         equ (0x3FF)
 USED         equ (0x4000)
 PINNED       equ (0x8000)
@@ -34,7 +35,7 @@ ST_ROWS      equ 24             ; 11 words: the pixels from the start of the cur
 ST_SIZE      equ (72)
 LINE_COUNT       equ (4)
 
-F_PIN        equ (1)            ; looked up once and then shown for a whole battle: never replace these cells
+F_PIN        equ (1)            ; a label: looked up once and then shown while any number of texts pass; kept until the mode changes
 F_SINGLE     equ (4)            ; every pair is one letter of its own
 F_LEFT       equ (8)            ; starts at the left: 06 nn moves nothing
 F_NUMBER     equ (2)           ; w0-w7 = battle counters, s2 = battle work area
@@ -281,6 +282,52 @@ copy_default_name:
 .if org() > 0x80063BA8
 	.error "story names too long"
 .endif
+; Choice of members: with room for only one the game drew the digit 1 over the 2 of its prompt. English has a second
+; prompt instead, in the place of that digit's code. s3 = work area, s6 = which prompt, s0 = its text.
+.org 0x80047268
+	j	sortie_prompt
+	sll	v1, s6, 2
+	nop
+sortie_loop:
+.org 0x800472F4
+	b	0x80047388
+	nop
+sortie_prompt:
+	lbu	v0, 9(s3)
+	addu	v1, sp, v1
+	sltiu	v0, v0, 3
+	beqz	v0, @@two
+	nop
+	bnez	s6, @@two
+	la	s0, one_prompt
+	j	sortie_loop
+	nop
+@@two:
+	lw	s0, 0x10(v1)
+	j	sortie_loop
+	nop
+.if org() > 0x80047388
+	.error "sortie prompt too long"
+.endif
+
+; Name screen: five letters for the given name, whatever the surname has (the game allows six for both), and two pages of
+; letters, A-Z and a-z: the third repeats the first, the fourth was the index of the kanji and types nothing.
+.org 0x8006AC70
+	li	v0, 5
+.org 0x8006CF04
+	slti	v0, v0, 2
+.org 0x8006D078
+	nop
+.org 0x8006D09C
+	li	v0, 5
+.org 0x8006F644
+	li	v0, 5
+.org 0x8006FAA8
+	li	v0, 5
+.org 0x8007031C
+	slti	v0, v0, 2
+.org 0x80070388
+	li	v0, 1
 ; Name screen: the confirmed name.
 .org 0x8006F778
 	jal	store_name
@@ -302,6 +349,63 @@ copy_default_name:
 ; The speaker's name was filled up with full-width spaces, whose first byte is a letter here.
 .org 0x8005F9B4
 	li	a0, 0x0101
+
+; Songs of option mode: the white that follows the singing. A line has parts with x, width, first and last moment (20/2,
+; gfx/option.py scales them to the English). The game moved the white at a fixed speed for each song, too slow for longer
+; lines; now it reaches the end of a part at the part's last moment. a0 = work area, a1 = now.
+.org 0x80091998
+	lbu	t0, 0x3CC1(a0)		; the line on the screen + 2
+	ori	t1, zero, 0x8000
+	addu	t1, a0, t1
+	lb	t3, 0x2BF4(a0)		; song
+	lb	t2, 0x11F9(t1)		; part
+	sll	t4, t3, 1
+	addu	t4, t4, t3
+	sll	t4, t4, 3
+	addu	t4, t4, t3
+	sll	t4, t4, 3
+	addu	t4, a0, t4		; + 200 * song
+	sll	t5, t2, 2
+	addu	t5, t4, t5
+	lw	t6, 0x958(t5)		; last moment
+	li	t7, -1
+	beq	t6, t7, @@same_part
+	slt	t7, a1, t6
+	bnez	t7, @@same_part
+	addiu	t2, t2, 1
+	sb	t2, 0x11F9(t1)
+	addiu	t5, t5, 4
+	lw	t6, 0x958(t5)
+@@same_part:
+	addiu	t0, t0, -2
+	sltiu	t7, t0, 10
+	beqz	t7, @@out
+	lw	t8, 0x318(t5)		; first moment, -1 behind the last part
+	lw	t9, 0xF98(t5)		; x
+	li	v0, -1
+	beq	t8, v0, @@out
+	slt	v0, t8, a1
+	beqz	v0, @@put
+	subu	v0, a1, t8
+	lw	v1, 0x15D8(t5)		; width
+	subu	t6, t6, t8
+	multu	v0, v1
+	mflo	v0
+	nop
+	nop
+	divu	v0, t6
+	mflo	v0
+	addu	t9, t9, v0
+@@put:
+	sll	v0, t0, 2
+	addu	v0, v0, t0
+	sll	v0, v0, 2
+	addu	v0, t1, v0
+	sh	t9, 0x1068(v0)		; both frames
+	sh	t9, 0x1130(v0)
+@@out:
+	jr	ra
+	nop
 
 ; Subtitles (asm/subs.asm). 800CD4E8-800CD4F7: two more places of gate names that have moved.
 .org 0x800127F0 + 3 * 4			; jump table of the file index: group 3 was not in use
@@ -1098,28 +1202,55 @@ ascii:
 	la	t1, sequence
 	lhu	t1, 0(t1)
 	li	t2, SLOT_COUNT
+	li	t5, -1			; the oldest slot that isn't pinned: its age, t6 = its number
+	li	t7, -1			; the oldest pinned one, t8 = its number
 @@next_slot:
 	addiu	s0, s0, 1
 	sltiu	t3, s0, SLOT_COUNT
 	bnez	t3, @@in_range
-	addiu	t2, t2, -1
+	nop
 	move	s0, zero
 @@in_range:
 	sll	t3, s0, 3
 	la	s1, slots
 	addu	s1, s1, t3
 	lhu	t3, 4(s1)
-	beqz	t2, @@take		; all are in use: replace this one
-	andi	t4, t3, USED
-	beqz	t4, @@take
-	andi	t4, t3, PINNED
-	bnez	t4, @@next_slot
 	lhu	t4, 6(s1)
-	nop
+	andi	t9, t3, USED
+	beqz	t9, @@take
 	subu	t4, t1, t4
 	andi	t4, t4, 0xFFFF
-	sltiu	t4, t4, KEEP
-	bnez	t4, @@next_slot
+	andi	t9, t3, PINNED
+	bnez	t9, @@pinned
+	sltiu	t9, t4, KEEP
+	beqz	t9, @@take
+	slt	t9, t5, t4
+	beqz	t9, @@count
+	nop
+	move	t5, t4
+	b	@@count
+	move	t6, s0
+@@pinned:
+	slt	t9, t7, t4
+	beqz	t9, @@count
+	nop
+	move	t7, t4
+	move	t8, s0
+@@count:
+	addiu	t2, t2, -1
+	bnez	t2, @@next_slot
+	nop
+	slti	t9, t5, KEEP_TEXT	; all are in use: the oldest text, but not what may still be on the screen
+	beqz	t9, @@chosen
+	move	s0, t6
+	bltz	t7, @@chosen
+	nop
+	move	s0, t8			; then the oldest label
+@@chosen:
+	sll	t3, s0, 3
+	la	s1, slots
+	addu	s1, s1, t3
+	lhu	t3, 4(s1)
 	nop
 @@take:
 	sh	s0, 0(t0)
@@ -1267,36 +1398,36 @@ cell_index:
 .align 4
 ; Return address of each call, where its string is at that moment, flags. An address missing here gets blank cells.
 sites:
-	site 0x8003474C, R_S1, -2, 0			; battle: names over the windows
-	site draw_cells_return, R_S0, -2, 0		; unit window: rank, birthday; story: date
-	site 0x80036E18, R_V0, -17 * 2, 0		; gate name
-	site 0x80036F28, R_S3, 0, 0			; walks or floats
-	site 0x80037140, R_S3, -2, 0			; weapon
-	site 0x800373FC, R_V0, 0, F_LEFT		; status page: techniques (lookup_technique)
-	site 0x8003916C, R_S3, 0, 0			; talk: speaker
+	site 0x8003474C, R_S1, -2, F_PIN		; battle: names over the windows
+	site draw_cells_return, R_S0, -2, F_PIN		; unit window: rank, birthday; story: date
+	site 0x80036E18, R_V0, -17 * 2, F_PIN		; gate name
+	site 0x80036F28, R_S3, 0, F_PIN			; walks or floats
+	site 0x80037140, R_S3, -2, F_PIN		; weapon
+	site 0x800373FC, R_V0, 0, F_LEFT | F_PIN	; status page: techniques (lookup_technique)
+	site 0x8003916C, R_S3, 0, F_PIN			; talk: speaker (looked up once, however long somebody talks)
 	site 0x80039684, R_FP, 0, F_NUMBER		; talk: text
 	site 0x8003E3F0, R_S0, -2, F_PIN		; labels of the status page
 	site 0x8003E6B0, R_V0, 0, F_PIN			; turn menu
 	site 0x8003E7DC, R_V0, 0, F_PIN			; end of phase
-	site 0x8003EB50, R_S0, 0, 0			; unit menu
-	site 0x8003ED18, R_S1, 0, F_LEFT		; technique list
+	site 0x8003EB50, R_S0, 0, F_PIN			; unit menu
+	site 0x8003ED18, R_S1, 0, F_LEFT | F_PIN	; technique list
 	site 0x80043B58, R_S1, -2, 0			; help
-	site 0x80045AB8, R_S0, -2, 0			; sortie: names
-	site 0x8004728C, R_S0, -2, 0			; sortie: prompt
+	site 0x80045AB8, R_S0, -2, F_PIN		; sortie: names
+	site 0x8004728C, R_S0, -2, F_PIN		; sortie: prompt
 	site 0x80063C0C, R_S1, 0x94F0, 0		; story: message
 	site 0x80064394, R_S1, 0x94EE, 0		; story: message, shown at once
 	site 0x80064C84, R_S1, 0x94EE, 0		; story: prompt
-	site 0x800665C8, R_S0, -2, 0			; story: choice of a person
-	site 0x80066934, R_S0, -2, 0			; story: talk / move
-	site 0x800669E4, R_S0, 0, 0
-	site 0x80066D30, R_S2, -2, 0			; story: place
-	site 0x80067A74, R_S2, -2, 0
-	site 0x80067B84, R_S1, -2, 0			; story: speaker
-	site 0x80067CC4, R_S2, -2, 0			; story: list of places
-	site 0x8006DF7C, R_S2, -2, F_SINGLE		; name entry: letters to pick, the name
-	site 0x8006E148, R_S2, -2, 0			; name entry: prompt
-	site 0x80081EB4, R_S3, -2, 0			; file screen
-	site 0x80088C30, R_S3, 0, 0			; option mode
+	site 0x800665C8, R_S0, -2, F_PIN		; story: choice of a person
+	site 0x80066934, R_S0, -2, F_PIN		; story: talk / move
+	site 0x800669E4, R_S0, 0, F_PIN
+	site 0x80066D30, R_S2, -2, F_PIN		; story: place
+	site 0x80067A74, R_S2, -2, F_PIN
+	site 0x80067B84, R_S1, -2, F_PIN		; story: speaker
+	site 0x80067CC4, R_S2, -2, F_PIN		; story: list of places
+	site 0x8006DF7C, R_S2, -2, F_SINGLE | F_PIN	; name entry: letters to pick, the name
+	site 0x8006E148, R_S2, -2, F_PIN		; name entry: prompt
+	site 0x80081EB4, R_S3, -2, F_PIN		; file screen
+	site 0x80088C30, R_S3, 0, F_PIN			; option mode
 	.word 0
 ; four pixels, one bit each > one bit in each of four nibbles
 spread:
@@ -1311,6 +1442,7 @@ single:		.byte 6, 0, 0, 1
 letters:	.incbin LETTERS_BIN
 .align 4
 pairs:		.incbin PAIRS_BIN
+one_prompt:	.incbin ONE_BIN		; 24 cells, as the string 80013C34
 long_texts:	.incbin LONG_BIN
 .align 16
 PAYLOAD_END:

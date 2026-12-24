@@ -199,6 +199,34 @@ def lyrics(p, lines):
         p.mask(m, (256 - m.shape[1]) // 2, 12 * k, 1)
 
 
+PARTS, MOST = 0xA6, 50  # 20/2: for each song four tables of 50 halfwords: x, width, first and last moment of a part; -1 = none
+
+
+def sung_parts(d):
+    """File 20/2 with the parts the white runs over (asm/text.asm) scaled from the Japanese lines to the English ones."""
+    out = bytearray(d)
+    for song, lines in enumerate(LYRICS):
+        at = PARTS + 8 * MOST * song
+        xs, widths = (struct.unpack_from(f"<{MOST}h", d, at + 2 * MOST * k) for k in range(2))
+        groups = []
+        for k in range(MOST):
+            if xs[k] < 0:
+                break
+            if not k or xs[k] < xs[k - 1] + widths[k - 1]:  # further left: the next line
+                groups.append([])
+            groups[-1].append(k)
+        if len(groups) != len(lines):
+            raise ValueError(f"song {song + 1}: {len(groups)} lines in the table, {len(lines)} in English")
+        for parts, text in zip(groups, lines):
+            wide = gfx.pixel(text).shape[1]
+            left, old = xs[parts[0]], xs[parts[-1]] + widths[parts[-1]] - xs[parts[0]]
+            edges = [(256 - wide) // 2 + round((xs[k] - left) * wide / old) for k in parts] + [(256 + wide) // 2 + 1]
+            for k, a, b in zip(parts, edges, edges[1:]):
+                struct.pack_into("<h", out, at + 2 * k, a)
+                struct.pack_into("<h", out, at + 2 * (MOST + k), b - a)
+    return bytes(out)
+
+
 open_pic = None
 
 

@@ -16,6 +16,7 @@ from pathlib import Path
 import arc
 import engine
 import entext
+import gfx
 import gktext as gk
 import scn
 import subs
@@ -41,6 +42,8 @@ TITLE, TITLE_START, TITLE_MOST = "save title", 9, 32  # memory card titles: char
 # Not inserted as they are: the date of a story scene (asm/text.asm writes it as "Apr 21, 1969") and the default name,
 # which is made of the two names of the name screen.
 ENGINE_TEXT = {"80014A68", "80012498"}
+# The prompt 80013C34 when only one member can go: the game drew a 1 over its 2, asm/text.asm takes this text instead.
+ONE_PROMPT = "Use left and right|to choose one|member to sortie."
 SURNAME, GIVEN_NAME = "80015B04", "80015B14"
 # Program strings that may grow: Room(cells of the window, lines, fixed = the game always reads that many cells).
 # One that needs more than the place of the Japanese stands in the engine's payload, and its pointer is changed.
@@ -54,7 +57,10 @@ ROOM = {
 ALWAYS_MOVED = {"gate"}  # asm/text.asm uses the old place of one
 PROSE = {"technique help", "command help"}  # lines are broken here, as in the boxes of story and battle
 FILLER = "The quick brown fox jumps over the lazy dog. Pack my box with five dozen liquor jugs. "
-NARRATION = "11C0AC3"  # an ending's text on the whole screen. In a box the game drops line 4 (1102CA8 has one)
+# A slip of the original: story 22 goes from Jan 13, 1970 back to Feb 5, 1969 (A4 2C 02 05: Showa 44); it is the same day as
+# Feb 5, 1970 in stories 23 and 24. First digits of the ids, place in the file, bytes, right bytes.
+DATE_SLIP = "115", 0x623,b"\xA4\x2C\x02\x05", b"\xA4\x2D\x02\x05"
+NARRATION = "11C0AC3" # an ending's text on the whole screen. In a box the game drops line 4 (1102CA8 has one)
 NARRATION_LINES = 13  # the game drops line 14 (the original ends line 13 with a line break, which looks like one more)
 TORTURE = "1040022"  # the message of the marker build that shows the whole font: scene story_05 opens with it
 STORY, CHOICE = ({name: pair for pair, name in t.items()} for t in (gk.STORY, gk.CHOICE))
@@ -166,6 +172,11 @@ def lines(text, table, box):
 
 
 def story(d, table, rows, texts):
+    if rows[0]["id"][:3] == DATE_SLIP[0]:
+        at, old, right = DATE_SLIP[1:]
+        if d[at:at + 4] != old:
+            raise ValueError(f"{rows[0]['id'][:3]}: no date at {at:#x}")
+        d = d[:at] + right + d[at + 4:]
     new = {}
     for e in rows:
         if e["id"] not in texts:
@@ -431,6 +442,8 @@ def edits(marker_build=False):
         elif d is not None:
             make = (lambda e: filler(e["id"][3:], len(gk.encode(e["jp"])) // 2)) if marker_build else None
             out = attempt("option mode", lambda: option(d, files["option.json"], english(files["option.json"], make), long_texts))
+            if out and not marker_build:
+                out = gfx.groups()["option"].sung_parts(out)
         else:
             continue
         if out is not None and out != d:
@@ -438,5 +451,6 @@ def edits(marker_build=False):
     spoken = subs.files()
     program, system = engine.install(bytes(program), long_texts, bytes(moved.block),
                                      entext.stored_name(names[GIVEN_NAME], names[SURNAME]),
-                                     arc.extra_index(spoken, len(subs.ORDER)))
+                                     arc.extra_index(spoken, len(subs.ORDER)),
+                                     b"".join(entext.field(x, 8) for x in ONE_PROMPT.split("|")))
     return program, {**new, **system, **{(arc.EXTRA, k): d for k, d in spoken.items()}}, problems

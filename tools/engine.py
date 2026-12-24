@@ -1,6 +1,6 @@
 """Put the English text engine into the game: asm/text.asm, the letters, and the font sheet with room for drawn cells.
 
-install(exe, long_texts, moved, player, subtitles) -> (program, {(0, 1): font sheet, (0, 2): payload + character table}).
+install(exe, long_texts, moved, player, subtitles, one_prompt) -> (program, {(0, 1): font sheet, (0, 2): payload + character table}).
 Design: docs/re/font-engine.md.
 """
 import re
@@ -20,6 +20,7 @@ ARMIPS = ROOT / "tools" / "armips" / "armips.exe"
 CELLS, FIXED = 1932, 15 * 84  # glyph cells; those in font rows 0-14 keep characters, rows 15-22 are drawn at run time
 PIXELS = 20                   # start of the pixels in the font TIM behind the palette block
 NO_CHARACTER = 0xFFFF
+DEFAULT_NAME = "浮矢瞬"        # in every save of the Japanese game whose player kept it; two of them can't be picked on the name screen
 MAP_LABELS = 0x8001326C       # the map plate of a battle: 高度, 進入不可, 移動不可 as glyph numbers, four cells each
 LABELS = (("Height", 2), ("No entry", 4), ("Blocked", 4))
 HEIGHT = ("#..#.....#.....#....#.", "#..#...........#....#.", "#..#..#..#..##.##..###", "####.#.#.#.#.#.#.#..#.",
@@ -43,8 +44,9 @@ def font_sheet():
     files = _files()
     old = re.sub(rb"[\r\n]", b"", files[2])
     chars = [old[2 * k:2 * k + 2] for k in range(CELLS)]
-    names = re.sub(rb"[\r\n|]", b"", files[9] + files[10])
+    names = re.sub(rb"[\r\n]", b"", files[9] + files[10]).replace(b"||", b"")  # one 7C can be the second byte of a kanji
     keep = {names[k:k + 2] for k in range(0, len(names), 2)} | {c for c in chars if c[0] < 0x88 or c < b"\x88\x9f"}
+    keep |= {c.encode("cp932") for c in DEFAULT_NAME}
     order = [c if c in keep else None for c in chars[:FIXED]]
     free = [k for k, c in enumerate(order) if c is None]
     for c in chars[FIXED:]:
@@ -114,14 +116,14 @@ def put_labels(program):
     return bytes(out)
 
 
-def install(exe, long_texts, moved, player, subtitles):
+def install(exe, long_texts, moved, player, subtitles, one_prompt):
     """`moved`: strings with a new place, for PAYLOAD_AT. `player`: entext.stored_name() of the default name.
-    `subtitles`: the index of the subtitle files (arc.extra_index)."""
+    `subtitles`: the index of the subtitle files (arc.extra_index). `one_prompt`: insert.ONE_PROMPT in cells."""
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         paths = {"PROGRAM": exe, "LETTERS_BIN": entext.letters_binary(), "PAIRS_BIN": entext.pairs_binary(),
                  "LONG_BIN": long_texts.binary() or bytes(4), "MOVED_BIN": moved or bytes(4),
-                 "NAME_BIN": player[0], "SUBS_BIN": subtitles}
+                 "NAME_BIN": player[0], "SUBS_BIN": subtitles, "ONE_BIN": one_prompt}
         for name, d in paths.items():
             (tmp / name).write_bytes(d)
         args = [str(ARMIPS), str(ASM), "-erroronwarning", "-equ", "PAYLOAD_AT", hex(PAYLOAD_AT),
