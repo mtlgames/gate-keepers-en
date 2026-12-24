@@ -49,6 +49,7 @@ Standing non-bugs, `ok`:
   "T. Shimohitojiri" and "T. Nishimura"; the left column of the credits starts further left than the original's, because full names are wider;
 - name tags on uniforms that still have a few Japanese pixels: the tag is too narrow for the English surname (D22);
 - the place "Main Stadium" and "Kasumigaseki": the plate has 72 pixels, the full names need more;
+- the short "4" beside "Move Points", drawn the same on the Japanese disc; the red claw at the top edge of MO19, f003120;
 - the label "Height" standing two or three pixels higher than the number beside it (its g needs the room below);
 - the map on the wall in MO19 (多摩方面) and other signs inside moving pictures (D23); faint smudges for some frames where
   Japanese captions were taken out of a movie;
