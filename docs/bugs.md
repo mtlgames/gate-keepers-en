@@ -173,3 +173,42 @@ Every line of the playtesters' reports, and what became of it: `[x]` fixed or ru
   fixed (2c4a3f8): the white follows the width of the English line
 - [x] step k1 0028 - wording - ALBUM, June, Bonus 1 - "boyfriend", while the glossary and the text of her Bonus 2 (read in gfx/profiles.py, not on screen) call Johnny her fiance; check the Japanese - "Treasure: A combat knife from her ...  
   ruled (D28): the Japanese page says 彼氏, boyfriend; the word fiance comes in her second page, as there
+
+## Second round, 2026-12-24 (build of 2c4a3f8, with the fixes of the first)
+
+What nobody had reached (chapter 23, battle 28, epilogue, ending, staff roll, clear save, saving, deleting, ADJUST) and the places
+of the first round again. No label was seen damaged any more: stories 5-7 and 22-24, choices of members, twenty help texts in a row.
+
+### L: finale, ending, staff roll, clear save, option mode on disc 2 (l1, l2)
+
+- [x] step 0035 - text - story 29, epilogue text on black - a Japanese character to the right of the last line - "Keepers were told to disband...      児"
+  fixed: the text ends in a line break again, as in the original, so the mark for "press a button" falls on a line that isn't drawn
+
+### M: new game, names, saves, chapters 0, 1, 8 and 9 (m1, m2)
+
+No issue. The coloured sliver at the top edge in battles is there on the original too.
+
+### N: chapters 5-7 again (n1)
+
+- [x] note, step 0038 - wording - story 6 - "Thanks! It's all thanks to you that we beat every last enemy"
+  fixed: "Thanks! Because of you, we beat every last enemy at Haneda Airport."
+
+### O: chapters 22-24 again, with chapter 23 (o1, o2)
+
+- [x] o1 step 0001 - wording - story 22, Hallway, plate "Feb 5, 1970" - the thought contradicts the date above it - "(Still, January's already almost over. ...)"
+  fixed: "January's over already."
+- [x] note, o2 step 0023 - Shun's status page shows "1952" without a day
+  ruled: as in the original, which knows no birthday for the player (`status_date`)
+
+### Sheets of the tour after the first round (review agent, 99 sheets, each read twice)
+
+- [x] movie_MO00_06 - the copyright lines of the opening stand in a visible box
+  fixed: only the strokes of the Japanese letters are filled, and the lines come when the original's come (`strokes` in `tools/movietext.py`)
+- [x] scene_epilogue_03 - the character of L's report
+  fixed: see there
+- [x] talk_story_06_06 - "a color anyone can tell is a toy at a glance"
+  fixed: "so anyone can tell at a glance that they're toys."
+- [x] talk_story_15_07 - a lone "I?" at the start of line 3
+  fixed: the sentences changed places
+- [x] talk_story_18_02, 19_03, 19_08 - "fit as a fiddler", "ze high jump", "the captain", choices with a full stop
+  ruled: Francine muddles idioms and says "ze" once a line (`docs/style-reference.md`); small letters where "captain" is no form of address

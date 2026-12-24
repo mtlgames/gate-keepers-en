@@ -10,6 +10,9 @@ How the Japanese goes away (`under`):
     "black"           the caption stands on black
     "heal"            the strokes are white and stand still while the picture moves: what stays bright in all frames of
                       the title is writing, and is filled from its surroundings
+    "strokes"         letters with a dark edge over a bright moving picture: what stays lighter or darker than its
+                      surroundings through the title is writing, and is filled the same way (the clean copy is half a frame
+                      off there and left a box behind the lines)
 """
 import subprocess
 import sys
@@ -53,7 +56,7 @@ TITLES = {
             ("name", 118, 152, "Akinobu Kuroda (ESP)"),
             ("name", 118, 170, "Satoko Takanashi (GONZO)"),
             ("name", 118, 188, "Shinji Nakajima (GONZO)")]),  # a subtitle starts below (subs.covered)
-        (491, 545, 1, 0, CREDITS, (108, 180, 124, 32), [
+        (517, 545, 7, 0, "strokes", (104, 178, 136, 36), [
             ("small", 116, 183, "©1998  GONZO"),
             ("small", 116, 197, "©1999  KADOKAWA/ESP")]),
         (547, 601, 4, 4, CREDITS, (22, 24, 124, 76), [
@@ -302,17 +305,30 @@ def logo(movie, done):
         done[n] = pic
 
 
+def strokes(movie, entry):
+    """The letters of a title, edges and all: the middle value over its frames of what stands out from the 9x9 pixels
+    round it. The picture behind moves, so it evens out."""
+    first, last, fade_in, _, _, (x, y, w, h), _ = entry
+
+    def apart(n):
+        grey = load(movie, n)[y:y + h, x:x + w].mean(2)
+        wide = np.pad(grey, 4, mode="edge")
+        return grey - np.mean([wide[r:r + h, c:c + w] for r in range(9) for c in range(9)], 0)
+    mask = np.zeros((240, 256), bool)
+    mask[y:y + h, x:x + w] = np.abs(np.median([apart(n) for n in range(first + fade_in, last + 1)], 0)) > 8
+    return grow(mask)
+
+
 def draw(movie):
     done = {}
     if movie in LOGO:
         logo(movie, done)
     for entry in TITLES.get(movie, []):
-        if entry[4] == CREDITS and entry[0] in done:   # the copyright lines stand under the logo
+        if entry[4] == "strokes":   # the copyright lines stand under the logo, in frames that are drawn already
             face, edge = lettering(entry[6])
-            box = entry[5]
-            cut = slice(box[1], box[1] + box[3]), slice(box[0], box[0] + box[2])
-            for n, clean in zip(range(entry[0], entry[1] + 1), credits(movie, entry)):
-                done[n][cut] = clean
+            mask = strokes(movie, entry)
+            for n in range(entry[0], entry[1] + 1):
+                done[n] = fill(done[n], mask)
                 lay(done[n], face, edge, level(n, *entry[:4]))
         else:
             title(movie, entry, done)

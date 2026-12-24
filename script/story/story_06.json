@@ -4,7 +4,7 @@
   "kind": "message",
   "speaker": "浮矢瞬",
   "jp": "ありがとう！　キミのおかげで、[nl]羽田空港にいる、[nl]全ての敵を倒すことが出来たよ。",
-  "en": "Thanks! It's all thanks to you that we beat every last enemy at Haneda Airport."
+  "en": "Thanks! Because of you, we beat every last enemy at Haneda Airport."
  },
  {
   "id": "105007C",
@@ -1489,7 +1489,7 @@
   "kind": "message",
   "speaker": "ジュン",
   "jp": "ああいうのは、白とか黄色とか、[nl]一目でオモチャと判る色にすべきね。",
-  "en": "They should be white or yellow, a color anyone can tell is a toy at a glance."
+  "en": "They should be white or yellow, so anyone can tell at a glance that they're toys."
  },
  {
   "id": "10533BD",

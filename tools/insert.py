@@ -186,6 +186,8 @@ def story(d, table, rows, texts):
             raw = CHOICE["opt"].join(entext.line(x, STORY, box.pairs) for x in text.split("[opt]"))
         else:
             raw = lines(text, STORY, box._replace(lines=NARRATION_LINES) if e["id"] == NARRATION else box)
+        if e["id"] == NARRATION:
+            raw += b"\xB1\xB1"  # as in the original: the mark for "press a button" (here a cell of the font, 児) falls on line 14
         new[int(e["id"][3:], 16)] = raw
     return gk.story_insert(d, table, new) if new else d
 

@@ -51,7 +51,9 @@ Standing non-bugs, `ok`:
 - the place "Main Stadium" and "Kasumigaseki": the plate has 72 pixels, the full names need more;
 - the label "Height" standing two or three pixels higher than the number beside it (its g needs the room below);
 - the map on the wall in MO19 (多摩方面) and other signs inside moving pictures (D23); faint smudges for some frames where
-  Japanese captions were taken out of a movie; the copyright lines of the opening a second earlier than the original's;
+  Japanese captions were taken out of a movie;
+- Francine's muddled idioms ("fit as a fiddler") and one "ze" in a line; "the captain" in small letters where it isn't a
+  form of address; choices that are whole sentences with a full stop;
 - short months ("Mar 2, 1970"): the longest date fills the plate, so "May 30, 1969" has narrower gaps; the date's first letter
   close to the plate's corner, as in the original;
 - in `talk_*`: an empty box, or one with only the name, right after a tile of the same text: the portrait is changing;
