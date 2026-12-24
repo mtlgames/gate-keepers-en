@@ -28,7 +28,8 @@ Tested in PCSX-Redux with a Japanese BIOS: every scene and text was shown and co
 and the ending were played by AI playtesters, with a cheat that shortens the battles. Not tested on a real console.
 
 Known issues: ten staff names in the credits and a few movie lines understood by ear are best guesses; some street signs inside
-the movies stay Japanese. See also [Issues](../../issues).
+the movies stay Japanese; a second Chronicle episode opened right after one was read can leave a black screen, as on the
+Japanese disc (both seen in the emulator). See also [Issues](../../issues).
 
 ## The discs it needs
 

@@ -67,6 +67,10 @@ that shortens the battles. Not tested on a real console.
 
 - Ten staff names in the credits, and a few movie lines understood by ear, are best guesses.
 - Some street signs inside the movies stay Japanese.
+- Option mode, Chronicle: a second episode opened right after one was read can leave a black screen (reset). The Japanese disc
+  does the same in the emulator.
+- PCSX-Redux only: after loading a savestate, closing a move range with the cursor off the unit can stop the emulator. The
+  Japanese disc does the same. Memory card saves are safe.
 
 Report bugs at https://github.com/mtlgames/gate-keepers-en/issues - a memory card or savestate helps most.
 

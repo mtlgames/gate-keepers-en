@@ -46,7 +46,7 @@
 | File | Text |
 |---|---|
 | 0/9, 0/10 | Name-entry characters: rows of 5 with `||` and CR LF, FF at the end (kana; kanji) |
-| 20/2 | Option mode: tables, then from 0xD5C to the end five title tables, a CR LF between them: 3 disc messages (12 characters), 26 movies (13), 70 pictures (13), 9 names of the album's members (10; the song list is an image, 23/0), 29 chapters (13). Padded with full-width spaces, then `||` CR LF. **verified** (code) `80088534` copies exactly these lengths, so a longer title needs that code changed |
+| 20/2 | Option mode: tables (from 0xA6 the parts of the 8 songs, 50 halfwords each: x, width, first and last moment of the white that follows the singing; `sung_parts` in `gfx/option.py` fits them to the English), then from 0xD5C to the end five title tables, a CR LF between them: 3 disc messages (12 characters), 26 movies (13), 70 pictures (13), 9 names of the album's members (10; the song list is an image, 23/0), 29 chapters (13). Padded with full-width spaces, then `||` CR LF. **verified** (code) `80088534` copies exactly these lengths, so a longer title needs that code changed |
 | 0/7, 0/20 | Number tables with the developers' notes. 0/20: **verified** (code) `80018624` turns it into number tables and frees it, the notes are never shown. 0/7: **guess**, the same kind of file |
 
 ## script/ (written by `tools/extract.py`, formats in `tools/gktext.py`)
